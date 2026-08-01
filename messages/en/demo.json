@@ -1,0 +1,301 @@
+{
+  "Demo": {
+    "products": {
+      "lit-enfant-barreaux-evolutif": {
+        "title": "Convertible slatted cot",
+        "description": "Three mattress heights, then a big-kid bed. You lay the newborn down without wrecking your back, you drop the base when they pull to stand, and the day they want to climb out on their own, the side turns into a rail — with no part to store in the basement.",
+        "highlights": [
+          "Three mattress heights — 55, 37.5 and 20 cm — so you never lean into the bottom of the cot",
+          "Converts to a toddler bed: the upper panel bolts back against the rail and never leaves the bed",
+          "Slats machined out of the solid panel, 54 mm apart — no added upright that could work loose",
+          "18 mm birch plywood throughout, exposed laminated edges, matte water-based finish",
+          "Assembles with a single hex key: 24 identical M6 bolts"
+        ],
+        "dimensionsHtml": "<p><strong>Overall</strong>: 138 cm long × 77 cm wide × 88 cm high. Sleeping surface of 132 × 71 cm, the standard North American mattress size.</p>\n<h3>The three mattress heights</h3>\n<table>\n  <thead><tr><th>Position</th><th>Base</th><th>Side height</th><th>When to use it</th></tr></thead>\n  <tbody>\n    <tr><td>High</td><td>55 cm</td><td>33 cm</td><td>newborn, before they sit up</td></tr>\n    <tr><td>Middle</td><td>37.5 cm</td><td>50.5 cm</td><td>as soon as they sit unaided</td></tr>\n    <tr><td>Low</td><td>20 cm</td><td>68 cm</td><td>as soon as they pull to stand</td></tr>\n  </tbody>\n</table>\n<p>Side height is measured from the mattress support, as the regulation requires. All three positions are pre-drilled: only the base frame moves, the panels are never machined at your home.</p>\n<h3>Converting to a toddler bed</h3>\n<p>Each long side is made of two stacked panels. The lower panel never comes off — it is the rail. The upper panel lifts out and <strong>bolts flat against the rail, on the outside</strong>, onto four inserts placed in advance. Nothing to store in a cupboard, nothing to buy again. The rail then stands 19 cm above the mattress.</p>\n<h3>Materials</h3>\n<ul>\n  <li>Panels, rails, slats and stretchers: 18 mm birch plywood, exposed edges</li>\n  <li>12-slat base carried by two on-edge stretchers</li>\n  <li>Finish: matte water-based varnish, 5 to 15 gloss units</li>\n</ul>\n<h3>Weight and assembly</h3>\n<p>42 kg assembled. Ships flat in 20 parts. 24 M6 bolts and their barrel nuts, a single hex key. The 16 unused holes close with the supplied hole caps.</p>\n<h3>Safety</h3>\n<p>Slat spacing of 54 mm, under the regulatory 60 mm, and evenly distributed — no wider gap at the end of a row. Mattress fitted to within 12.5 mm on every side.</p>\n<p><strong>Lower the base to its low position before removing the upper panel.</strong> The warning is engraved into the wood, next to the holes concerned.</p>\n<p>Mattress not included. Adult supervision remains necessary.</p>",
+        "options": {
+          "Finition": {
+            "name": "Finish",
+            "values": ["Natural birch"]
+          }
+        }
+      },
+      "tour-apprentissage-evolutive": {
+        "title": "Adjustable learning tower",
+        "description": "Three heights, one tower. Your child cooks beside you from 18 months and keeps the same tower until they are 5: the step and the platform move together, without taking the piece apart.",
+        "highlights": [
+          "Three platform heights — 32, 38 and 44 cm — adjusted in two minutes, without dismantling the tower",
+          "Round grab bar in solid beech, exactly the diameter of a child’s hand",
+          "Steel ballast built in under the step: it resists tipping better than a tower on legs",
+          "A low foot rest that starts the climb, and fully rounded edges — no sharp corner",
+          "18 mm birch plywood, matte water-based finish, VOC-free"
+        ],
+        "dimensionsHtml": "<p><strong>Overall</strong>: 46 cm deep × 40 cm wide × 88 cm high. Usable platform of 27.5 × 36.4 cm.</p>\n<h3>The three settings</h3>\n<table>\n  <thead><tr><th>Setting</th><th>Step</th><th>Platform</th><th>Guide</th></tr></thead>\n  <tbody>\n    <tr><td>High</td><td>26 cm</td><td>44 cm</td><td>from 18 months, ~80 cm tall</td></tr>\n    <tr><td>Middle</td><td>21 cm</td><td>38 cm</td><td>~90 cm tall</td></tr>\n    <tr><td>Low</td><td>16 cm</td><td>32 cm</td><td>4 years and up, ~100 cm tall</td></tr>\n  </tbody>\n</table>\n<h3>Materials</h3>\n<ul>\n  <li>Panels, platform and step: 18 mm birch plywood, exposed edges</li>\n  <li>Grab bar and foot rest: turned solid beech, Ø 28 mm</li>\n  <li>Ballast: 8 mm steel plate, 2.3 kg, screwed under the step, out of reach of hands</li>\n  <li>Finish: matte water-based varnish, 5 to 15 gloss units</li>\n</ul>\n<h3>Weight and assembly</h3>\n<p>11.8 kg assembled. Ships flat in 9 parts, everything goes together with a single hex key — 16 identical M6 bolts and their barrel nuts. Allow 20 minutes.</p>\n<h3>Safety</h3>\n<p>Maximum load 30 kg, one child at a time. Every opening falls outside the 89 to 230 mm range in which a child’s head can become trapped. The round bars are pinned: they do not turn under the hand. Adult supervision remains necessary.</p>",
+        "options": {
+          "Finition": {
+            "name": "Finish",
+            "values": ["Natural birch", "Chalk white"]
+          }
+        }
+      },
+      "marchepied-deux-marches": {
+        "title": "Two-step stool",
+        "description": "Two steps at the same rise, so the foot has only one thing to learn. Your child reaches the sink alone from age 2, and the stool travels from room to room by its handles.",
+        "highlights": [
+          "Two rises of exactly 150 mm — it is the gap between steps that trips people, not their height",
+          "Treads 200 and 180 mm deep: the whole foot lands, not just the front of it",
+          "An 80 mm side lip on each side, which stops the foot from slipping off",
+          "One handle cut into each side panel — nothing added on that could work loose",
+          "Rated for 75 kg: an adult always ends up standing on their child’s stool"
+        ],
+        "dimensionsHtml": "<p><strong>Overall</strong>: 42 cm deep × 38 cm wide × 38 cm high. It fits between two adult legs in front of a sink.</p>\n<h3>The two steps</h3>\n<table>\n  <thead><tr><th>Step</th><th>Height</th><th>Tread</th></tr></thead>\n  <tbody>\n    <tr><td>Lower</td><td>15 cm</td><td>20 cm deep</td></tr>\n    <tr><td>Upper</td><td>30 cm</td><td>18 cm deep</td></tr>\n  </tbody>\n</table>\n<h3>Materials</h3>\n<ul>\n  <li>Sides, steps and rail: 18 mm birch plywood, exposed edges</li>\n  <li>Non-slip pads under all four feet, non-slip strips on the steps</li>\n  <li>Finish: matte water-based varnish</li>\n</ul>\n<h3>Weight and assembly</h3>\n<p>4.9 kg. Ships flat in 5 parts, 12 identical M6 bolts and their barrel nuts, a single hex key. The steps sit in a groove that carries the load — the bolts only hold them in place.</p>\n<h3>Safety</h3>\n<p>Rated load 75 kg. The handles and the foot arch fall outside the 89 to 230 mm range in which a child’s head can become trapped. On a wet floor it is the pads that hold the stool, not its weight: check them before every use. Adult supervision remains necessary.</p>",
+        "options": {
+          "Finition": {
+            "name": "Finish",
+            "values": ["Natural birch"]
+          }
+        }
+      },
+      "coffre-a-jouets": {
+        "title": "Toy chest",
+        "description": "A lidless chest at hip height. Your child tidies up on their own because they can see what they are putting away, and nothing can fall back onto their fingers.",
+        "highlights": [
+          "No lid: the lid is what injures — it knocks the child leaning into the chest, pinches their fingers, or shuts them in",
+          "Rim at 38 cm, hip height at around 3 years: the child tidies without hauling themselves up",
+          "A handle in each side and a notch at the front — a full chest lifts with two people, drags with one hand",
+          "Base raised by 6 cm: it does not drink up the water from a washed floor",
+          "18 mm birch plywood, exposed edges, every corner rounded"
+        ],
+        "dimensionsHtml": "<p><strong>Overall</strong>: 72 cm long × 40 cm deep × 38 cm high. Usable volume of about 75 litres.</p>\n<h3>Why there is no lid</h3>\n<p>The lid is the one real danger of a toy chest. It can knock out a child leaning inside, crush their fingers, or shut them in. That is why it is regulated elsewhere — a lid support that holds in any position, permanent ventilation. An open chest removes all three risks at once, with no mechanical part that can fail over time.</p>\n<h3>Materials</h3>\n<ul>\n  <li>Sides, panels and base: 18 mm birch plywood, exposed edges</li>\n  <li>Finish: matte water-based varnish</li>\n</ul>\n<h3>Weight and assembly</h3>\n<p>12.7 kg. Ships flat in 5 parts, 10 identical M6 bolts and their barrel nuts, a single hex key. The panels sit in a groove that carries the load; the bolts only hold them in place.</p>\n<h3>Safety</h3>\n<p>The handles, the notch and the foot arch all fall outside the 89 to 230 mm range in which a child’s head can become trapped. The chest withstands 65 N of push when empty and 169 N when full. Adult supervision remains necessary.</p>",
+        "options": {
+          "Finition": {
+            "name": "Finish",
+            "values": ["Natural birch"]
+          }
+        }
+      },
+      "bibliotheque-frontale": {
+        "title": "Front-facing bookshelf",
+        "description": "Three tiers that show the covers, not the spines. A child who cannot read yet picks a book by its picture — here they can see them all, and put them back on their own.",
+        "highlights": [
+          "Front-facing display: the child chooses by the cover, the only thing they can read before reading",
+          "Three tiers tilted at 12° — the book leans back on its own and does not slide out",
+          "Top tier at 56 cm, within reach of a standing 3-year-old",
+          "A 38 cm deep base: that is what holds the piece up, not a wall bracket that unscrews itself",
+          "18 mm birch plywood, solid back, exposed edges"
+        ],
+        "dimensionsHtml": "<p><strong>Overall</strong>: 60 cm wide × 38 cm deep × 70 cm high. Two picture books side by side per tier.</p>\n<h3>The three tiers</h3>\n<table>\n  <thead><tr><th>Tier</th><th>Rim height</th><th>Guide</th></tr></thead>\n  <tbody>\n    <tr><td>Bottom</td><td>18 cm</td><td>reachable sitting on the floor</td></tr>\n    <tr><td>Middle</td><td>37 cm</td><td>kneeling</td></tr>\n    <tr><td>Top</td><td>56 cm</td><td>standing, from age 3</td></tr>\n  </tbody>\n</table>\n<h3>Materials</h3>\n<ul>\n  <li>Sides, shelves, lips and back: 18 mm birch plywood, exposed edges</li>\n  <li>Finish: matte water-based varnish</li>\n</ul>\n<h3>Weight and assembly</h3>\n<p>21.1 kg. Ships flat in 9 parts, 20 identical M6 bolts and their barrel nuts. The solid back closes the tiers and triangulates the two sides: it is what stops the piece racking out of square.</p>\n<h3>Safety</h3>\n<p>A tall, shallow piece tips forward when a child pulls on it to stand up. The 38 cm depth was chosen for that: it takes 38 N of horizontal pull to topple it, the same requirement as our learning tower. No opening falls in the 89 to 230 mm range. Adult supervision remains necessary.</p>",
+        "options": {
+          "Finition": {
+            "name": "Finish",
+            "values": ["Natural birch"]
+          }
+        }
+      },
+      "boite-permanence-avec-boule": {
+        "title": "Object permanence box with ball",
+        "description": "The object permanence box helps very young children grasp that an object goes on existing even when it disappears from sight.",
+        "highlights": [
+          "Builds the notion of object permanence",
+          "Hand-eye coordination and grasping",
+          "Sanded solid beech, non-toxic finish"
+        ]
+      },
+      "blocs-empilage-arc-en-ciel": {
+        "title": "Rainbow stacking blocks",
+        "description": "Graded blocks in soft tones for discovering sizes, colours and balance, one piece at a time.",
+        "highlights": [
+          "Five gradations of size and colour",
+          "Introduces order and sequence",
+          "Water-based paints, solvent-free"
+        ]
+      },
+      "puzzle-bois-animaux-ferme": {
+        "title": "Wooden puzzle – Farm animals",
+        "description": "An inset puzzle with large grasping knobs, designed for the first independent handling.",
+        "highlights": [
+          "Knobs sized for small hands",
+          "Builds animal vocabulary",
+          "Thick pieces and rounded edges"
+        ]
+      },
+      "busy-board-maison-activites": {
+        "title": "Busy board – Activity house",
+        "description": "Latches, buckles, switches and fastenings gathered on one panel to practise everyday gestures.",
+        "highlights": [
+          "Twelve practical-life activities",
+          "Prepares for dressing independently",
+          "Stands on the floor or mounts on the wall"
+        ]
+      },
+      "arc-en-ciel-bois": {
+        "title": "Wooden rainbow",
+        "description": "A classic of open-ended play: tunnel, bridge, cradle or landscape, the rainbow becomes whatever the child imagines.",
+        "highlights": [
+          "Twelve arches in lime wood",
+          "Open-ended play, no imposed rules",
+          "Plant-based tints, satin feel"
+        ]
+      },
+      "table-activites-multi-jeux": {
+        "title": "Multi-activity table",
+        "description": "A small table at child height bringing together a bead maze, gears and shapes to sort.",
+        "highlights": [
+          "Five activities on a single top",
+          "Height designed for seated play",
+          "Stable frame, non-slip feet"
+        ]
+      },
+      "cylindres-encastrer-montessori": {
+        "title": "Montessori knobbed cylinders",
+        "description": "The reference sensorial material: ten graded cylinders to put back in their sockets, self-correcting.",
+        "highlights": [
+          "Self-correcting material",
+          "Visual discrimination of dimensions",
+          "Indirect preparation for writing"
+        ]
+      },
+      "planche-equilibre": {
+        "title": "Balance board",
+        "description": "Rocker, bridge, slide or boat hull: a curved board that invites movement and balance.",
+        "highlights": [
+          "Builds proprioception",
+          "Holds up to 100 kg",
+          "Heat-formed birch plywood"
+        ]
+      },
+      "xylophone-bois": {
+        "title": "Wooden xylophone",
+        "description": "Eight tuned bars and two mallets for exploring sounds, rhythm and dynamics.",
+        "highlights": [
+          "Bars tuned to the diatonic scale",
+          "Musical awakening and active listening",
+          "Round-headed mallets"
+        ]
+      },
+      "bac-transfert": {
+        "title": "Transfer tray",
+        "description": "Two bowls, a pair of tongs and a spoon for the first pouring activities, at the heart of practical life.",
+        "highlights": [
+          "The pincer grip, a precursor to writing",
+          "Concentration and precise movement",
+          "Oiled rubberwood bowls"
+        ]
+      },
+      "cuisine-bois": {
+        "title": "Wooden play kitchen",
+        "description": "A kitchen at child height with an oven, a sink and open storage, for cooking next to the grown-ups.",
+        "highlights": [
+          "Open storage, everything stays within reach",
+          "Knobs that click and a hinged door",
+          "Assembles in under thirty minutes"
+        ]
+      },
+      "tour-rose-montessori": {
+        "title": "Montessori pink tower",
+        "description": "Ten cubes graded from smallest to largest, to build the perception of dimension in space.",
+        "highlights": [
+          "Ten cubes from 1 to 10 cm",
+          "Classic sensorial material",
+          "Matte, soft-touch finish"
+        ]
+      },
+      "anneaux-empilables": {
+        "title": "Stacking rings",
+        "description": "Five rings to thread onto a slightly tapered post, the very first coordination challenge.",
+        "highlights": [
+          "Graspable from a seated position",
+          "Weighted base that does not tip",
+          "Natural, muted tones"
+        ]
+      }
+    },
+    "collections": {
+      "0-1-an": {
+        "title": "Collection: 0–1 year",
+        "description": "The very first discovery materials, chosen for hands that are just exploring: soft contrasts, natural textures and simple movements."
+      },
+      "1-3-ans": {
+        "title": "Collection: 1–3 years",
+        "description": "Carefully selected Montessori materials to support toddlers through their first discoveries, independently."
+      },
+      "3-6-ans": {
+        "title": "Collection: 3–6 years",
+        "description": "The age of big projects: graded sensorial material, elaborate practical life and open-ended play that stretches over hours."
+      },
+      "motricite-fine": {
+        "title": "Fine motor skills",
+        "description": "Exploring and handling: precise movements that prepare the hand to write, to button, to pour."
+      },
+      "vie-pratique": {
+        "title": "Practical life",
+        "description": "Doing it yourself: pouring, transferring, cooking and dressing, with materials at the right size."
+      },
+      "sensoriel": {
+        "title": "Sensory",
+        "description": "Awakening the senses: dimensions, textures, sounds and colours, one quality isolated at a time."
+      },
+      "apprentissage": {
+        "title": "Learning",
+        "description": "Understanding and progressing: the materials that lay the foundations of language, quantity and logic."
+      },
+      "mobilier-montessori": {
+        "title": "Montessori furniture",
+        "description": "Furniture at child height, for an environment where everything is reachable without asking for help."
+      },
+      "idees-cadeaux": {
+        "title": "Gift ideas",
+        "description": "Our safe bets for gifting: materials that last and carry across several ages."
+      },
+      "promotions": {
+        "title": "Sale",
+        "description": "A reduced-price selection, while stocks last."
+      }
+    },
+    "reviews": {
+      "tour-apprentissage-evolutive": [
+        {
+          "id": "r1",
+          "author": "Marie-È.",
+          "rating": 5,
+          "body": "Essential! My daughter loves cooking with me in complete safety. Very stable and beautiful wood.",
+          "createdAt": "2026-01-08T00:00:00Z",
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "author": "Julien P.",
+          "rating": 5,
+          "body": "Easy to assemble, sturdy and adjustable. You can feel the quality of the materials. Recommended!",
+          "createdAt": "2025-12-18T00:00:00Z",
+          "verified": true
+        },
+        {
+          "id": "r3",
+          "author": "Sophie L.",
+          "rating": 4,
+          "body": "Perfect for our 18-month-old son. He is proud to be able to help in the kitchen.",
+          "createdAt": "2025-11-22T00:00:00Z",
+          "verified": true
+        }
+      ]
+    },
+    "genericReviews": [
+      {
+        "id": "g1",
+        "author": "Camille R.",
+        "rating": 5,
+        "body": "Beautiful finish, no splinters at all. My child goes back to it every day.",
+        "createdAt": "2026-01-04T00:00:00Z",
+        "verified": true
+      },
+      {
+        "id": "g2",
+        "author": "Alexandre M.",
+        "rating": 4,
+        "body": "As described and well packed. Fast delivery within Québec.",
+        "createdAt": "2025-12-02T00:00:00Z",
+        "verified": true
+      }
+    ]
+  }
+}

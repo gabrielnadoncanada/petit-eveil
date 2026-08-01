@@ -1,0 +1,189 @@
+{
+  "Shop": {
+    "metaTitle": "Shop",
+    "title": "The whole shop",
+    "description": "Wooden Montessori materials, sorted by age, skill and material. Filter to find what fits your child right now.",
+    "searchTitle": "Results for “{query}”",
+    "searchDescription": "{count, plural, =0 {No product matches this search.} one {# product matches this search.} other {# products match this search.}}",
+    "resultsCount": "{count, plural, =0 {No product} one {# product} other {# products}}",
+    "emptyTitle": "No product matches",
+    "emptyWithFilters": "Try widening your criteria or removing a filter.",
+    "emptyWithoutFilters": "This collection is empty for now. Come back soon.",
+    "collectionFallbackDescription": "Discover our selection of Montessori materials in this collection.",
+    "faqTitle": "Frequently asked questions",
+    "collectionTagline": "Designed to grow with your child.",
+    "breadcrumbHome": "Home",
+    "breadcrumbShop": "Shop",
+    "searchResultsTitle": "Search results",
+    "searchNoMatch": "No product matches ",
+    "searchMatchCount": "{count, plural, one {# product for } other {# products for }}",
+    "searchQuoted": "“{query}”"
+  },
+  "Filters": {
+    "openFilters": "Filter",
+    "sheetTitle": "Filters",
+    "reset": "Reset filters",
+    "clearAll": "Clear all",
+    "removeFilter": "Remove the {label} filter",
+    "price": "Price",
+    "availability": "Availability",
+    "inStock": "In stock",
+    "priceUnder": "Under {max}",
+    "priceBetween": "{min} to {max}",
+    "priceOver": "{min} and up",
+    "groups": {
+      "categorie": {
+        "title": "Categories",
+        "vie-pratique": "Practical life",
+        "sensoriel": "Sensory",
+        "motricite-fine": "Fine motor skills",
+        "jeux-eveil": "Discovery toys",
+        "livres-cartes": "Books & cards"
+      },
+      "age": {
+        "title": "Age",
+        "0-12-mois": "0–12 months",
+        "12-18-mois": "12–18 months",
+        "18-24-mois": "18–24 months",
+        "24-36-mois": "24–36 months",
+        "3-6-ans": "3–6 years"
+      },
+      "matiere": {
+        "title": "Material",
+        "bois": "Wood",
+        "silicone": "Silicone",
+        "tissu": "Fabric",
+        "metal": "Metal"
+      },
+      "dev": {
+        "title": "Development",
+        "motricite-fine": "Fine motor skills",
+        "autonomie": "Independence",
+        "sensoriel": "Sensory",
+        "concentration": "Focus",
+        "langage": "Language"
+      }
+    }
+  },
+  "Sorting": {
+    "label": "Sort by:",
+    "relevance": "Relevance",
+    "bestSelling": "Best sellers",
+    "newest": "New arrivals",
+    "priceAsc": "Price, low to high",
+    "priceDesc": "Price, high to low"
+  },
+  "Product": {
+    "addToCart": "Add to cart",
+    "add": "Add",
+    "addedToCart": "Added to cart",
+    "chooseOptions": "Choose options",
+    "chooseAnOption": "Choose an option",
+    "outOfStock": "Out of stock",
+    "comingSoon": "Coming soon",
+    "buyNow": "Buy now",
+    "addToFavorites": "Add {title} to favourites",
+    "badgeSale": "Sale",
+    "badgeNew": "New",
+    "badgeSoon": "Soon",
+    "badgeOut": "Sold out",
+    "decreaseQuantity": "Decrease quantity",
+    "increaseQuantity": "Increase quantity",
+    "previousImage": "Previous image",
+    "nextImage": "Next image",
+    "viewImage": "View image {index} of {total}",
+    "optionUnavailable": "{option} {value} (out of stock)",
+    "optionAvailable": "{option} {value}",
+    "cannotAdd": "This item could not be added to the cart.",
+    "tabs": {
+      "description": "Description",
+      "dimensions": "Dimensions",
+      "shipping": "Shipping",
+      "care": "Care"
+    },
+    "shippingCopy": "<p>Orders are prepared within 24 to 48 business hours and shipped across Québec in 2 to 5 business days.</p><p>Shipping is free on orders over 75 $ CAD. You have 30 days to change your mind: the item must come back in its original condition, with its packaging.</p>",
+    "careCopy": "<p>Wipe the wood with a slightly damp cloth, then dry it immediately. Avoid the dishwasher, prolonged soaking and chemical products.</p><p>Once a year, a drop of linseed oil revives the colour and protects the surface. Store away from direct heat sources.</p>",
+    "dimensionsFallback": "<p>Exact dimensions are printed on the packaging and vary slightly from one piece to another, wood being a living material.</p><p>Write to us if you need a precise measurement before ordering — we will measure the piece for you.</p>",
+    "relatedTitle": "You may also like",
+    "backToShop": "Back to the shop",
+    "inStock": "In stock",
+    "freeShippingOver": "Free shipping over {amount}",
+    "returns": "30 days to change your mind",
+    "bestSeller": "Best seller",
+    "parentsFavourite": "Parents’ favourite",
+    "notOnSaleYet": "This model is not on sale yet.",
+    "deliveryEstimate": "Estimated delivery: 2 to 5 business days",
+    "assurance": {
+      "materials": {
+        "title": "Natural materials",
+        "description": "FSC®-certified wood"
+      },
+      "shipping": {
+        "title": "Fast shipping",
+        "description": "2 to 5 business days"
+      },
+      "payment": {
+        "title": "Secure payment",
+        "description": "Visa, Mastercard, Amex"
+      }
+    }
+  },
+  "Reviews": {
+    "title": "Reviews from our little explorers",
+    "outOf": "{count, plural, one {out of # review} other {out of # reviews}}",
+    "verifiedPurchase": "Verified purchase",
+    "ratingLabel": "{value} out of 5",
+    "ratingLabelWithCount": "{value} out of 5, {count, plural, one {# review} other {# reviews}}"
+  },
+  "Cart": {
+    "metaTitle": "Your cart",
+    "intro": "Considered choices to support your child’s independence and growth.",
+    "suggestionsTitle": "You may also like",
+    "title": "Your cart",
+    "triggerEmpty": "Cart, empty",
+    "triggerFilled": "{count, plural, one {Cart — # item} other {Cart — # items}}",
+    "emptyTitle": "Your cart is empty",
+    "emptyDescription": "Explore our materials to support your child.",
+    "browseShop": "Browse the shop",
+    "product": "Product",
+    "unitPrice": "Unit price",
+    "quantity": "Quantity",
+    "lineSubtotal": "Subtotal",
+    "inStock": "In stock",
+    "deliveryEstimate": "Delivery 2 to 5 business days",
+    "orderSummary": "Order summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "calculatedNext": "Calculated at the next step",
+    "estimatedTaxes": "Estimated taxes",
+    "estimatedTotal": "Estimated total",
+    "total": "Total",
+    "checkout": "Proceed to checkout",
+    "viewFullCart": "View full cart",
+    "continueShopping": "Continue shopping",
+    "promoCode": "Promo code",
+    "apply": "Apply",
+    "remove": "Remove {title} from the cart",
+    "notFound": "Cart not found.",
+    "itemNotFound": "Item not found in the cart.",
+    "cannotRemove": "This item could not be removed from the cart.",
+    "cannotUpdate": "The quantity could not be updated.",
+    "freeShippingUnlocked": "Your shipping is free!",
+    "freeShippingRemaining": "You are <strong>{amount}</strong> away from free shipping",
+    "freeShippingProgress": "Progress towards free shipping, in {currency}",
+    "reassurance": {
+      "securePayment": {
+        "title": "Secure payment",
+        "description": "End-to-end encrypted transactions"
+      },
+      "fastShipping": {
+        "title": "Fast shipping",
+        "description": "2 to 5 business days"
+      },
+      "easyReturns": {
+        "title": "Easy returns",
+        "description": "30 days to change your mind"
+      }
+    }
+  }
+}

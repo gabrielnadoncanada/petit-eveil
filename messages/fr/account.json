@@ -1,0 +1,114 @@
+{
+  "Account": {
+    "metaTitle": "Mon compte",
+    "metaDescription": "Suivez vos commandes, gérez vos adresses et retrouvez vos favoris.",
+    "eyebrow": "Mon compte",
+    "title": "Mon compte",
+    "greeting": "Bonjour {name}",
+    "signOut": "Se déconnecter",
+    "signIn": "Se connecter",
+    "continueShopping": "Continuer mes achats",
+    "browseShop": "Découvrir la boutique",
+    "staleSession": "Votre session a expiré. Reconnectez-vous pour retrouver vos commandes et vos adresses.",
+    "signedOutIntro": "Connectez-vous pour suivre vos commandes, gérer vos adresses et retrouver vos favoris.",
+    "needsStore": "Les comptes clients sont gérés par Shopify. Cette page affichera vos commandes, vos adresses et vos favoris dès que la boutique sera connectée.",
+    "ordersTitle": "Mes commandes",
+    "noOrders": "Vous n’avez pas encore passé de commande.",
+    "orderNumber": "Commande n° {number}",
+    "trackOrder": "Suivre la commande",
+    "addressTitle": "Adresse de livraison",
+    "noAddress": "Aucune adresse enregistrée pour le moment.",
+    "favouritesTitle": "Mes favoris",
+    "favouritesNote": "Les favoris sont enregistrés dans ce navigateur. Ils apparaîtront ici une fois synchronisés avec votre compte.",
+    "fulfillment": {
+      "FULFILLED": "Livrée",
+      "IN_PROGRESS": "En préparation",
+      "PARTIALLY_FULFILLED": "Partiellement expédiée",
+      "UNFULFILLED": "En attente d’expédition",
+      "RESTOCKED": "Remise en stock"
+    },
+    "financial": {
+      "PAID": "Payée",
+      "PARTIALLY_PAID": "Partiellement payée",
+      "PENDING": "Paiement en attente",
+      "REFUNDED": "Remboursée",
+      "PARTIALLY_REFUNDED": "Partiellement remboursée",
+      "VOIDED": "Annulée"
+    },
+    "benefits": {
+      "orders": {
+        "title": "Vos commandes en un coup d’œil",
+        "description": "Suivi d’expédition, factures et historique d’achats."
+      },
+      "favourites": {
+        "title": "Vos favoris conservés",
+        "description": "Retrouvez les matériaux repérés d’une visite à l’autre."
+      },
+      "checkout": {
+        "title": "Un paiement plus rapide",
+        "description": "Adresses enregistrées, aucune donnée bancaire stockée."
+      }
+    },
+    "shellQuote": "Votre compte, c’est surtout du temps gagné à la prochaine commande.",
+    "login": {
+      "metaTitle": "Se connecter",
+      "metaDescription": "Connectez-vous à votre compte Petit Éveil Montessori pour suivre vos commandes et gérer vos adresses.",
+      "title": "Se connecter",
+      "description": "Retrouvez vos commandes, vos adresses et vos favoris là où vous les avez laissés.",
+      "email": "Adresse courriel",
+      "emailPlaceholder": "vous@exemple.ca",
+      "password": "Mot de passe",
+      "forgot": "Oublié ?",
+      "showPassword": "Afficher le mot de passe",
+      "hidePassword": "Masquer le mot de passe",
+      "submit": "Se connecter",
+      "noAccount": "Pas encore de compte ?",
+      "createAccount": "Créer un compte",
+      "footer": "Pas encore de compte ? <register>Créer un compte</register> — ou <guest>commander en tant qu’invité</guest>."
+    },
+    "register": {
+      "metaTitle": "Créer un compte",
+      "metaDescription": "Créez votre compte Petit Éveil Montessori pour suivre vos commandes et payer plus vite.",
+      "title": "Créer un compte",
+      "description": "Une minute maintenant, gagnée à chaque commande future.",
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Adresse courriel",
+      "emailPlaceholder": "vous@exemple.ca",
+      "password": "Mot de passe",
+      "passwordPlaceholder": "Au moins 8 caractères",
+      "passwordHint": "Au moins 8 caractères. Évitez un mot de passe déjà utilisé ailleurs.",
+      "marketing": "Je souhaite recevoir le bulletin mensuel : conseils Montessori, nouveautés et offres. Désinscription en un clic.",
+      "submit": "Créer mon compte",
+      "hasAccount": "Vous avez déjà un compte ?",
+      "signIn": "Se connecter",
+      "footer": "Vous avez déjà un compte ? <login>Se connecter</login>. En créant un compte, vous acceptez nos <terms>conditions générales</terms> et notre <privacy>politique de confidentialité</privacy>."
+    },
+    "forgotPassword": {
+      "metaTitle": "Mot de passe oublié",
+      "metaDescription": "Recevez un lien pour réinitialiser votre mot de passe Petit Éveil Montessori.",
+      "title": "Mot de passe oublié",
+      "description": "Entrez votre adresse courriel et nous vous enverrons un lien pour choisir un nouveau mot de passe.",
+      "email": "Adresse courriel",
+      "emailPlaceholder": "vous@exemple.ca",
+      "submit": "Envoyer le lien de réinitialisation",
+      "backToLogin": "Retour à la connexion"
+    },
+    "errors": {
+      "needsStore": "Les comptes clients sont gérés par Shopify. Connectez la boutique pour activer la connexion.",
+      "missingCredentials": "Entrez votre adresse courriel et votre mot de passe.",
+      "missingRegistration": "Entrez votre adresse courriel et un mot de passe.",
+      "passwordTooShort": "Le mot de passe doit contenir au moins 8 caractères.",
+      "badCredentials": "Adresse courriel ou mot de passe incorrect.",
+      "loginFailed": "La connexion a échoué. Réessayez dans un instant.",
+      "emailTaken": "Un compte existe déjà avec cette adresse. Essayez de vous connecter.",
+      "registerFailed": "La création du compte a échoué. Réessayez dans un instant.",
+      "missingEmail": "Entrez votre adresse courriel.",
+      "resetFailed": "L’envoi a échoué. Réessayez dans un instant."
+    },
+    "success": {
+      "confirmEmail": "Votre compte est créé. Vérifiez votre boîte courriel pour l’activer, puis connectez-vous.",
+      "resetSent": "Si un compte est associé à {email}, un lien de réinitialisation vient d’être envoyé. Pensez à vérifier vos indésirables."
+    }
+  }
+}

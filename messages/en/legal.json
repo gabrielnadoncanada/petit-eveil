@@ -1,0 +1,164 @@
+{
+  "Privacy": {
+    "metaTitle": "Privacy policy",
+    "metaDescription": "What data we collect, why, how long we keep it and how to exercise your rights.",
+    "title": "Privacy policy",
+    "description": "What we collect, why, who we share it with and how to take back control of your data.",
+    "footer": "See also our <terms>terms and conditions of sale</terms> and our <shipping>shipping and returns policy</shipping>.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "1. Who is responsible for your data",
+        "body": "<p>Petit Éveil Montessori is responsible for the personal information collected on this site. We are based in Québec and subject to the <em>Act respecting the protection of personal information in the private sector</em> (Law 25) as well as the federal <em>PIPEDA</em>.</p><p>Our privacy officer can be reached at <a href=\"mailto:confidentialite@petiteveilmontessori.ca\">confidentialite@petiteveilmontessori.ca</a>.</p>"
+      },
+      {
+        "id": "data",
+        "title": "2. The data we collect",
+        "body": "<p>We collect only what is necessary:</p><ul><li><strong>Order</strong> — name, delivery and billing address, email address, phone number.</li><li><strong>Payment</strong> — handled by our provider. We only receive the result of the transaction and the last four digits of the card. We never see the full number.</li><li><strong>Customer account</strong> — email, hashed password, order history, saved addresses.</li><li><strong>Newsletter</strong> — email address, only if you subscribe.</li><li><strong>Browsing</strong> — pages viewed, device, referral source, through analytics cookies.</li></ul>"
+      },
+      {
+        "id": "purposes",
+        "title": "3. Why we use it",
+        "body": "<ul><li>To process, ship and track your orders.</li><li>To answer your questions and handle returns.</li><li>To prevent fraud and secure payments.</li><li>To send you our newsletter, if and only if you consented to it.</li><li>To understand how the site is used and improve it, from aggregated data.</li></ul>"
+      },
+      {
+        "id": "sharing",
+        "title": "4. Who we share it with",
+        "body": "<p>We neither sell nor rent your personal information. It is passed only to the providers that make the service possible:</p><ul><li>The commerce platform hosting the shop.</li><li>The payment processor.</li><li>The carriers, for delivery.</li><li>The newsletter sending tool.</li><li>The analytics tool.</li></ul><p>Some of these providers host data outside Québec, in particular in the United States. Those transfers are covered by a privacy impact assessment and contractual protection clauses.</p>"
+      },
+      {
+        "id": "cookies",
+        "title": "5. Cookies",
+        "body": "<p>Strictly necessary cookies — cart, session, security — are set without consent, because the site cannot work without them. Analytics and personalisation cookies are only set after you agree.</p><p>You can withdraw your consent at any time from your browser settings, or by writing to us.</p>"
+      },
+      {
+        "id": "retention",
+        "title": "6. How long we keep it",
+        "body": "<ul><li><strong>Orders and invoices</strong> — 7 years, as Canadian tax obligations require.</li><li><strong>Customer account</strong> — until it is deleted, then 30 days in backup.</li><li><strong>Newsletter</strong> — until you unsubscribe.</li><li><strong>Analytics</strong> — 14 months at most.</li></ul>"
+      },
+      {
+        "id": "rights",
+        "title": "7. Your rights",
+        "body": "<p>At any time you may:</p><ul><li>request access to the information we hold;</li><li>request its correction if you consider it inaccurate;</li><li>request its deletion, subject to our legal retention obligations;</li><li>request your data in a structured technological format;</li><li>withdraw your consent to the newsletter or to cookies;</li><li>file a complaint with the Commission d’accès à l’information du Québec.</li></ul><p>Write to <a href=\"mailto:confidentialite@petiteveilmontessori.ca\">confidentialite@petiteveilmontessori.ca</a>: we answer within 30 days at most.</p>"
+      },
+      {
+        "id": "security",
+        "title": "8. Security",
+        "body": "<p>Exchanges with the site are encrypted with TLS. Passwords are stored as hashes and never in the clear. Access to order data is limited to the people who need it to prepare your parcels. In the event of a confidentiality incident presenting a risk of serious harm, we inform you as well as the Commission d’accès à l’information.</p>"
+      },
+      {
+        "id": "children",
+        "title": "9. Children",
+        "body": "<p>Our shop addresses adults buying for children. We never knowingly collect information from people under 14. If you notice otherwise, write to us and we will delete the data concerned.</p>"
+      },
+      {
+        "id": "changes",
+        "title": "10. Changes to this policy",
+        "body": "<p>We may update this policy. The date of the last update is shown at the top of this page. If a change materially affects your rights, we inform you by email before it takes effect.</p>"
+      }
+    ]
+  },
+  "Terms": {
+    "metaTitle": "Terms and conditions of sale",
+    "metaDescription": "Scope, prices, delivery, returns, warranties and applicable law for every order placed on this site.",
+    "title": "Terms and conditions of sale",
+    "description": "What you commit to by ordering, and what we commit to by selling.",
+    "footer": "See also our <privacy>privacy policy</privacy> and the <faq>frequently asked questions</faq>.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Scope and acceptance",
+        "body": "<p>These terms govern every sale concluded on this site between Petit Éveil Montessori and the buyer. Placing an order constitutes full acceptance of these terms, in the version in force on the date of the order.</p><p>Our products are intended for adults. Any order placed by a minor binds the holder of parental authority.</p>"
+      },
+      {
+        "id": "products",
+        "title": "2. Products and availability",
+        "body": "<p>Product pages describe materials, dimensions and recommended ages as precisely as possible. Wood being a living material, grain and tone vary slightly from one piece to another: those variations are not a defect.</p><p>Products are offered while stocks last. If an item becomes unavailable after your order, we inform you and refund that item in full.</p>"
+      },
+      {
+        "id": "prices",
+        "title": "3. Prices and taxes",
+        "body": "<p>Prices are shown in Canadian dollars, before tax. GST (5 %) and QST (9.975 %) are calculated and added at checkout, based on your delivery address.</p><p>We may change our prices at any time. The applicable price is the one displayed when the order is confirmed.</p>"
+      },
+      {
+        "id": "orders",
+        "title": "4. Ordering and payment",
+        "body": "<p>The order is firm as soon as payment is authorised. An acknowledgement is emailed to you; it is not a shipping confirmation.</p><p>Payments are handled by our provider. We never keep your card number. We reserve the right to cancel any order presenting a fraud risk or a previous payment dispute.</p>"
+      },
+      {
+        "id": "delivery",
+        "title": "5. Delivery",
+        "body": "<ul><li><strong>Preparation</strong> — 24 to 48 business hours after the order.</li><li><strong>Québec</strong> — 2 to 5 business days.</li><li><strong>Rest of Canada</strong> — 3 to 8 business days.</li><li><strong>Fees</strong> — free from {amount} of purchase before tax.</li></ul><p>These times are indicative and depend on the carrier. A delay gives no right to cancellation or compensation, unless delivery exceeds 30 days from the order.</p><p>The risk of loss and damage passes to you when the parcel is received. If an item arrives damaged, report it within 48 hours with a photo: we replace or refund it at no return cost to you.</p>"
+      },
+      {
+        "id": "returns",
+        "title": "6. Right of return",
+        "body": "<p>You have <strong>30 days</strong> from delivery to change your mind. The item must be unused, complete and in its original packaging.</p><p>Write to us and we will send you a return label. The refund is made to the original payment method within 10 days of the return being received. Return fees remain yours, except where we made a mistake or the product is faulty.</p><p>Cannot be returned: gift cards and personalised items.</p>"
+      },
+      {
+        "id": "warranties",
+        "title": "7. Warranties",
+        "body": "<p>All our products carry the legal warranty of quality provided by Québec's <em>Consumer Protection Act</em>: goods must serve their normal use for a reasonable time, having regard to their price and the conditions of use.</p><p>We additionally offer a two-year commercial warranty on manufacturing defects in the wood and the joinery. It covers neither normal wear nor damage caused by humidity, a fall or improper use.</p><p>We supply spare parts free of charge for the products we sell, for as long as we sell them.</p>"
+      },
+      {
+        "id": "safety",
+        "title": "8. Safe use",
+        "body": "<p>Our materials meet the EN71, ASTM and CPSIA standards. Always respect the recommended age shown on the product page: some items contain small parts presenting a choking hazard.</p><p>Furniture meant to be climbed — learning towers, balance boards, structures — must be used under the direct supervision of an adult.</p>"
+      },
+      {
+        "id": "ip",
+        "title": "9. Intellectual property",
+        "body": "<p>The texts, photographs, illustrations and graphic elements of this site are the property of Petit Éveil Montessori or its partners. Any reproduction, even partial, without written permission is prohibited.</p>"
+      },
+      {
+        "id": "liability",
+        "title": "10. Liability",
+        "body": "<p>Our liability is limited to the amount of the order concerned. It cannot be engaged for improper use of a product, nor for a temporary unavailability of the site due to maintenance or force majeure.</p>"
+      },
+      {
+        "id": "law",
+        "title": "11. Applicable law and disputes",
+        "body": "<p>These terms are governed by the law applicable in the province of Québec. In the event of a dispute, we always favour an amicable settlement: write to us first.</p><p>Failing agreement, the courts of the judicial district of Montréal have sole jurisdiction. You may also refer the matter to the Office de la protection du consommateur.</p>"
+      }
+    ]
+  },
+  "Accessibility": {
+    "metaTitle": "Accessibility",
+    "metaDescription": "Our accessibility commitment, the conformance level reached, the known limitations and how to report a barrier to us.",
+    "title": "Accessibility",
+    "description": "Our commitment, the conformance level actually reached, the limitations we have yet to lift and how to report a barrier to us.",
+    "footer": "A question that is not about accessibility? <contact>Write to us</contact>.",
+    "sections": [
+      {
+        "id": "commitment",
+        "title": "1. Our commitment",
+        "body": "<p>Petit Éveil Montessori wants its shop to be usable by everyone, including people navigating by keyboard, with a screen reader, at high zoom or with an imprecise mouse.</p><p>Accessibility is not a box ticked at the end of a project: it is part of the review of every page before it goes live.</p>"
+      },
+      {
+        "id": "conformance",
+        "title": "2. Conformance level",
+        "body": "<p>We aim for <strong>WCAG 2.2 level AA</strong>. As of today the site is <strong>partially conformant</strong>: most criteria are met, but some points remain to be fixed. They are listed below, without being played down.</p><p>This statement is based on an internal evaluation, not on an independent audit. An external audit is planned once the catalogue has its final shape.</p>"
+      },
+      {
+        "id": "measures",
+        "title": "3. What is already in place",
+        "body": "<ul><li>Full keyboard navigation, with a visible focus outline on every interactive element.</li><li>A consistent heading structure and landmarks (<code>header</code>, <code>nav</code>, <code>main</code>, <code>footer</code>) on every page.</li><li>Text contrast checked against the cream, sand and olive backgrounds of our palette.</li><li>Alternative text on meaningful images; purely decorative images are hidden from screen readers.</li><li>Error messages and confirmations announced to assistive technology, notably in the cart and the account forms.</li><li>A fluid layout, readable up to 200 % zoom and on a narrow screen, with no horizontal scrolling.</li><li>Labels tied to every form field, and buttons whose wording describes the actual action.</li><li>Every page is published in the site's three languages, with the matching language attribute, so screen readers pronounce the content correctly.</li></ul>"
+      },
+      {
+        "id": "limitations",
+        "title": "4. Known limitations",
+        "body": "<p>We would rather state these points than let you discover them:</p><ul><li><strong>Temporary illustrations</strong> — the product visuals are placeholder illustrations pending the final photographs. Their description will need refining when they are replaced.</li><li><strong>Checkout</strong> — the payment page is hosted by Shopify. Its accessibility depends on that provider and is outside our direct control.</li><li><strong>Third-party content</strong> — external widgets we might add later (customer reviews, live chat) will be checked before integration.</li><li><strong>External audit</strong> — no independent evaluation has been carried out yet.</li></ul>"
+      },
+      {
+        "id": "report",
+        "title": "5. Reporting a barrier",
+        "body": "<p>If a page blocks you, tell us. Write to <a href=\"mailto:accessibilite@petiteveilmontessori.ca\">accessibilite@petiteveilmontessori.ca</a> stating, if possible, the address of the page, what you were trying to do and the tool you are using.</p><p>We acknowledge receipt within two business days and offer, where necessary, an immediate alternative: placing the order by email or by phone.</p>"
+      },
+      {
+        "id": "alternatives",
+        "title": "6. Alternatives",
+        "body": "<p>No order should be prevented by a technical barrier. If the site resists you, call us or write to us: we take the order with you, at the same prices and on the same terms.</p>"
+      }
+    ]
+  }
+}

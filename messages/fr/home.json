@@ -1,0 +1,94 @@
+{
+  "Home": {
+    "metaTitle": "Jouets et mobilier Montessori",
+    "heroTitle": "Apprendre en jouant,\ngrandir en autonomie",
+    "heroDescription": "Des produits Montessori conçus pour accompagner le développement naturel de votre enfant, à son rythme et avec confiance.",
+    "heroImageAlt": "Un enfant utilise une tour d’apprentissage en bois dans une cuisine lumineuse",
+    "heroPrimaryCta": "Découvrir la boutique",
+    "heroSecondaryCta": "En savoir plus",
+    "bestSellersTitle": "Meilleures ventes",
+    "bestSellersLink": "Voir toute la boutique",
+    "testimonialsTitle": "Ils nous font confiance"
+  },
+  "TrustBar": {
+    "naturalMaterials": {
+      "title": "Matériaux naturels",
+      "short": "Sûrs et durables",
+      "long": "Bois certifié, peintures à l’eau et finitions non toxiques"
+    },
+    "independence": {
+      "title": "Favorise l’autonomie",
+      "short": "Confiance et indépendance"
+    },
+    "sensory": {
+      "title": "Développement sensoriel",
+      "short": "Explorer, comprendre, grandir"
+    },
+    "fastShipping": {
+      "title": "Livraison rapide",
+      "short": "2 à 5 jours ouvrables"
+    },
+    "wholeChild": {
+      "title": "Développement global",
+      "long": "Chaque matériau soutient l’autonomie et la confiance en soi"
+    },
+    "chosenWithCare": {
+      "title": "Choisi avec soin",
+      "long": "Sélection rigoureuse pour garantir qualité et durabilité"
+    },
+    "securePayment": {
+      "title": "Paiement sécurisé",
+      "long": "Transactions chiffrées et protection des données"
+    }
+  },
+  "ValueProps": {
+    "title": "Pourquoi choisir Montessori ?",
+    "pace": {
+      "title": "Respect du rythme",
+      "description": "Chaque enfant progresse à son propre rythme dans un environnement bienveillant."
+    },
+    "independence": {
+      "title": "Autonomie",
+      "description": "Des activités pensées pour encourager l’indépendance et la confiance au quotidien."
+    },
+    "development": {
+      "title": "Développement global",
+      "description": "Stimule la motricité, le langage, la concentration et la créativité de façon naturelle."
+    },
+    "bond": {
+      "title": "Lien parent-enfant",
+      "description": "Des moments de qualité pour grandir et s’épanouir ensemble."
+    }
+  },
+  "Categories": {
+    "fineMotor": { "title": "Motricité fine", "tagline": "Explorer et manipuler" },
+    "practicalLife": { "title": "Vie pratique", "tagline": "Faire par soi-même" },
+    "sensory": { "title": "Sensoriel", "tagline": "Éveiller les sens" },
+    "learning": { "title": "Apprentissage", "tagline": "Comprendre et progresser" }
+  },
+  "Testimonials": {
+    "first": {
+      "name": "Marie D.",
+      "role": "Maman de Léa, 2 ans",
+      "quote": "La tour d’apprentissage a transformé notre quotidien en cuisine ! Léa participe et est tellement fière d’être à notre hauteur."
+    },
+    "second": {
+      "name": "Julien P.",
+      "role": "Papa de Noé, 3 ans",
+      "quote": "Des jouets magnifiques, simples et efficaces. On voit vraiment l’impact sur son autonomie et sa concentration."
+    },
+    "third": {
+      "name": "Sophie L.",
+      "role": "Maman de Téo, 18 mois",
+      "quote": "Qualité au top, matériaux naturels et un service client adorable. Je recommande les yeux fermés !"
+    }
+  },
+  "Inspiration": {
+    "title": "Inspiration Montessori",
+    "followUs": "Suivez-nous sur Instagram"
+  },
+  "NewsletterSection": {
+    "title": "Recevez nos nouveautés et conseils",
+    "description": "Des idées d’activités, des inspirations et des offres exclusives, une fois par mois dans votre boîte courriel."
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "Account": {
+    "metaTitle": "My account",
+    "metaDescription": "Track your orders, manage your addresses and find your favourites.",
+    "eyebrow": "My account",
+    "title": "My account",
+    "greeting": "Hello {name}",
+    "signOut": "Sign out",
+    "signIn": "Sign in",
+    "continueShopping": "Continue shopping",
+    "browseShop": "Browse the shop",
+    "staleSession": "Your session has expired. Sign in again to find your orders and addresses.",
+    "signedOutIntro": "Sign in to track your orders, manage your addresses and find your favourites.",
+    "needsStore": "Customer accounts are handled by Shopify. This page will show your orders, addresses and favourites as soon as the store is connected.",
+    "ordersTitle": "My orders",
+    "noOrders": "You have not placed an order yet.",
+    "orderNumber": "Order no. {number}",
+    "trackOrder": "Track the order",
+    "addressTitle": "Delivery address",
+    "noAddress": "No address saved yet.",
+    "favouritesTitle": "My favourites",
+    "favouritesNote": "Favourites are saved in this browser. They will appear here once synced with your account.",
+    "fulfillment": {
+      "FULFILLED": "Delivered",
+      "IN_PROGRESS": "In preparation",
+      "PARTIALLY_FULFILLED": "Partially shipped",
+      "UNFULFILLED": "Awaiting shipment",
+      "RESTOCKED": "Restocked"
+    },
+    "financial": {
+      "PAID": "Paid",
+      "PARTIALLY_PAID": "Partially paid",
+      "PENDING": "Payment pending",
+      "REFUNDED": "Refunded",
+      "PARTIALLY_REFUNDED": "Partially refunded",
+      "VOIDED": "Cancelled"
+    },
+    "benefits": {
+      "orders": {
+        "title": "Your orders at a glance",
+        "description": "Shipment tracking, invoices and purchase history."
+      },
+      "favourites": {
+        "title": "Your favourites kept",
+        "description": "Find the materials you spotted from one visit to the next."
+      },
+      "checkout": {
+        "title": "A faster checkout",
+        "description": "Saved addresses, no banking data stored."
+      }
+    },
+    "shellQuote": "Your account is, above all, time saved on your next order.",
+    "login": {
+      "metaTitle": "Sign in",
+      "metaDescription": "Sign in to your Petit Éveil Montessori account to track your orders and manage your addresses.",
+      "title": "Sign in",
+      "description": "Find your orders, your addresses and your favourites where you left them.",
+      "email": "Email address",
+      "emailPlaceholder": "you@example.ca",
+      "password": "Password",
+      "forgot": "Forgot?",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "submit": "Sign in",
+      "noAccount": "No account yet?",
+      "createAccount": "Create an account",
+      "footer": "No account yet? <register>Create an account</register> — or <guest>order as a guest</guest>."
+    },
+    "register": {
+      "metaTitle": "Create an account",
+      "metaDescription": "Create your Petit Éveil Montessori account to track your orders and check out faster.",
+      "title": "Create an account",
+      "description": "A minute now, saved on every future order.",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email address",
+      "emailPlaceholder": "you@example.ca",
+      "password": "Password",
+      "passwordPlaceholder": "At least 8 characters",
+      "passwordHint": "At least 8 characters. Avoid a password already used elsewhere.",
+      "marketing": "I would like to receive the monthly newsletter: Montessori tips, new arrivals and offers. Unsubscribe in one click.",
+      "submit": "Create my account",
+      "hasAccount": "Already have an account?",
+      "signIn": "Sign in",
+      "footer": "Already have an account? <login>Sign in</login>. By creating an account you accept our <terms>terms and conditions</terms> and our <privacy>privacy policy</privacy>."
+    },
+    "forgotPassword": {
+      "metaTitle": "Forgotten password",
+      "metaDescription": "Receive a link to reset your Petit Éveil Montessori password.",
+      "title": "Forgotten password",
+      "description": "Enter your email address and we will send you a link to choose a new password.",
+      "email": "Email address",
+      "emailPlaceholder": "you@example.ca",
+      "submit": "Send the reset link",
+      "backToLogin": "Back to sign in"
+    },
+    "errors": {
+      "needsStore": "Customer accounts are handled by Shopify. Connect the store to enable signing in.",
+      "missingCredentials": "Enter your email address and your password.",
+      "missingRegistration": "Enter your email address and a password.",
+      "passwordTooShort": "The password must be at least 8 characters long.",
+      "badCredentials": "Incorrect email address or password.",
+      "loginFailed": "Sign-in failed. Try again in a moment.",
+      "emailTaken": "An account already exists with this address. Try signing in.",
+      "registerFailed": "Account creation failed. Try again in a moment.",
+      "missingEmail": "Enter your email address.",
+      "resetFailed": "Sending failed. Try again in a moment."
+    },
+    "success": {
+      "confirmEmail": "Your account has been created. Check your inbox to activate it, then sign in.",
+      "resetSent": "If an account is linked to {email}, a reset link has just been sent. Remember to check your junk folder."
+    }
+  }
+}

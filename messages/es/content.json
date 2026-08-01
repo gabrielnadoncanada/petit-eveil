@@ -1,0 +1,279 @@
+{
+  "About": {
+    "metaTitle": "Nosotros",
+    "metaDescription": "Petit Éveil Montessori es una tienda quebequense independiente. Nuestra historia, nuestros criterios de selección y nuestros compromisos con los materiales.",
+    "eyebrow": "Nuestra historia",
+    "title": "Una tienda nacida en un salón de Montreal",
+    "intro1": "Petit Éveil Montessori es una pequeña empresa quebequense independiente. No fabricamos todo, pero lo elegimos todo: cada objeto del catálogo ha sido usado por niños durante varios meses antes de entrar en él.",
+    "intro2": "Nuestro trabajo consiste sobre todo en decir que no. No a las novedades que solo sirven para llenar un estante, no a los acabados que se desconchan, no a los objetos que un niño no puede llevar solo.",
+    "primaryCta": "Descubrir la tienda",
+    "secondaryCta": "Leer el blog",
+    "heroImageAlt": "Un rincón de actividades Montessori dispuesto a la altura del niño",
+    "milestonesTitle": "Las etapas",
+    "milestones": [
+      {
+        "year": "2019",
+        "title": "Una mesa baja en un salón de Rosemont",
+        "description": "Camille, educadora de primera infancia, fabrica una primera bandeja de actividades para su hija. Los padres de la guardería piden una."
+      },
+      {
+        "year": "2021",
+        "title": "Los primeros talleres asociados",
+        "description": "Tras dos años de pruebas, seis talleres familiares aceptan producir para nosotros, en Estrie, Portugal y Polonia."
+      },
+      {
+        "year": "2023",
+        "title": "El taller de Longueuil",
+        "description": "Abrimos nuestro propio espacio de preparación y control de calidad. Cada paquete se revisa allí a mano antes del envío."
+      },
+      {
+        "year": "2026",
+        "title": "Más de 4 000 familias acompañadas",
+        "description": "El catálogo sigue siendo deliberadamente corto: rechazamos más productos de los que aceptamos."
+      }
+    ],
+    "criteriaTitle": "Cómo elegimos un producto",
+    "criteriaIntro": "Cinco criterios, aplicados en orden. Un objeto que falla en el primero nunca se evalúa en los siguientes, por bonito que sea.",
+    "criteria": [
+      "El material aísla una sola dificultad a la vez, para que el niño pueda trabajarla sin distraerse.",
+      "El niño puede comprobar por sí mismo si lo ha logrado, sin que un adulto tenga que decírselo.",
+      "El peso, el tamaño y el agarre corresponden a la mano de la edad prevista.",
+      "El objeto sigue siendo bonito tras dos años de uso real, no solo en una foto.",
+      "Puede repararse, lijarse, aceitarse y luego transmitirse a otro niño."
+    ],
+    "commitmentsTitle": "Nuestros compromisos",
+    "commitmentsIntro": "Promesas verificables, no intenciones. Si alguna no se cumple en un producto, escríbanos y lo retiraremos del catálogo.",
+    "commitments": [
+      {
+        "title": "Maderas trazadas",
+        "description": "Haya, arce y abedul procedentes de bosques gestionados de forma sostenible. Cada lote va acompañado de su certificado de origen."
+      },
+      {
+        "title": "Probado según EN71, ASTM y CPSIA",
+        "description": "Resistencia mecánica, migración de colorantes, piezas pequeñas: las pruebas se repiten en cada nuevo lote de producción."
+      },
+      {
+        "title": "Acabados sin disolventes",
+        "description": "Pinturas al agua, aceites alimentarios, ceras vegetales. Nada que no pueda acabar en la boca de un niño de dos años."
+      },
+      {
+        "title": "Un embalaje compostable",
+        "description": "Cartón reciclado, relleno de papel, cinta de fibras. Ningún plástico de un solo uso en nuestros paquetes desde 2022."
+      },
+      {
+        "title": "Talleres a escala humana",
+        "description": "Visitamos cada taller asociado al menos una vez al año y publicamos la lista de los lugares de fabricación."
+      },
+      {
+        "title": "Reparar antes que reemplazar",
+        "description": "Enviamos gratuitamente las piezas de repuesto de los productos que vendemos, mientras los vendamos."
+      }
+    ],
+    "testimonialsTitle": "Las familias confían en nosotros",
+    "ctaTitle": "¿Una pregunta sobre un producto?",
+    "ctaDescription": "Conocemos cada objeto del catálogo y sabemos a qué edad funciona de verdad. Pregúntenos.",
+    "ctaWrite": "Escríbanos",
+    "ctaFaq": "Consultar las preguntas frecuentes"
+  },
+  "Faq": {
+    "metaTitle": "Preguntas frecuentes",
+    "metaDescription": "Edades recomendadas, seguridad de los materiales, plazos de entrega, devoluciones, pago: las respuestas a las preguntas más habituales.",
+    "eyebrow": "Ayuda",
+    "title": "Preguntas frecuentes",
+    "intro": "Todo lo que conviene saber antes de pedir, y lo que ocurre después. Si su pregunta no figura aquí, escríbanos: respondemos en un día hábil.",
+    "navLabel": "Secciones de las preguntas frecuentes",
+    "onThisPage": "En esta página",
+    "contactTitle": "¿No encuentra su respuesta?",
+    "contactDescription": "Nuestro equipo está en Quebec y conoce cada producto del catálogo. Haga su pregunta, por precisa que sea.",
+    "contactCta": "Contáctenos",
+    "hints": {
+      "email": {
+        "title": "Por correo",
+        "detail": "Respuesta en 1 día hábil"
+      },
+      "advice": {
+        "title": "Consejo de producto",
+        "detail": "Ayuda para elegir según la edad"
+      },
+      "tracking": {
+        "title": "Seguimiento de pedido",
+        "detail": "Estado y plazos de envío"
+      }
+    },
+    "sections": {
+      "products": "Productos y materiales",
+      "order": "Pedido y pago",
+      "shipping": "Envíos y devoluciones",
+      "account": "Cuenta y privacidad"
+    },
+    "entries": {
+      "ages": {
+        "question": "¿A partir de qué edad son adecuados estos productos?",
+        "answer": "Cada ficha de producto indica el rango de edad recomendado. Nuestros materiales de 1-3 años están pensados para acompañar a su hijo desde que se mantiene sentado hasta los tres años aproximadamente. También puede filtrar la tienda por edad."
+      },
+      "safety": {
+        "question": "¿Los materiales son seguros?",
+        "answer": "Sí. Todos nuestros materiales se prueban según las normas de seguridad más estrictas (EN71, ASTM, CPSIA). Las maderas proceden de bosques gestionados de forma sostenible y los acabados no contienen disolventes ni metales pesados."
+      },
+      "woodCare": {
+        "question": "¿Cómo cuidar los juguetes de madera?",
+        "answer": "Límpielos con un paño húmedo y séquelos de inmediato. Evite el lavavajillas, la inmersión prolongada y los productos químicos. Una gota de aceite de linaza una vez al año basta para avivar la madera."
+      },
+      "deliveryTimes": {
+        "question": "¿Cuáles son los plazos de entrega?",
+        "answer": "Los pedidos se preparan en 24 a 48 horas hábiles y se entregan en todo Quebec en 2 a 5 días hábiles. El envío es gratuito a partir de 75 $ CAD de compra."
+      },
+      "returns": {
+        "question": "¿Puedo devolver un artículo?",
+        "answer": "Dispone de 30 días para cambiar de opinión. El artículo debe estar en su estado original, con su embalaje. Escríbanos y le enviaremos una etiqueta de devolución."
+      },
+      "origin": {
+        "question": "¿De dónde vienen sus productos?",
+        "answer": "Nuestros materiales los fabrican pequeños talleres europeos y norteamericanos seleccionados por su saber hacer. Cada ficha de producto indica el país de fabricación así como las maderas utilizadas."
+      },
+      "colours": {
+        "question": "¿Pueden variar los colores?",
+        "answer": "Sí, ligeramente. La madera es una materia viva: la veta y el tono difieren de una pieza a otra. Es la señal de un material natural, no un defecto de fabricación."
+      },
+      "paymentMethods": {
+        "question": "¿Qué medios de pago aceptan?",
+        "answer": "Visa, Mastercard, American Express, Apple Pay y Google Pay. Las transacciones están cifradas de extremo a extremo y nunca conservamos sus datos bancarios."
+      },
+      "modifyOrder": {
+        "question": "¿Puedo modificar o cancelar mi pedido?",
+        "answer": "Mientras el pedido no se haya enviado, escríbanos y lo modificamos o lo cancelamos. Una vez enviado, habrá que pasar por el procedimiento de devolución."
+      },
+      "giftCards": {
+        "question": "¿Ofrecen tarjetas regalo?",
+        "answer": "Sí, por importes de 25 $, 50 $, 100 $ y 150 $. Se envían por correo electrónico, son válidas dos años y pueden usarse en varias veces."
+      },
+      "taxes": {
+        "question": "¿Facturan impuestos?",
+        "answer": "Los precios mostrados son sin impuestos. El GST (5 %) y el QST (9,975 %) se añaden en el momento del pago, según su dirección de entrega."
+      },
+      "outsideQuebec": {
+        "question": "¿Envían fuera de Quebec?",
+        "answer": "Sí, a todo Canadá. Los plazos son de 3 a 8 días hábiles según la provincia. Todavía no realizamos envíos internacionales."
+      },
+      "trackOrder": {
+        "question": "¿Cómo sigo mi pedido?",
+        "answer": "Le enviamos un número de seguimiento por correo en cuanto se envía el paquete. También puede encontrarlo en todo momento en su cuenta, en «Mis pedidos»."
+      },
+      "damaged": {
+        "question": "¿Qué hago si un artículo llega dañado?",
+        "answer": "Escríbanos en las 48 horas siguientes con una foto. Le reenviamos el artículo o le reembolsamos, sin coste de devolución para usted."
+      },
+      "accountRequired": {
+        "question": "¿Debo crear una cuenta para pedir?",
+        "answer": "No. Se puede pedir como invitado. La cuenta sirve sobre todo para conservar sus pedidos, sus direcciones y sus favoritos de una visita a otra."
+      },
+      "dataUse": {
+        "question": "¿Cómo se usan mis datos?",
+        "answer": "Únicamente para tramitar sus pedidos y, si lo consiente, para enviarle nuestro boletín. No vendemos ni alquilamos sus datos. El detalle está en nuestra política de privacidad."
+      },
+      "deleteAccount": {
+        "question": "¿Cómo elimino mi cuenta?",
+        "answer": "Escríbanos desde la dirección de correo asociada a la cuenta. La eliminación se realiza en un plazo de 30 días, salvo los datos de facturación que la ley nos obliga a conservar."
+      }
+    }
+  },
+  "Contact": {
+    "metaTitle": "Contáctenos",
+    "metaDescription": "¿Una pregunta sobre un producto, un pedido o una devolución? Nuestro equipo está en Quebec y responde en un día hábil.",
+    "eyebrow": "Ayuda",
+    "title": "Contáctenos",
+    "intro": "Nuestro equipo está en Quebec y conoce cada producto del catálogo. Haga su pregunta, por precisa que sea: la edad de su hijo, el tamaño de una pieza, la compatibilidad de dos materiales.",
+    "formTitle": "Escríbanos",
+    "formIntro": "Todos los campos marcados son obligatorios. Nunca compartimos sus datos de contacto.",
+    "channels": {
+      "email": {
+        "title": "Correo electrónico",
+        "detail": "Respuesta en un día hábil"
+      },
+      "phone": {
+        "title": "Teléfono",
+        "detail": "De lunes a viernes"
+      },
+      "returns": {
+        "title": "Devoluciones",
+        "detail": "30 días para cambiar de opinión"
+      }
+    },
+    "hoursTitle": "Horario de atención",
+    "hours": [
+      {
+        "days": "De lunes a jueves",
+        "hours": "9 h – 17 h"
+      },
+      {
+        "days": "Viernes",
+        "hours": "9 h – 15 h"
+      },
+      {
+        "days": "Sábado y domingo",
+        "hours": "Cerrado"
+      }
+    ],
+    "hoursNote": "Hora del Este. Los pedidos se preparan todos los días hábiles.",
+    "workshopTitle": "Taller",
+    "workshopNote": "Nuestro taller prepara los pedidos pero no recibe visitas: no tenemos tienda física.",
+    "beforeWritingTitle": "Antes de escribir",
+    "beforeWritingDescription": "Puede que la respuesta ya esté ahí. Las <link>preguntas frecuentes completas</link> cubren el envío, las devoluciones y los materiales.",
+    "form": {
+      "name": "Su nombre",
+      "email": "Dirección de correo electrónico",
+      "subject": "Asunto",
+      "orderNumber": "Número de pedido",
+      "optional": "(opcional)",
+      "message": "Su mensaje",
+      "messagePlaceholder": "Díganos la edad de su hijo y lo que busca: le responderemos con más precisión.",
+      "submit": "Enviar el mensaje",
+      "sentTitle": "Mensaje registrado",
+      "sentDescription": "El envío real se conectará a nuestra herramienta de soporte. Mientras tanto, escríbanos directamente a <link></link>.",
+      "subjects": {
+        "advice": "Consejo de producto",
+        "tracking": "Seguimiento de pedido",
+        "return": "Devolución o cambio",
+        "billing": "Facturación",
+        "partnership": "Colaboración",
+        "other": "Otro"
+      }
+    }
+  },
+  "Blog": {
+    "metaTitle": "Blog",
+    "metaDescription": "Pautas Montessori concretas: acondicionar un espacio, elegir un material, seguir los periodos sensibles de su hijo.",
+    "eyebrow": "Blog",
+    "title": "Montessori, en la práctica",
+    "intro": "Artículos escritos por nuestro equipo y por educadoras de primera infancia. Nada de teoría por la teoría: lo que funciona de verdad en casa, a cada edad.",
+    "readingTime": "{minutes} min",
+    "read": "Leer",
+    "empty": "Todavía no hay ningún artículo en este idioma. Eche un vistazo a la tienda mientras los traducimos.",
+    "relatedTitle": "Seguir leyendo",
+    "backToBlog": "Volver al blog",
+    "publishedOn": "Publicado el {date}",
+    "byAuthor": "Por {author}",
+    "allArticles": "Todos los artículos",
+    "filterByTheme": "Filtrar por tema",
+    "noArticlesInTheme": "Ningún artículo en este tema por ahora.",
+    "newsletterTitle": "Reciba nuestras novedades y consejos",
+    "newsletterDescription": "Ideas de actividades, inspiración y ofertas exclusivas una vez al mes en su correo.",
+    "articleNewsletterTitle": "Un artículo al mes, ni uno más",
+    "articleNewsletterDescription": "Reciba nuestros consejos Montessori y nuestras novedades directamente en su correo.",
+    "readNext": "Para leer a continuación",
+    "readingTimeLong": "{minutes} min de lectura",
+    "notFoundTitle": "Artículo no encontrado",
+    "backToAll": "Todos los artículos"
+  },
+  "CmsPage": {
+    "lastUpdated": "Este documento se actualizó el {date}.",
+    "needsStore": "Esta página procede de la tienda Shopify. Conecte una tienda para mostrarla.",
+    "cmsHint": "Esta página se redactará en Shopify, en <em>Tienda en línea → Páginas</em>, con el handle <code></code>. Su contenido se mostrará aquí automáticamente una vez conectada la tienda.",
+    "backToShop": "Volver a la tienda"
+  },
+  "Legal": {
+    "eyebrow": "Información legal",
+    "lastUpdated": "Última actualización el {date}.",
+    "tableOfContents": "Índice"
+  }
+}

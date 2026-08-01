@@ -1,0 +1,221 @@
+{
+  "Shipping": {
+    "metaTitle": "Shipping and returns",
+    "metaDescription": "Delivery times, fees and zones, and how to return an item within 30 days.",
+    "eyebrow": "Help",
+    "title": "Shipping and returns",
+    "intro": "What you pay, when you receive it, and how to send an item back if the material does not suit your child.",
+    "highlights": {
+      "freeShipping": {
+        "title": "Free shipping over {amount}",
+        "detail": "Before tax, anywhere in Canada"
+      },
+      "preparation": {
+        "title": "Prepared in 24 to 48 h",
+        "detail": "Business days, from Longueuil"
+      },
+      "returns": {
+        "title": "30 days to change your mind",
+        "detail": "Return label provided"
+      }
+    },
+    "delaysTitle": "Times and fees by destination",
+    "delaysIntro": "Times run from shipping, not from ordering. Add 24 to 48 business hours of preparation.",
+    "tableDestination": "Destination",
+    "tableDelay": "Time after shipping",
+    "tableCost": "Fee",
+    "destinations": {
+      "montreal": { "zone": "Greater Montréal", "delay": "2 to 3 business days" },
+      "quebec": { "zone": "Rest of Québec", "delay": "2 to 5 business days" },
+      "ontarioMaritimes": { "zone": "Ontario and the Maritimes", "delay": "3 to 6 business days" },
+      "westTerritories": { "zone": "Western Canada and the territories", "delay": "5 to 8 business days" }
+    },
+    "feesNote": "The fees shown apply to an order under {amount} before tax. Above that, standard shipping is free whatever the destination. Bulky furniture — learning towers, shelves — may carry a surcharge, shown before payment.",
+    "returnsTitle": "Returning an item",
+    "returnsIntro": "You have 30 days from delivery. The item must be unused and complete — a toy a child tried once is still returnable, a toy chewed on for two weeks is not.",
+    "steps": [
+      {
+        "title": "Write to us",
+        "description": "Send an email to retours@petiteveilmontessori.ca with your order number and the item concerned. No form to fill in."
+      },
+      {
+        "title": "Get your label",
+        "description": "We answer within one business day with a prepaid label to print, and the address of the nearest drop-off point."
+      },
+      {
+        "title": "Repack the item",
+        "description": "In its original packaging if possible. The box does not have to be intact: what matters is that the item is complete and unused."
+      },
+      {
+        "title": "You are refunded",
+        "description": "To your original payment method, within 10 days of the parcel reaching the workshop. An email confirms the amount."
+      }
+    ],
+    "returnFeesTitle": "Return fee",
+    "returnFeesBody": "The return costs {amount}, deducted from the refund. It is free if the item is faulty, damaged on arrival, or if we sent the wrong one.",
+    "exchangesTitle": "Exchanges",
+    "exchangesBody": "We do not do direct exchanges: the return is refunded and you order again. It is faster, and it avoids holding an item in stock during transit.",
+    "exclusions": "Cannot be returned: gift cards and personalised items. This does not affect your legal warranties, described in our <link>terms and conditions</link>.",
+    "faqTitle": "Frequently asked questions",
+    "faq": {
+      "whenShipped": {
+        "question": "When is my order shipped?",
+        "answer": "Orders placed before 1 p.m. on a business day leave the next day. Weekend orders leave on Tuesday. You receive a tracking number by email as soon as the parcel leaves."
+      },
+      "pickupPoint": {
+        "question": "Can I have it delivered to a pickup point?",
+        "answer": "Yes. Choose the option at checkout: the list of pickup points near your postal code is shown automatically."
+      },
+      "markedDelivered": {
+        "question": "My parcel is marked delivered but I have not received it.",
+        "answer": "Check with your neighbours and at the back of the building first, then write to us within 7 days. We open an investigation with the carrier and reship the order if it stays missing."
+      },
+      "refusedParcel": {
+        "question": "What happens if I refuse the parcel?",
+        "answer": "It comes back to us and you are refunded for the goods, but the carrier's return fee remains yours. It is almost always better to accept the parcel and then use the return process."
+      },
+      "international": {
+        "question": "Do you ship internationally?",
+        "answer": "Not yet. We ship across Canada only. Opening to the United States is under consideration, with no date for now."
+      },
+      "outOfStockItem": {
+        "question": "An item in my order is out of stock. What happens?",
+        "answer": "We ship the rest of the order at no extra cost and refund the missing item. There is nothing for you to do."
+      }
+    },
+    "ctaTitle": "Unsure about your parcel?",
+    "ctaDescription": "Give us your order number: we can see where the shipment stands and answer within one business day.",
+    "ctaTrack": "Track my order",
+    "ctaWrite": "Write to us"
+  },
+  "OrderTracking": {
+    "metaTitle": "Order tracking",
+    "metaDescription": "Where to find your tracking link, what each status means and what to do if your parcel is late.",
+    "eyebrow": "Help",
+    "title": "Order tracking",
+    "intro": "Every order has its own tracking page, whose link is emailed to you. Here is how to find it, and what each status means.",
+    "findTitle": "Finding your tracking",
+    "findIntro": "Three routes lead to the same place. The first is fastest if you still have the email.",
+    "cards": {
+      "email": {
+        "title": "The shipping email",
+        "body": "Look for “Your order is on its way” in your inbox, junk folder included. The <strong>Track my order</strong> button opens the tracking page, with no need to sign in."
+      },
+      "account": {
+        "title": "Your account",
+        "body": "If you had an account when you ordered, all your orders are listed there with their status and their tracking link."
+      },
+      "carrier": {
+        "title": "The carrier",
+        "body": "The tracking number also works directly on the carrier's site, sometimes with a finer breakdown of the transit steps."
+      }
+    },
+    "accountCta": "See my orders",
+    "noAccountNote": "Ordered without creating an account and cannot find the email? Write to us with the name and delivery address: we will find the order and resend the link.",
+    "stagesTitle": "What each status means",
+    "stages": [
+      {
+        "status": "Order received",
+        "timing": "Immediate",
+        "description": "Payment is authorised and the order enters the preparation queue. An acknowledgement is emailed to you."
+      },
+      {
+        "status": "In preparation",
+        "timing": "24 to 48 business hours",
+        "description": "Every item is checked by hand at the Longueuil workshop before being packed. No tracking exists at this stage yet."
+      },
+      {
+        "status": "Shipped",
+        "timing": "2 to 8 business days",
+        "description": "The parcel is handed to the carrier. That is when you receive the tracking number by email."
+      },
+      {
+        "status": "Delivered",
+        "timing": "—",
+        "description": "The carrier confirms the handover. The status updates in your account within the hour."
+      }
+    ],
+    "lateTitle": "Your parcel is late",
+    "lateItems": [
+      {
+        "lead": "Tracking has not moved for 48 h.",
+        "body": "This is common between two sorting centres and usually clears on its own. Wait one more business day."
+      },
+      {
+        "lead": "The announced time is 3 business days past.",
+        "body": "Write to us: we open an investigation with the carrier, which usually takes 5 days."
+      },
+      {
+        "lead": "The parcel is marked delivered but cannot be found.",
+        "body": "Check with your neighbours and at the back of the building, then report it to us within 7 days. After that, the carrier refuses the claim."
+      }
+    ],
+    "ctaReport": "Report a problem",
+    "ctaDelays": "Times and fees"
+  },
+  "SecurePayments": {
+    "metaTitle": "Secure payments",
+    "metaDescription": "Accepted payment methods, transaction encryption, Québec taxes and what we never keep.",
+    "eyebrow": "Help",
+    "title": "Secure payments",
+    "intro": "How your payment is protected, what we see of your card — almost nothing — and how the total is worked out.",
+    "methodsTitle": "Accepted payment methods",
+    "methodsIntro": "All transactions are in Canadian dollars ({currency}). The final amount is shown before you confirm, taxes and shipping included.",
+    "guaranteesTitle": "What protects your payment",
+    "guarantees": {
+      "encryption": {
+        "title": "End-to-end encryption",
+        "description": "Every page is served over HTTPS and payment data travels encrypted to the processor. Nothing goes in the clear."
+      },
+      "noCard": {
+        "title": "We do not see your card",
+        "description": "The full number never passes through our servers. We only receive the result of the transaction and the last four digits."
+      },
+      "pci": {
+        "title": "PCI DSS compliance",
+        "description": "Payment is handled by a Level 1 PCI DSS certified provider, the highest level of the card industry standard."
+      },
+      "threeDs": {
+        "title": "3-D Secure authentication",
+        "description": "Your bank may ask for confirmation by app or code. That step shifts liability for fraud to the card issuer."
+      }
+    },
+    "taxesTitle": "Taxes and invoicing",
+    "taxesBody1": "Catalogue prices are shown before tax. At checkout we add 5 % GST and 9.975 % QST, that is 14.975 % in total for delivery in Québec. Other provinces are taxed under their own regime.",
+    "taxesBody2": "The order confirmation itemises each tax separately and carries our registration numbers. It is enough for an expense claim or a daycare's accounts.",
+    "giftCardsTitle": "Gift cards",
+    "giftCardsBody1": "Our gift cards are sent by email, valid for two years and usable over several orders. Any remaining balance stays on the card.",
+    "giftCardsBody2": "They can neither be refunded nor exchanged for cash, in line with Québec regulations on prepaid cards.",
+    "faqTitle": "Frequently asked questions",
+    "faq": {
+      "whenCharged": {
+        "question": "When am I charged?",
+        "answer": "When the order is confirmed. If an item then turns out to be unavailable, we refund that item without you having to ask."
+      },
+      "amountDiffers": {
+        "question": "Why does the displayed amount differ from the total paid?",
+        "answer": "Catalogue prices are before tax. GST (5 %) and QST (9.975 %) are added at checkout, based on your delivery address, along with shipping fees where applicable."
+      },
+      "cardDeclined": {
+        "question": "My card was declined, why?",
+        "answer": "We do not know the reason: only your bank does. Check the billing postal code, the expiry date and the card limit, then contact your institution."
+      },
+      "instalments": {
+        "question": "Can I pay in instalments?",
+        "answer": "Not yet. We are looking at adding a split-payment service, with no committed date."
+      },
+      "invoice": {
+        "question": "How do I get an invoice?",
+        "answer": "The order confirmation serves as the invoice and shows itemised taxes with our GST and QST numbers. You can also find it in your account, under “My orders”."
+      },
+      "doubleCharge": {
+        "question": "I see a double charge on my statement.",
+        "answer": "It is almost always a temporary authorisation that disappears within 3 to 5 business days. If the second charge persists beyond that, write to us with the date and the amount: we will trace it."
+      }
+    },
+    "ctaTitle": "Unsure about a transaction?",
+    "ctaDescription": "Do not sit with the question. Write to us with the date and the amount: we trace the payment and answer within one business day.",
+    "ctaWrite": "Write to us",
+    "ctaPrivacy": "Privacy policy"
+  }
+}

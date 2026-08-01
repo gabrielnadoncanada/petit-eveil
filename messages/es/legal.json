@@ -1,0 +1,164 @@
+{
+  "Privacy": {
+    "metaTitle": "Política de privacidad",
+    "metaDescription": "Qué datos recogemos, por qué, cuánto tiempo los conservamos y cómo ejercer sus derechos.",
+    "title": "Política de privacidad",
+    "description": "Lo que recogemos, por qué, con quién lo compartimos y cómo recuperar el control de sus datos.",
+    "footer": "Consulte también nuestras <terms>condiciones generales de venta</terms> y nuestra <shipping>política de envíos y devoluciones</shipping>.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "1. Quién es responsable de sus datos",
+        "body": "<p>Petit Éveil Montessori es responsable de la información personal recogida en este sitio. Estamos establecidos en Quebec y sujetos a la <em>Ley sobre la protección de la información personal en el sector privado</em> (Ley 25) así como a la <em>PIPEDA</em> federal.</p><p>Puede contactar con nuestro responsable de protección de datos en <a href=\"mailto:confidentialite@petiteveilmontessori.ca\">confidentialite@petiteveilmontessori.ca</a>.</p>"
+      },
+      {
+        "id": "data",
+        "title": "2. Los datos que recogemos",
+        "body": "<p>Solo recogemos lo necesario:</p><ul><li><strong>Pedido</strong> — nombre, dirección de entrega y de facturación, correo electrónico, número de teléfono.</li><li><strong>Pago</strong> — procesado por nuestro proveedor. Solo recibimos el resultado de la transacción y los cuatro últimos dígitos de la tarjeta. Nunca vemos el número completo.</li><li><strong>Cuenta de cliente</strong> — correo, contraseña cifrada, historial de pedidos, direcciones guardadas.</li><li><strong>Boletín</strong> — dirección de correo, únicamente si se suscribe.</li><li><strong>Navegación</strong> — páginas consultadas, dispositivo, origen de la visita, mediante cookies de medición de audiencia.</li></ul>"
+      },
+      {
+        "id": "purposes",
+        "title": "3. Por qué los usamos",
+        "body": "<ul><li>Tramitar, enviar y seguir sus pedidos.</li><li>Responder a sus preguntas y gestionar las devoluciones.</li><li>Prevenir el fraude y asegurar los pagos.</li><li>Enviarle nuestro boletín, si y solo si ha dado su consentimiento.</li><li>Comprender el uso del sitio para mejorarlo, a partir de datos agregados.</li></ul>"
+      },
+      {
+        "id": "sharing",
+        "title": "4. Con quién los compartimos",
+        "body": "<p>No vendemos ni alquilamos su información personal. Solo se transmite a los proveedores que hacen posible el servicio:</p><ul><li>La plataforma de comercio que aloja la tienda.</li><li>El procesador de pagos.</li><li>Los transportistas, para la entrega.</li><li>La herramienta de envío del boletín.</li><li>La herramienta de medición de audiencia.</li></ul><p>Algunos de estos proveedores alojan datos fuera de Quebec, en particular en Estados Unidos. Estas transferencias son objeto de una evaluación de impacto sobre la privacidad y de cláusulas contractuales de protección.</p>"
+      },
+      {
+        "id": "cookies",
+        "title": "5. Cookies",
+        "body": "<p>Las cookies estrictamente necesarias — carrito, sesión, seguridad — se instalan sin consentimiento, porque el sitio no puede funcionar sin ellas. Las cookies de medición de audiencia y de personalización solo se instalan tras su aceptación.</p><p>Puede retirar su consentimiento en cualquier momento desde la configuración de su navegador, o escribiéndonos.</p>"
+      },
+      {
+        "id": "retention",
+        "title": "6. Cuánto tiempo los conservamos",
+        "body": "<ul><li><strong>Pedidos y facturas</strong> — 7 años, como exigen las obligaciones fiscales canadienses.</li><li><strong>Cuenta de cliente</strong> — hasta su eliminación, y luego 30 días en copia de seguridad.</li><li><strong>Boletín</strong> — hasta que se dé de baja.</li><li><strong>Medición de audiencia</strong> — 14 meses como máximo.</li></ul>"
+      },
+      {
+        "id": "rights",
+        "title": "7. Sus derechos",
+        "body": "<p>En cualquier momento puede:</p><ul><li>solicitar el acceso a la información que conservamos;</li><li>solicitar su rectificación si la considera inexacta;</li><li>solicitar su supresión, sin perjuicio de nuestras obligaciones legales de conservación;</li><li>solicitar sus datos en un formato tecnológico estructurado;</li><li>retirar su consentimiento al boletín o a las cookies;</li><li>presentar una reclamación ante la Commission d’accès à l’information du Québec.</li></ul><p>Escriba a <a href=\"mailto:confidentialite@petiteveilmontessori.ca\">confidentialite@petiteveilmontessori.ca</a>: respondemos en un plazo máximo de 30 días.</p>"
+      },
+      {
+        "id": "security",
+        "title": "8. Seguridad",
+        "body": "<p>Los intercambios con el sitio están cifrados con TLS. Las contraseñas se almacenan como resúmenes criptográficos y nunca en claro. El acceso a los datos de pedido está limitado a las personas que lo necesitan para preparar sus paquetes. En caso de incidente de confidencialidad con riesgo de perjuicio grave, le informamos a usted y a la Commission d’accès à l’information.</p>"
+      },
+      {
+        "id": "children",
+        "title": "9. Menores",
+        "body": "<p>Nuestra tienda se dirige a adultos que compran para niños. Nunca recogemos conscientemente información de personas menores de 14 años. Si observa lo contrario, escríbanos y suprimiremos los datos afectados.</p>"
+      },
+      {
+        "id": "changes",
+        "title": "10. Modificaciones de esta política",
+        "body": "<p>Podemos actualizar esta política. La fecha de la última actualización figura en la parte superior de esta página. En caso de cambio importante que afecte a sus derechos, le informamos por correo antes de su entrada en vigor.</p>"
+      }
+    ]
+  },
+  "Terms": {
+    "metaTitle": "Condiciones generales de venta",
+    "metaDescription": "Objeto, precios, entrega, devoluciones, garantías y derecho aplicable a todo pedido realizado en este sitio.",
+    "title": "Condiciones generales de venta",
+    "description": "A qué se compromete al pedir, y a qué nos comprometemos al vender.",
+    "footer": "Consulte también nuestra <privacy>política de privacidad</privacy> y las <faq>preguntas frecuentes</faq>.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Objeto y aceptación",
+        "body": "<p>Las presentes condiciones rigen toda venta celebrada en este sitio entre Petit Éveil Montessori y el comprador. Realizar un pedido supone la aceptación plena de estas condiciones, en su versión vigente en la fecha del pedido.</p><p>Nuestros productos se dirigen a adultos. Todo pedido realizado por una persona menor de edad obliga al titular de la patria potestad.</p>"
+      },
+      {
+        "id": "products",
+        "title": "2. Productos y disponibilidad",
+        "body": "<p>Las fichas de producto describen los materiales, dimensiones y edades recomendadas con la mayor precisión posible. Al ser la madera una materia viva, la veta y el tono varían ligeramente de una pieza a otra: estas variaciones no constituyen un defecto.</p><p>Los productos se ofrecen hasta agotar existencias. Si un artículo deja de estar disponible después de su pedido, le informamos y le reembolsamos ese artículo íntegramente.</p>"
+      },
+      {
+        "id": "prices",
+        "title": "3. Precios e impuestos",
+        "body": "<p>Los precios se muestran en dólares canadienses, sin impuestos. El GST (5 %) y el QST (9,975 %) se calculan y se añaden en el momento del pago, según su dirección de entrega.</p><p>Podemos modificar nuestros precios en cualquier momento. El precio aplicable es el mostrado en el momento de validar el pedido.</p>"
+      },
+      {
+        "id": "orders",
+        "title": "4. Pedido y pago",
+        "body": "<p>El pedido es firme desde la autorización del pago. Le enviamos un acuse de recibo por correo; no equivale a una confirmación de envío.</p><p>Los pagos los procesa nuestro proveedor. Nunca conservamos su número de tarjeta. Nos reservamos el derecho de anular todo pedido que presente riesgo de fraude o un litigio de pago anterior.</p>"
+      },
+      {
+        "id": "delivery",
+        "title": "5. Entrega",
+        "body": "<ul><li><strong>Preparación</strong> — de 24 a 48 horas hábiles tras el pedido.</li><li><strong>Quebec</strong> — de 2 a 5 días hábiles.</li><li><strong>Resto de Canadá</strong> — de 3 a 8 días hábiles.</li><li><strong>Gastos</strong> — gratuitos a partir de {amount} de compra antes de impuestos.</li></ul><p>Estos plazos son indicativos y dependen del transportista. Un retraso no da derecho a anulación ni a indemnización, salvo si la entrega supera los 30 días desde el pedido.</p><p>Los riesgos de pérdida y deterioro se le transfieren al recibir el paquete. Si un artículo llega dañado, comuníquelo en un plazo de 48 horas con una foto: lo sustituimos o lo reembolsamos sin coste de devolución para usted.</p>"
+      },
+      {
+        "id": "returns",
+        "title": "6. Derecho de devolución",
+        "body": "<p>Dispone de <strong>30 días</strong> desde la recepción para cambiar de opinión. El artículo debe estar sin usar, completo y en su embalaje original.</p><p>Escríbanos y le enviaremos una etiqueta de devolución. El reembolso se realiza en el medio de pago original en los 10 días siguientes a la recepción de la devolución. Los gastos de devolución quedan a su cargo, salvo error por nuestra parte o producto defectuoso.</p><p>No pueden devolverse: las tarjetas regalo y los artículos personalizados.</p>"
+      },
+      {
+        "id": "warranties",
+        "title": "7. Garantías",
+        "body": "<p>Todos nuestros productos cuentan con la garantía legal de calidad prevista por la <em>Ley de protección del consumidor</em> de Quebec: un bien debe servir para un uso normal durante un tiempo razonable, atendiendo a su precio y a las condiciones de uso.</p><p>Ofrecemos además una garantía comercial de dos años sobre los defectos de fabricación de la madera y de los ensamblajes. No cubre el desgaste normal ni los daños causados por la humedad, una caída o un uso indebido.</p><p>Suministramos gratuitamente las piezas de repuesto de los productos que vendemos, mientras los vendamos.</p>"
+      },
+      {
+        "id": "safety",
+        "title": "8. Seguridad de uso",
+        "body": "<p>Nuestros materiales cumplen las normas EN71, ASTM y CPSIA. Respete siempre la edad recomendada indicada en la ficha de producto: algunos artículos contienen piezas pequeñas que presentan riesgo de asfixia.</p><p>El mobiliario destinado a ser escalado — torres de aprendizaje, tablas de equilibrio, estructuras — debe usarse bajo la supervisión directa de un adulto.</p>"
+      },
+      {
+        "id": "ip",
+        "title": "9. Propiedad intelectual",
+        "body": "<p>Los textos, fotografías, ilustraciones y elementos gráficos de este sitio son propiedad de Petit Éveil Montessori o de sus socios. Queda prohibida toda reproducción, incluso parcial, sin autorización escrita.</p>"
+      },
+      {
+        "id": "liability",
+        "title": "10. Responsabilidad",
+        "body": "<p>Nuestra responsabilidad se limita al importe del pedido en cuestión. No podrá exigirse por un uso indebido de un producto, ni por una indisponibilidad temporal del sitio debida al mantenimiento o a un caso de fuerza mayor.</p>"
+      },
+      {
+        "id": "law",
+        "title": "11. Derecho aplicable y litigios",
+        "body": "<p>Las presentes condiciones se rigen por el derecho aplicable en la provincia de Quebec. En caso de litigio, siempre privilegiamos un acuerdo amistoso: escríbanos primero.</p><p>A falta de acuerdo, los tribunales del distrito judicial de Montreal son los únicos competentes. También puede dirigirse a la Office de la protection du consommateur.</p>"
+      }
+    ]
+  },
+  "Accessibility": {
+    "metaTitle": "Accesibilidad",
+    "metaDescription": "Nuestro compromiso de accesibilidad, el nivel de conformidad alcanzado, las limitaciones conocidas y cómo comunicarnos un obstáculo.",
+    "title": "Accesibilidad",
+    "description": "Nuestro compromiso, el nivel de conformidad realmente alcanzado, las limitaciones que nos quedan por resolver y cómo comunicarnos un obstáculo.",
+    "footer": "¿Una pregunta que no tiene que ver con la accesibilidad? <contact>Escríbanos</contact>.",
+    "sections": [
+      {
+        "id": "commitment",
+        "title": "1. Nuestro compromiso",
+        "body": "<p>Petit Éveil Montessori quiere que su tienda pueda ser utilizada por todo el mundo, incluidas las personas que navegan con teclado, con un lector de pantalla, con mucho zoom o con un ratón impreciso.</p><p>La accesibilidad no es una casilla que se marca al final del proyecto: forma parte de la revisión de cada página antes de su publicación.</p>"
+      },
+      {
+        "id": "conformance",
+        "title": "2. Nivel de conformidad",
+        "body": "<p>Aspiramos al nivel <strong>AA de las WCAG 2.2</strong>. A día de hoy, el sitio es <strong>parcialmente conforme</strong>: la mayoría de los criterios se cumplen, pero quedan puntos por corregir. Se enumeran más abajo, sin minimizarlos.</p><p>Esta declaración se basa en una evaluación interna, no en una auditoría independiente. Está prevista una auditoría externa cuando el catálogo tenga su forma definitiva.</p>"
+      },
+      {
+        "id": "measures",
+        "title": "3. Lo que ya está en marcha",
+        "body": "<ul><li>Navegación completa con teclado, con un contorno de foco visible en cada elemento interactivo.</li><li>Estructura de títulos coherente y puntos de referencia (<code>header</code>, <code>nav</code>, <code>main</code>, <code>footer</code>) en todas las páginas.</li><li>Contrastes de texto verificados sobre los fondos crema, arena y oliva de nuestra paleta.</li><li>Texto alternativo en las imágenes con significado; las imágenes puramente decorativas se ocultan a los lectores de pantalla.</li><li>Mensajes de error y confirmaciones anunciados a las tecnologías de asistencia, especialmente en el carrito y los formularios de cuenta.</li><li>Maquetación fluida, legible hasta un 200 % de zoom y en pantalla estrecha, sin desplazamiento horizontal.</li><li>Etiquetas asociadas a cada campo de formulario, y botones cuyo texto describe la acción real.</li><li>Cada página se publica en los tres idiomas del sitio, con el atributo de idioma correspondiente, para que los lectores de pantalla pronuncien correctamente el contenido.</li></ul>"
+      },
+      {
+        "id": "limitations",
+        "title": "4. Limitaciones conocidas",
+        "body": "<p>Preferimos anunciar estos puntos antes que dejar que los descubra:</p><ul><li><strong>Ilustraciones temporales</strong> — los visuales de producto son ilustraciones provisionales a la espera de las fotografías definitivas. Su descripción deberá precisarse al sustituirlas.</li><li><strong>Pago</strong> — la página de pago está alojada por Shopify. Su accesibilidad depende de ese proveedor y escapa a nuestro control directo.</li><li><strong>Contenidos de terceros</strong> — los widgets externos que pudiéramos añadir más adelante (opiniones de clientes, chat) se verificarán antes de su integración.</li><li><strong>Auditoría externa</strong> — todavía no se ha realizado ninguna evaluación independiente.</li></ul>"
+      },
+      {
+        "id": "report",
+        "title": "5. Comunicar un obstáculo",
+        "body": "<p>Si una página le bloquea, díganoslo. Escriba a <a href=\"mailto:accessibilite@petiteveilmontessori.ca\">accessibilite@petiteveilmontessori.ca</a> indicando, si es posible, la dirección de la página, lo que intentaba hacer y la herramienta que utiliza.</p><p>Acusamos recibo en dos días hábiles y proponemos, cuando es necesario, una solución alternativa inmediata: realizar el pedido por correo o por teléfono.</p>"
+      },
+      {
+        "id": "alternatives",
+        "title": "6. Soluciones alternativas",
+        "body": "<p>Ningún pedido debe verse impedido por un obstáculo técnico. Si el sitio se le resiste, llámenos o escríbanos: tomamos el pedido con usted, a los mismos precios y en las mismas condiciones.</p>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "Home": {
+    "metaTitle": "Juguetes y mobiliario Montessori",
+    "heroTitle": "Aprender jugando,\ncrecer con autonomía",
+    "heroDescription": "Productos Montessori diseñados para acompañar el desarrollo natural de su hijo, a su propio ritmo y con confianza.",
+    "heroImageAlt": "Un niño usa una torre de aprendizaje de madera en una cocina luminosa",
+    "heroPrimaryCta": "Descubrir la tienda",
+    "heroSecondaryCta": "Saber más",
+    "bestSellersTitle": "Más vendidos",
+    "bestSellersLink": "Ver toda la tienda",
+    "testimonialsTitle": "Las familias confían en nosotros"
+  },
+  "TrustBar": {
+    "naturalMaterials": {
+      "title": "Materiales naturales",
+      "short": "Seguros y duraderos",
+      "long": "Madera certificada, pinturas al agua y acabados no tóxicos"
+    },
+    "independence": {
+      "title": "Fomenta la autonomía",
+      "short": "Confianza e independencia"
+    },
+    "sensory": {
+      "title": "Desarrollo sensorial",
+      "short": "Explorar, comprender, crecer"
+    },
+    "fastShipping": {
+      "title": "Envío rápido",
+      "short": "De 2 a 5 días hábiles"
+    },
+    "wholeChild": {
+      "title": "Desarrollo integral",
+      "long": "Cada material apoya la autonomía y la confianza en uno mismo"
+    },
+    "chosenWithCare": {
+      "title": "Elegido con cuidado",
+      "long": "Una selección rigurosa para garantizar calidad y durabilidad"
+    },
+    "securePayment": {
+      "title": "Pago seguro",
+      "long": "Transacciones cifradas y protección de datos"
+    }
+  },
+  "ValueProps": {
+    "title": "¿Por qué elegir Montessori?",
+    "pace": {
+      "title": "Respeto por su ritmo",
+      "description": "Cada niño avanza a su propio ritmo en un entorno afectuoso."
+    },
+    "independence": {
+      "title": "Autonomía",
+      "description": "Actividades pensadas para fomentar la independencia y la confianza cada día."
+    },
+    "development": {
+      "title": "Desarrollo integral",
+      "description": "Estimula la motricidad, el lenguaje, la concentración y la creatividad de forma natural."
+    },
+    "bond": {
+      "title": "Vínculo entre padres e hijos",
+      "description": "Momentos de calidad para crecer y florecer juntos."
+    }
+  },
+  "Categories": {
+    "fineMotor": { "title": "Motricidad fina", "tagline": "Explorar y manipular" },
+    "practicalLife": { "title": "Vida práctica", "tagline": "Hacerlo por sí mismo" },
+    "sensory": { "title": "Sensorial", "tagline": "Despertar los sentidos" },
+    "learning": { "title": "Aprendizaje", "tagline": "Comprender y avanzar" }
+  },
+  "Testimonials": {
+    "first": {
+      "name": "Marie D.",
+      "role": "Mamá de Léa, 2 años",
+      "quote": "¡La torre de aprendizaje transformó nuestro día a día en la cocina! Léa participa y está muy orgullosa de estar a nuestra altura."
+    },
+    "second": {
+      "name": "Julien P.",
+      "role": "Papá de Noé, 3 años",
+      "quote": "Juguetes preciosos, simples y eficaces. Se nota de verdad el impacto en su autonomía y su concentración."
+    },
+    "third": {
+      "name": "Sophie L.",
+      "role": "Mamá de Téo, 18 meses",
+      "quote": "Calidad excelente, materiales naturales y una atención al cliente encantadora. Los recomiendo sin dudarlo."
+    }
+  },
+  "Inspiration": {
+    "title": "Inspiración Montessori",
+    "followUs": "Síganos en Instagram"
+  },
+  "NewsletterSection": {
+    "title": "Reciba nuestras novedades y consejos",
+    "description": "Ideas de actividades, inspiración y ofertas exclusivas, una vez al mes en su correo."
+  }
+}

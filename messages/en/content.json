@@ -1,0 +1,279 @@
+{
+  "About": {
+    "metaTitle": "About",
+    "metaDescription": "Petit Éveil Montessori is an independent Québec shop. Our story, our selection criteria and our commitments on materials.",
+    "eyebrow": "Our story",
+    "title": "A shop born in a Montréal living room",
+    "intro1": "Petit Éveil Montessori is a small independent Québec business. We do not make everything, but we choose everything: every object in the catalogue was used by children for several months before it got in.",
+    "intro2": "Our work mostly consists of saying no. No to novelties that only fill a shelf, no to finishes that chip, no to objects a child cannot carry alone.",
+    "primaryCta": "Browse the shop",
+    "secondaryCta": "Read the blog",
+    "heroImageAlt": "A Montessori activity corner set up at child height",
+    "milestonesTitle": "Milestones",
+    "milestones": [
+      {
+        "year": "2019",
+        "title": "A coffee table in a Rosemont living room",
+        "description": "Camille, an early-childhood educator, builds a first activity tray for her daughter. Parents at the daycare ask for one."
+      },
+      {
+        "year": "2021",
+        "title": "The first partner workshops",
+        "description": "After two years of trials, six family workshops agree to produce for us, in the Eastern Townships, Portugal and Poland."
+      },
+      {
+        "year": "2023",
+        "title": "The Longueuil workshop",
+        "description": "We open our own preparation and quality-control space. Every parcel is checked by hand there before shipping."
+      },
+      {
+        "year": "2026",
+        "title": "More than 4,000 families supported",
+        "description": "The catalogue stays deliberately short: we turn down more products than we accept."
+      }
+    ],
+    "criteriaTitle": "How we choose a product",
+    "criteriaIntro": "Five criteria, applied in order. An object that fails the first is never assessed on the others, however pretty it may be.",
+    "criteria": [
+      "The material isolates a single difficulty at a time, so the child can work on it undistracted.",
+      "The child can check on their own whether they succeeded, without an adult having to say so.",
+      "Weight, size and grip match the hand of the target age.",
+      "The object still looks good after two years of real use, not just in a photo.",
+      "It can be repaired, sanded, oiled, then passed on to another child."
+    ],
+    "commitmentsTitle": "Our commitments",
+    "commitmentsIntro": "Verifiable promises, not intentions. If one of them is not kept on a product, write to us and we will pull it from the catalogue.",
+    "commitments": [
+      {
+        "title": "Traced wood species",
+        "description": "Beech, maple and birch from sustainably managed forests. Every batch comes with its certificate of origin."
+      },
+      {
+        "title": "Tested to EN71, ASTM and CPSIA",
+        "description": "Mechanical resistance, dye migration, small parts: tests are redone for every new production batch."
+      },
+      {
+        "title": "Solvent-free finishes",
+        "description": "Water-based paints, food-grade oils, plant waxes. Nothing that could not end up in the mouth of a two-year-old."
+      },
+      {
+        "title": "Packaging that composts",
+        "description": "Recycled cardboard, paper padding, fibre tape. No single-use plastic in our parcels since 2022."
+      },
+      {
+        "title": "Human-scale workshops",
+        "description": "We visit every partner workshop at least once a year and publish the list of manufacturing sites."
+      },
+      {
+        "title": "Repair before replacing",
+        "description": "We send spare parts free of charge for the products we sell, for as long as we sell them."
+      }
+    ],
+    "testimonialsTitle": "Families trust us",
+    "ctaTitle": "A question about a product?",
+    "ctaDescription": "We know every object in the catalogue and we know at what age it really works. Just ask.",
+    "ctaWrite": "Write to us",
+    "ctaFaq": "Read the FAQ"
+  },
+  "Faq": {
+    "metaTitle": "Frequently asked questions",
+    "metaDescription": "Recommended ages, material safety, delivery times, returns, payment: answers to the questions we are asked most often.",
+    "eyebrow": "Help",
+    "title": "Frequently asked questions",
+    "intro": "Everything worth knowing before you order, and what happens afterwards. If your question is not here, write to us: we answer within one business day.",
+    "navLabel": "Frequently asked questions sections",
+    "onThisPage": "On this page",
+    "contactTitle": "Can’t find your answer?",
+    "contactDescription": "Our team is based in Québec and knows every product in the catalogue. Ask your question, however specific.",
+    "contactCta": "Contact us",
+    "hints": {
+      "email": {
+        "title": "By email",
+        "detail": "Answer within 1 business day"
+      },
+      "advice": {
+        "title": "Product advice",
+        "detail": "Help choosing by age"
+      },
+      "tracking": {
+        "title": "Order tracking",
+        "detail": "Status and shipping times"
+      }
+    },
+    "sections": {
+      "products": "Products and materials",
+      "order": "Order and payment",
+      "shipping": "Shipping and returns",
+      "account": "Account and privacy"
+    },
+    "entries": {
+      "ages": {
+        "question": "From what age are these products suitable?",
+        "answer": "Every product page states the recommended age range. Our 1–3 years materials are designed to support your child from the moment they sit up until around their third birthday. You can also filter the shop by age."
+      },
+      "safety": {
+        "question": "Are the materials safe?",
+        "answer": "Yes. All our materials are tested to the strictest safety standards (EN71, ASTM, CPSIA). The wood comes from sustainably managed forests and the finishes contain no solvents or heavy metals."
+      },
+      "woodCare": {
+        "question": "How do I care for wooden toys?",
+        "answer": "Wipe with a damp cloth and dry immediately. Avoid the dishwasher, prolonged soaking and chemical products. A drop of linseed oil once a year is enough to revive the wood."
+      },
+      "deliveryTimes": {
+        "question": "What are the delivery times?",
+        "answer": "Orders are prepared within 24 to 48 business hours and delivered across Québec in 2 to 5 business days. Shipping is free on orders over 75 $ CAD."
+      },
+      "returns": {
+        "question": "Can I return an item?",
+        "answer": "You have 30 days to change your mind. The item must be in its original condition, with its packaging. Write to us and we will send you a return label."
+      },
+      "origin": {
+        "question": "Where do your products come from?",
+        "answer": "Our materials are made by small European and North American workshops selected for their craftsmanship. Every product page states the country of manufacture as well as the wood species used."
+      },
+      "colours": {
+        "question": "Can the colours vary?",
+        "answer": "Yes, slightly. Wood is a living material: the grain and the tone differ from one piece to another. That is the mark of a natural material, not a manufacturing defect."
+      },
+      "paymentMethods": {
+        "question": "Which payment methods do you accept?",
+        "answer": "Visa, Mastercard, American Express, Apple Pay and Google Pay. Transactions are encrypted end to end and we never store your banking details."
+      },
+      "modifyOrder": {
+        "question": "Can I change or cancel my order?",
+        "answer": "As long as the order has not shipped, write to us and we will change or cancel it. Once shipped, you will need to go through the return process."
+      },
+      "giftCards": {
+        "question": "Do you offer gift cards?",
+        "answer": "Yes, in amounts of 25 $, 50 $, 100 $ and 150 $. They are sent by email, valid for two years and usable over several orders."
+      },
+      "taxes": {
+        "question": "Do you charge taxes?",
+        "answer": "Displayed prices are before tax. GST (5 %) and QST (9.975 %) are added at checkout, based on your delivery address."
+      },
+      "outsideQuebec": {
+        "question": "Do you ship outside Québec?",
+        "answer": "Yes, anywhere in Canada. Times range from 3 to 8 business days depending on the province. We do not ship internationally yet."
+      },
+      "trackOrder": {
+        "question": "How do I track my order?",
+        "answer": "A tracking number is emailed to you as soon as the parcel ships. You can also find it at any time in your account, under “My orders”."
+      },
+      "damaged": {
+        "question": "What if an item arrives damaged?",
+        "answer": "Write to us within 48 hours with a photo. We will send the item again or refund you, with no return cost on your side."
+      },
+      "accountRequired": {
+        "question": "Do I need an account to order?",
+        "answer": "No. You can order as a guest. The account is mainly there to keep your orders, addresses and favourites from one visit to the next."
+      },
+      "dataUse": {
+        "question": "How is my data used?",
+        "answer": "Only to process your orders and, if you consent to it, to send you our newsletter. We neither sell nor rent your data. The details are in our privacy policy."
+      },
+      "deleteAccount": {
+        "question": "How do I delete my account?",
+        "answer": "Write to us from the email address linked to the account. Deletion is completed within 30 days, except for billing data the law requires us to keep."
+      }
+    }
+  },
+  "Contact": {
+    "metaTitle": "Contact us",
+    "metaDescription": "A question about a product, an order or a return? Our team is based in Québec and answers within one business day.",
+    "eyebrow": "Help",
+    "title": "Contact us",
+    "intro": "Our team is based in Québec and knows every product in the catalogue. Ask your question, however specific: your child’s age, the size of a piece, whether two materials work together.",
+    "formTitle": "Write to us",
+    "formIntro": "All marked fields are required. We never share your contact details.",
+    "channels": {
+      "email": {
+        "title": "Email",
+        "detail": "Answer within one business day"
+      },
+      "phone": {
+        "title": "Phone",
+        "detail": "Monday to Friday"
+      },
+      "returns": {
+        "title": "Returns",
+        "detail": "30 days to change your mind"
+      }
+    },
+    "hoursTitle": "Opening hours",
+    "hours": [
+      {
+        "days": "Monday to Thursday",
+        "hours": "9 a.m. – 5 p.m."
+      },
+      {
+        "days": "Friday",
+        "hours": "9 a.m. – 3 p.m."
+      },
+      {
+        "days": "Saturday and Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "hoursNote": "Eastern Time. Orders are prepared every business day.",
+    "workshopTitle": "Workshop",
+    "workshopNote": "Our workshop prepares orders but does not host visits: we have no physical store.",
+    "beforeWritingTitle": "Before writing",
+    "beforeWritingDescription": "The answer may already be there. The <link>full FAQ</link> covers shipping, returns and materials.",
+    "form": {
+      "name": "Your name",
+      "email": "Email address",
+      "subject": "Subject",
+      "orderNumber": "Order number",
+      "optional": "(optional)",
+      "message": "Your message",
+      "messagePlaceholder": "Tell us your child’s age and what you are looking for: we will answer more precisely.",
+      "submit": "Send the message",
+      "sentTitle": "Message recorded",
+      "sentDescription": "Real sending will be wired to our support tool. In the meantime, write to us directly at <link></link>.",
+      "subjects": {
+        "advice": "Product advice",
+        "tracking": "Order tracking",
+        "return": "Return or exchange",
+        "billing": "Billing",
+        "partnership": "Partnership",
+        "other": "Other"
+      }
+    }
+  },
+  "Blog": {
+    "metaTitle": "Blog",
+    "metaDescription": "Practical Montessori guidance: setting up a space, choosing a material, following your child’s sensitive periods.",
+    "eyebrow": "Blog",
+    "title": "Montessori, in practice",
+    "intro": "Articles written by our team and by early-childhood educators. No theory for the sake of theory: what actually works at home, at each age.",
+    "readingTime": "{minutes} min",
+    "read": "Read",
+    "empty": "No article in this language yet. Take a look at the shop while we translate them.",
+    "relatedTitle": "Keep reading",
+    "backToBlog": "Back to the blog",
+    "publishedOn": "Published on {date}",
+    "byAuthor": "By {author}",
+    "allArticles": "All articles",
+    "filterByTheme": "Filter by theme",
+    "noArticlesInTheme": "No article in this theme for now.",
+    "newsletterTitle": "Get our new arrivals and tips",
+    "newsletterDescription": "Activity ideas, inspiration and exclusive offers once a month in your inbox.",
+    "articleNewsletterTitle": "One article a month, not one more",
+    "articleNewsletterDescription": "Get our Montessori tips and new arrivals straight to your inbox.",
+    "readNext": "Read next",
+    "readingTimeLong": "{minutes} min read",
+    "notFoundTitle": "Article not found",
+    "backToAll": "All articles"
+  },
+  "CmsPage": {
+    "lastUpdated": "This document was last updated on {date}.",
+    "needsStore": "This page comes from the Shopify store. Connect a store to display it.",
+    "cmsHint": "This page will be written in Shopify, under <em>Online Store → Pages</em>, with the handle <code></code>. Its content will show here automatically once the store is connected.",
+    "backToShop": "Back to the shop"
+  },
+  "Legal": {
+    "eyebrow": "Legal information",
+    "lastUpdated": "Last updated on {date}.",
+    "tableOfContents": "Contents"
+  }
+}

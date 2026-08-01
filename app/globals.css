@@ -1,0 +1,212 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Petit Éveil Montessori design tokens.
+ * Palette, radii and type scale come from moodboard/style-guide.png.
+ */
+:root {
+  /* Brand palette */
+  --cream: #f7f4ee;
+  --olive: #4e5a43;
+  --sage: #8fa086;
+  --terracotta: #c86e4a;
+  --sand: #ebdcc6;
+  --taupe: #d8d2c7;
+  --charcoal: #2b2b2b;
+
+  /* Soft accents, used sparingly */
+  --mustard: #e0b25b;
+  --sage-blue: #6f8fa7;
+  --blush: #e7c6bc;
+  --mint: #cfe3d6;
+  --lavender: #bdb8ce;
+
+  /* Semantic tokens consumed by the shadcn components */
+  --background: var(--cream);
+  --foreground: var(--charcoal);
+  --card: #ffffff;
+  --card-foreground: var(--charcoal);
+  --popover: #ffffff;
+  --popover-foreground: var(--charcoal);
+  --primary: var(--olive);
+  --primary-foreground: var(--cream);
+  --secondary: var(--sand);
+  --secondary-foreground: var(--olive);
+  --muted: #efeae0;
+  --muted-foreground: #6f6b62;
+  --accent: #efe7da;
+  --accent-foreground: var(--charcoal);
+  --destructive: #b3402a;
+  --destructive-foreground: #ffffff;
+  --border: var(--taupe);
+  --input: var(--taupe);
+  --ring: var(--sage);
+
+  /* Warm band behind the hero — sand laid lightly over the cream page, so the
+     photo can fade into it without a visible seam. */
+  --hero-band: #f4efe5;
+
+  /* Ratings and stock indicators */
+  --star: var(--mustard);
+  --success: #5b7a52;
+
+  /* 12px base yields 16px cards, 12px buttons, 10px inputs — see style guide §4 */
+  --radius: 12px;
+
+  --sidebar: #ffffff;
+  --sidebar-foreground: var(--charcoal);
+  --sidebar-primary: var(--olive);
+  --sidebar-primary-foreground: var(--cream);
+  --sidebar-accent: #efe7da;
+  --sidebar-accent-foreground: var(--charcoal);
+  --sidebar-border: var(--taupe);
+  --sidebar-ring: var(--sage);
+
+  --chart-1: var(--olive);
+  --chart-2: var(--sage);
+  --chart-3: var(--terracotta);
+  --chart-4: var(--mustard);
+  --chart-5: var(--sage-blue);
+}
+
+.dark {
+  --background: #1f2019;
+  --foreground: #ece7dd;
+  --card: #262820;
+  --card-foreground: #ece7dd;
+  --popover: #262820;
+  --popover-foreground: #ece7dd;
+  --primary: #a7b89a;
+  --primary-foreground: #1f2019;
+  --secondary: #33362b;
+  --secondary-foreground: #ece7dd;
+  --muted: #2e3128;
+  --muted-foreground: #a8a397;
+  --accent: #33362b;
+  --accent-foreground: #ece7dd;
+  --destructive: #d4674f;
+  --destructive-foreground: #1f2019;
+  --border: #3c4034;
+  --input: #3c4034;
+  --ring: #8fa086;
+
+  --sidebar: #262820;
+  --sidebar-foreground: #ece7dd;
+  --sidebar-primary: #a7b89a;
+  --sidebar-primary-foreground: #1f2019;
+  --sidebar-accent: #33362b;
+  --sidebar-accent-foreground: #ece7dd;
+  --sidebar-border: #3c4034;
+  --sidebar-ring: #8fa086;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-cream: var(--cream);
+  --color-olive: var(--olive);
+  --color-sage: var(--sage);
+  --color-terracotta: var(--terracotta);
+  --color-sand: var(--sand);
+  --color-taupe: var(--taupe);
+  --color-charcoal: var(--charcoal);
+  --color-mustard: var(--mustard);
+  --color-sage-blue: var(--sage-blue);
+  --color-blush: var(--blush);
+  --color-mint: var(--mint);
+  --color-lavender: var(--lavender);
+  --color-hero-band: var(--hero-band);
+  --color-star: var(--star);
+  --color-success: var(--success);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-playfair), ui-serif, Georgia, serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 12px);
+
+  /* Style guide §6 — soft, diffuse elevation only */
+  --shadow-soft: 0 2px 8px rgb(0 0 0 / 0.06);
+  --shadow-medium: 0 8px 24px rgb(0 0 0 / 0.08);
+  --shadow-float: 0 16px 40px rgb(0 0 0 / 0.1);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  /* Style guide §3 — corps de texte : Poppins Regular 16/26 */
+  body {
+    @apply bg-background font-sans text-base leading-[1.625] text-foreground antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+
+  /* Style guide §3 — the display scale is set tight, body copy stays airy.
+     Line heights are ratios so the mobile step keeps the same rhythm. */
+
+  /* H1 · Playfair Display Bold · 48/56 · -0.5% */
+  h1 {
+    @apply text-4xl leading-[1.167] font-bold tracking-[-0.005em] sm:text-5xl;
+  }
+
+  /* H2 · Playfair Display Bold · 32/40 · -0.2% */
+  h2 {
+    @apply text-[1.75rem] leading-[1.25] font-bold tracking-[-0.002em] sm:text-[2rem];
+  }
+
+  /* H3 · Playfair Display SemiBold · 24/32 */
+  h3 {
+    @apply text-2xl leading-[1.333] font-semibold;
+  }
+}
+
+@supports (font: -apple-system-body) and (-webkit-appearance: none) {
+  img[loading="lazy"] {
+    clip-path: inset(0.6px);
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "Shop": {
+    "metaTitle": "Tienda",
+    "title": "Toda la tienda",
+    "description": "Materiales Montessori de madera, ordenados por edad, habilidad y material. Filtre para encontrar lo que le conviene hoy a su hijo.",
+    "searchTitle": "Resultados de «{query}»",
+    "searchDescription": "{count, plural, =0 {Ningún producto coincide con esta búsqueda.} one {# producto coincide con esta búsqueda.} other {# productos coinciden con esta búsqueda.}}",
+    "resultsCount": "{count, plural, =0 {Ningún producto} one {# producto} other {# productos}}",
+    "emptyTitle": "Ningún producto coincide",
+    "emptyWithFilters": "Pruebe a ampliar sus criterios o a quitar un filtro.",
+    "emptyWithoutFilters": "Esta colección está vacía por ahora. Vuelva pronto.",
+    "collectionFallbackDescription": "Descubra nuestra selección de materiales Montessori en esta colección.",
+    "faqTitle": "Preguntas frecuentes",
+    "collectionTagline": "Diseñados para crecer con su hijo.",
+    "breadcrumbHome": "Inicio",
+    "breadcrumbShop": "Tienda",
+    "searchResultsTitle": "Resultados de búsqueda",
+    "searchNoMatch": "Ningún producto coincide con ",
+    "searchMatchCount": "{count, plural, one {# producto para } other {# productos para }}",
+    "searchQuoted": "«{query}»"
+  },
+  "Filters": {
+    "openFilters": "Filtrar",
+    "sheetTitle": "Filtros",
+    "reset": "Restablecer los filtros",
+    "clearAll": "Borrar todo",
+    "removeFilter": "Quitar el filtro {label}",
+    "price": "Precio",
+    "availability": "Disponibilidad",
+    "inStock": "En stock",
+    "priceUnder": "Menos de {max}",
+    "priceBetween": "De {min} a {max}",
+    "priceOver": "{min} y más",
+    "groups": {
+      "categorie": {
+        "title": "Categorías",
+        "vie-pratique": "Vida práctica",
+        "sensoriel": "Sensorial",
+        "motricite-fine": "Motricidad fina",
+        "jeux-eveil": "Juegos de descubrimiento",
+        "livres-cartes": "Libros y tarjetas"
+      },
+      "age": {
+        "title": "Edad",
+        "0-12-mois": "0–12 meses",
+        "12-18-mois": "12–18 meses",
+        "18-24-mois": "18–24 meses",
+        "24-36-mois": "24–36 meses",
+        "3-6-ans": "3–6 años"
+      },
+      "matiere": {
+        "title": "Material",
+        "bois": "Madera",
+        "silicone": "Silicona",
+        "tissu": "Tela",
+        "metal": "Metal"
+      },
+      "dev": {
+        "title": "Desarrollo",
+        "motricite-fine": "Motricidad fina",
+        "autonomie": "Autonomía",
+        "sensoriel": "Sensorial",
+        "concentration": "Concentración",
+        "langage": "Lenguaje"
+      }
+    }
+  },
+  "Sorting": {
+    "label": "Ordenar por:",
+    "relevance": "Relevancia",
+    "bestSelling": "Más vendidos",
+    "newest": "Novedades",
+    "priceAsc": "Precio, de menor a mayor",
+    "priceDesc": "Precio, de mayor a menor"
+  },
+  "Product": {
+    "addToCart": "Añadir al carrito",
+    "add": "Añadir",
+    "addedToCart": "Añadido al carrito",
+    "chooseOptions": "Elegir las opciones",
+    "chooseAnOption": "Elija una opción",
+    "outOfStock": "Agotado",
+    "comingSoon": "Próximamente",
+    "buyNow": "Comprar ahora",
+    "addToFavorites": "Añadir {title} a favoritos",
+    "badgeSale": "Oferta",
+    "badgeNew": "Nuevo",
+    "badgeSoon": "Pronto",
+    "badgeOut": "Agotado",
+    "decreaseQuantity": "Reducir la cantidad",
+    "increaseQuantity": "Aumentar la cantidad",
+    "previousImage": "Imagen anterior",
+    "nextImage": "Imagen siguiente",
+    "viewImage": "Ver la imagen {index} de {total}",
+    "optionUnavailable": "{option} {value} (agotado)",
+    "optionAvailable": "{option} {value}",
+    "cannotAdd": "No se ha podido añadir este artículo al carrito.",
+    "tabs": {
+      "description": "Descripción",
+      "dimensions": "Dimensiones",
+      "shipping": "Envío",
+      "care": "Cuidado"
+    },
+    "shippingCopy": "<p>Los pedidos se preparan en 24 a 48 horas hábiles y se envían a todo Quebec en 2 a 5 días hábiles.</p><p>El envío es gratuito a partir de 75 $ CAD de compra. Dispone de 30 días para cambiar de opinión: el artículo debe volver en su estado original, con su embalaje.</p>",
+    "careCopy": "<p>Limpie la madera con un paño ligeramente húmedo y séquela de inmediato. Evite el lavavajillas, la inmersión prolongada y los productos químicos.</p><p>Una vez al año, una gota de aceite de linaza aviva el tono y protege la superficie. Guárdelo lejos de fuentes de calor directo.</p>",
+    "dimensionsFallback": "<p>Las dimensiones exactas figuran en el embalaje y varían ligeramente de una pieza a otra, ya que la madera es un material vivo.</p><p>Escríbanos si necesita una medida precisa antes de pedir — mediremos la pieza por usted.</p>",
+    "relatedTitle": "También le puede gustar",
+    "backToShop": "Volver a la tienda",
+    "inStock": "En stock",
+    "freeShippingOver": "Envío gratuito a partir de {amount}",
+    "returns": "30 días para cambiar de opinión",
+    "bestSeller": "Más vendido",
+    "parentsFavourite": "Favorito de los padres",
+    "notOnSaleYet": "Este modelo aún no está a la venta.",
+    "deliveryEstimate": "Entrega estimada: de 2 a 5 días hábiles",
+    "assurance": {
+      "materials": {
+        "title": "Materiales naturales",
+        "description": "Madera certificada FSC®"
+      },
+      "shipping": {
+        "title": "Envío rápido",
+        "description": "De 2 a 5 días hábiles"
+      },
+      "payment": {
+        "title": "Pago seguro",
+        "description": "Visa, Mastercard, Amex"
+      }
+    }
+  },
+  "Reviews": {
+    "title": "Opiniones de nuestros pequeños exploradores",
+    "outOf": "{count, plural, one {sobre # opinión} other {sobre # opiniones}}",
+    "verifiedPurchase": "Compra verificada",
+    "ratingLabel": "{value} sobre 5",
+    "ratingLabelWithCount": "{value} sobre 5, {count, plural, one {# opinión} other {# opiniones}}"
+  },
+  "Cart": {
+    "metaTitle": "Su carrito",
+    "intro": "Elecciones meditadas para acompañar la independencia y el desarrollo de su hijo.",
+    "suggestionsTitle": "También le puede gustar",
+    "title": "Su carrito",
+    "triggerEmpty": "Carrito, vacío",
+    "triggerFilled": "{count, plural, one {Carrito — # artículo} other {Carrito — # artículos}}",
+    "emptyTitle": "Su carrito está vacío",
+    "emptyDescription": "Explore nuestros materiales para acompañar a su hijo.",
+    "browseShop": "Descubrir la tienda",
+    "product": "Producto",
+    "unitPrice": "Precio unitario",
+    "quantity": "Cantidad",
+    "lineSubtotal": "Subtotal",
+    "inStock": "En stock",
+    "deliveryEstimate": "Entrega en 2 a 5 días hábiles",
+    "orderSummary": "Resumen del pedido",
+    "subtotal": "Subtotal",
+    "shipping": "Envío",
+    "calculatedNext": "Calculado en el paso siguiente",
+    "estimatedTaxes": "Impuestos estimados",
+    "estimatedTotal": "Total estimado",
+    "total": "Total",
+    "checkout": "Pasar por caja",
+    "viewFullCart": "Ver el carrito detallado",
+    "continueShopping": "Seguir comprando",
+    "promoCode": "Código promocional",
+    "apply": "Aplicar",
+    "remove": "Quitar {title} del carrito",
+    "notFound": "Carrito no encontrado.",
+    "itemNotFound": "Artículo no encontrado en el carrito.",
+    "cannotRemove": "No se ha podido quitar este artículo del carrito.",
+    "cannotUpdate": "No se ha podido modificar la cantidad.",
+    "freeShippingUnlocked": "¡Su envío es gratuito!",
+    "freeShippingRemaining": "Le faltan <strong>{amount}</strong> para conseguir el envío gratuito",
+    "freeShippingProgress": "Progreso hacia el envío gratuito, en {currency}",
+    "reassurance": {
+      "securePayment": {
+        "title": "Pago seguro",
+        "description": "Transacciones cifradas de extremo a extremo"
+      },
+      "fastShipping": {
+        "title": "Envío rápido",
+        "description": "De 2 a 5 días hábiles"
+      },
+      "easyReturns": {
+        "title": "Devoluciones fáciles",
+        "description": "30 días para cambiar de opinión"
+      }
+    }
+  }
+}

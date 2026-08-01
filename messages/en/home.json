@@ -1,0 +1,94 @@
+{
+  "Home": {
+    "metaTitle": "Montessori toys and furniture",
+    "heroTitle": "Learn through play,\ngrow through independence",
+    "heroDescription": "Montessori products designed to support your child’s natural development, at their own pace and with confidence.",
+    "heroImageAlt": "A child using a wooden learning tower in a bright kitchen",
+    "heroPrimaryCta": "Browse the shop",
+    "heroSecondaryCta": "Learn more",
+    "bestSellersTitle": "Best sellers",
+    "bestSellersLink": "See the whole shop",
+    "testimonialsTitle": "Families trust us"
+  },
+  "TrustBar": {
+    "naturalMaterials": {
+      "title": "Natural materials",
+      "short": "Safe and durable",
+      "long": "Certified wood, water-based paints and non-toxic finishes"
+    },
+    "independence": {
+      "title": "Builds independence",
+      "short": "Confidence and autonomy"
+    },
+    "sensory": {
+      "title": "Sensory development",
+      "short": "Explore, understand, grow"
+    },
+    "fastShipping": {
+      "title": "Fast shipping",
+      "short": "2 to 5 business days"
+    },
+    "wholeChild": {
+      "title": "Whole-child development",
+      "long": "Every material supports independence and self-confidence"
+    },
+    "chosenWithCare": {
+      "title": "Chosen with care",
+      "long": "A rigorous selection to guarantee quality and durability"
+    },
+    "securePayment": {
+      "title": "Secure payment",
+      "long": "Encrypted transactions and data protection"
+    }
+  },
+  "ValueProps": {
+    "title": "Why choose Montessori?",
+    "pace": {
+      "title": "Respecting their pace",
+      "description": "Every child progresses at their own pace in a caring environment."
+    },
+    "independence": {
+      "title": "Independence",
+      "description": "Activities designed to encourage day-to-day independence and confidence."
+    },
+    "development": {
+      "title": "Whole-child development",
+      "description": "Stimulates motor skills, language, focus and creativity, naturally."
+    },
+    "bond": {
+      "title": "Parent-child bond",
+      "description": "Quality time to grow and flourish together."
+    }
+  },
+  "Categories": {
+    "fineMotor": { "title": "Fine motor skills", "tagline": "Explore and handle" },
+    "practicalLife": { "title": "Practical life", "tagline": "Do it yourself" },
+    "sensory": { "title": "Sensory", "tagline": "Awaken the senses" },
+    "learning": { "title": "Learning", "tagline": "Understand and progress" }
+  },
+  "Testimonials": {
+    "first": {
+      "name": "Marie D.",
+      "role": "Mum of Léa, 2 years old",
+      "quote": "The learning tower transformed our days in the kitchen! Léa joins in and is so proud to be at our height."
+    },
+    "second": {
+      "name": "Julien P.",
+      "role": "Dad of Noé, 3 years old",
+      "quote": "Beautiful toys, simple and effective. You can really see the impact on his independence and focus."
+    },
+    "third": {
+      "name": "Sophie L.",
+      "role": "Mum of Téo, 18 months",
+      "quote": "Top quality, natural materials and lovely customer service. I recommend them without hesitation!"
+    }
+  },
+  "Inspiration": {
+    "title": "Montessori inspiration",
+    "followUs": "Follow us on Instagram"
+  },
+  "NewsletterSection": {
+    "title": "Get our new arrivals and tips",
+    "description": "Activity ideas, inspiration and exclusive offers, once a month in your inbox."
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "Account": {
+    "metaTitle": "Mi cuenta",
+    "metaDescription": "Siga sus pedidos, gestione sus direcciones y encuentre sus favoritos.",
+    "eyebrow": "Mi cuenta",
+    "title": "Mi cuenta",
+    "greeting": "Hola {name}",
+    "signOut": "Cerrar sesión",
+    "signIn": "Iniciar sesión",
+    "continueShopping": "Seguir comprando",
+    "browseShop": "Descubrir la tienda",
+    "staleSession": "Su sesión ha caducado. Vuelva a iniciar sesión para recuperar sus pedidos y sus direcciones.",
+    "signedOutIntro": "Inicie sesión para seguir sus pedidos, gestionar sus direcciones y encontrar sus favoritos.",
+    "needsStore": "Las cuentas de cliente las gestiona Shopify. Esta página mostrará sus pedidos, sus direcciones y sus favoritos en cuanto la tienda esté conectada.",
+    "ordersTitle": "Mis pedidos",
+    "noOrders": "Todavía no ha realizado ningún pedido.",
+    "orderNumber": "Pedido n.º {number}",
+    "trackOrder": "Seguir el pedido",
+    "addressTitle": "Dirección de entrega",
+    "noAddress": "Ninguna dirección guardada por ahora.",
+    "favouritesTitle": "Mis favoritos",
+    "favouritesNote": "Los favoritos se guardan en este navegador. Aparecerán aquí una vez sincronizados con su cuenta.",
+    "fulfillment": {
+      "FULFILLED": "Entregado",
+      "IN_PROGRESS": "En preparación",
+      "PARTIALLY_FULFILLED": "Parcialmente enviado",
+      "UNFULFILLED": "Pendiente de envío",
+      "RESTOCKED": "Repuesto en stock"
+    },
+    "financial": {
+      "PAID": "Pagado",
+      "PARTIALLY_PAID": "Parcialmente pagado",
+      "PENDING": "Pago pendiente",
+      "REFUNDED": "Reembolsado",
+      "PARTIALLY_REFUNDED": "Parcialmente reembolsado",
+      "VOIDED": "Anulado"
+    },
+    "benefits": {
+      "orders": {
+        "title": "Sus pedidos de un vistazo",
+        "description": "Seguimiento de envío, facturas e historial de compras."
+      },
+      "favourites": {
+        "title": "Sus favoritos conservados",
+        "description": "Recupere los materiales que le gustaron de una visita a otra."
+      },
+      "checkout": {
+        "title": "Un pago más rápido",
+        "description": "Direcciones guardadas, ningún dato bancario almacenado."
+      }
+    },
+    "shellQuote": "Su cuenta es, sobre todo, tiempo ganado en el próximo pedido.",
+    "login": {
+      "metaTitle": "Iniciar sesión",
+      "metaDescription": "Inicie sesión en su cuenta Petit Éveil Montessori para seguir sus pedidos y gestionar sus direcciones.",
+      "title": "Iniciar sesión",
+      "description": "Recupere sus pedidos, sus direcciones y sus favoritos donde los dejó.",
+      "email": "Dirección de correo electrónico",
+      "emailPlaceholder": "usted@ejemplo.ca",
+      "password": "Contraseña",
+      "forgot": "¿Olvidada?",
+      "showPassword": "Mostrar la contraseña",
+      "hidePassword": "Ocultar la contraseña",
+      "submit": "Iniciar sesión",
+      "noAccount": "¿Todavía no tiene cuenta?",
+      "createAccount": "Crear una cuenta",
+      "footer": "¿Todavía no tiene cuenta? <register>Crear una cuenta</register> — o <guest>pedir como invitado</guest>."
+    },
+    "register": {
+      "metaTitle": "Crear una cuenta",
+      "metaDescription": "Cree su cuenta Petit Éveil Montessori para seguir sus pedidos y pagar más rápido.",
+      "title": "Crear una cuenta",
+      "description": "Un minuto ahora, ganado en cada pedido futuro.",
+      "firstName": "Nombre",
+      "lastName": "Apellido",
+      "email": "Dirección de correo electrónico",
+      "emailPlaceholder": "usted@ejemplo.ca",
+      "password": "Contraseña",
+      "passwordPlaceholder": "Al menos 8 caracteres",
+      "passwordHint": "Al menos 8 caracteres. Evite una contraseña ya usada en otro sitio.",
+      "marketing": "Deseo recibir el boletín mensual: consejos Montessori, novedades y ofertas. Baja en un clic.",
+      "submit": "Crear mi cuenta",
+      "hasAccount": "¿Ya tiene una cuenta?",
+      "signIn": "Iniciar sesión",
+      "footer": "¿Ya tiene una cuenta? <login>Iniciar sesión</login>. Al crear una cuenta, acepta nuestras <terms>condiciones generales</terms> y nuestra <privacy>política de privacidad</privacy>."
+    },
+    "forgotPassword": {
+      "metaTitle": "Contraseña olvidada",
+      "metaDescription": "Reciba un enlace para restablecer su contraseña de Petit Éveil Montessori.",
+      "title": "Contraseña olvidada",
+      "description": "Introduzca su dirección de correo electrónico y le enviaremos un enlace para elegir una nueva contraseña.",
+      "email": "Dirección de correo electrónico",
+      "emailPlaceholder": "usted@ejemplo.ca",
+      "submit": "Enviar el enlace de restablecimiento",
+      "backToLogin": "Volver al inicio de sesión"
+    },
+    "errors": {
+      "needsStore": "Las cuentas de cliente las gestiona Shopify. Conecte la tienda para activar el inicio de sesión.",
+      "missingCredentials": "Introduzca su dirección de correo electrónico y su contraseña.",
+      "missingRegistration": "Introduzca su dirección de correo electrónico y una contraseña.",
+      "passwordTooShort": "La contraseña debe tener al menos 8 caracteres.",
+      "badCredentials": "Dirección de correo electrónico o contraseña incorrecta.",
+      "loginFailed": "El inicio de sesión ha fallado. Vuelva a intentarlo en un momento.",
+      "emailTaken": "Ya existe una cuenta con esta dirección. Intente iniciar sesión.",
+      "registerFailed": "La creación de la cuenta ha fallado. Vuelva a intentarlo en un momento.",
+      "missingEmail": "Introduzca su dirección de correo electrónico.",
+      "resetFailed": "El envío ha fallado. Vuelva a intentarlo en un momento."
+    },
+    "success": {
+      "confirmEmail": "Su cuenta se ha creado. Revise su correo para activarla y luego inicie sesión.",
+      "resetSent": "Si hay una cuenta asociada a {email}, acabamos de enviar un enlace de restablecimiento. No olvide revisar su carpeta de correo no deseado."
+    }
+  }
+}

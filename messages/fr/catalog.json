@@ -1,0 +1,189 @@
+{
+  "Shop": {
+    "metaTitle": "Boutique",
+    "title": "Toute la boutique",
+    "description": "Des matériaux Montessori en bois, classés par âge, par compétence et par matière. Filtrez pour trouver ce qui convient à votre enfant aujourd’hui.",
+    "searchTitle": "Résultats pour « {query} »",
+    "searchDescription": "{count, plural, =0 {Aucun produit ne correspond à cette recherche.} one {# produit correspond à cette recherche.} other {# produits correspondent à cette recherche.}}",
+    "resultsCount": "{count, plural, =0 {Aucun produit} one {# produit} other {# produits}}",
+    "emptyTitle": "Aucun produit ne correspond",
+    "emptyWithFilters": "Essayez d’élargir vos critères ou de retirer un filtre.",
+    "emptyWithoutFilters": "Cette collection est vide pour le moment. Revenez bientôt.",
+    "collectionFallbackDescription": "Découvrez notre sélection de matériaux Montessori dans cette collection.",
+    "faqTitle": "Questions fréquentes",
+    "collectionTagline": "Conçus pour grandir avec votre enfant.",
+    "breadcrumbHome": "Accueil",
+    "breadcrumbShop": "Boutique",
+    "searchResultsTitle": "Résultats de recherche",
+    "searchNoMatch": "Aucun produit ne correspond à ",
+    "searchMatchCount": "{count, plural, one {# produit pour } other {# produits pour }}",
+    "searchQuoted": "« {query} »"
+  },
+  "Filters": {
+    "openFilters": "Filtrer",
+    "sheetTitle": "Filtres",
+    "reset": "Réinitialiser les filtres",
+    "clearAll": "Effacer tout",
+    "removeFilter": "Retirer le filtre {label}",
+    "price": "Prix",
+    "availability": "Disponibilité",
+    "inStock": "En stock",
+    "priceUnder": "Moins de {max}",
+    "priceBetween": "{min} à {max}",
+    "priceOver": "{min} et plus",
+    "groups": {
+      "categorie": {
+        "title": "Catégories",
+        "vie-pratique": "Vie pratique",
+        "sensoriel": "Sensoriel",
+        "motricite-fine": "Motricité fine",
+        "jeux-eveil": "Jeux d’éveil",
+        "livres-cartes": "Livres & cartes"
+      },
+      "age": {
+        "title": "Âge",
+        "0-12-mois": "0–12 mois",
+        "12-18-mois": "12–18 mois",
+        "18-24-mois": "18–24 mois",
+        "24-36-mois": "24–36 mois",
+        "3-6-ans": "3–6 ans"
+      },
+      "matiere": {
+        "title": "Matière",
+        "bois": "Bois",
+        "silicone": "Silicone",
+        "tissu": "Tissu",
+        "metal": "Métal"
+      },
+      "dev": {
+        "title": "Développement",
+        "motricite-fine": "Motricité fine",
+        "autonomie": "Autonomie",
+        "sensoriel": "Sensoriel",
+        "concentration": "Concentration",
+        "langage": "Langage"
+      }
+    }
+  },
+  "Sorting": {
+    "label": "Trier par :",
+    "relevance": "Pertinence",
+    "bestSelling": "Meilleures ventes",
+    "newest": "Nouveautés",
+    "priceAsc": "Prix croissant",
+    "priceDesc": "Prix décroissant"
+  },
+  "Product": {
+    "addToCart": "Ajouter au panier",
+    "add": "Ajouter",
+    "addedToCart": "Ajouté au panier",
+    "chooseOptions": "Choisir les options",
+    "chooseAnOption": "Choisissez une option",
+    "outOfStock": "Rupture de stock",
+    "comingSoon": "Bientôt disponible",
+    "buyNow": "Acheter maintenant",
+    "addToFavorites": "Ajouter {title} aux favoris",
+    "badgeSale": "Promo",
+    "badgeNew": "Nouveau",
+    "badgeSoon": "Bientôt",
+    "badgeOut": "Rupture",
+    "decreaseQuantity": "Diminuer la quantité",
+    "increaseQuantity": "Augmenter la quantité",
+    "previousImage": "Image précédente",
+    "nextImage": "Image suivante",
+    "viewImage": "Voir l’image {index} sur {total}",
+    "optionUnavailable": "{option} {value} (rupture de stock)",
+    "optionAvailable": "{option} {value}",
+    "cannotAdd": "Impossible d’ajouter cet article au panier.",
+    "tabs": {
+      "description": "Description",
+      "dimensions": "Dimensions",
+      "shipping": "Livraison",
+      "care": "Entretien"
+    },
+    "shippingCopy": "<p>Les commandes sont préparées sous 24 à 48 heures ouvrables et expédiées partout au Québec en 2 à 5 jours ouvrables.</p><p>La livraison est offerte dès 75 $ CAD d’achat. Vous disposez de 30 jours pour changer d’avis : l’article doit revenir dans son état d’origine, avec son emballage.</p>",
+    "careCopy": "<p>Essuyez le bois avec un chiffon légèrement humide, puis séchez immédiatement. Évitez le lave-vaisselle, l’immersion prolongée et les produits chimiques.</p><p>Une fois par an, une goutte d’huile de lin ravive la teinte et protège la surface. Rangez à l’abri des sources de chaleur directes.</p>",
+    "dimensionsFallback": "<p>Les dimensions exactes figurent sur l’emballage et varient légèrement d’une pièce à l’autre, le bois étant un matériau vivant.</p><p>Écrivez-nous si vous avez besoin d’une mesure précise avant de commander — nous mesurons la pièce pour vous.</p>",
+    "relatedTitle": "Vous aimerez aussi",
+    "backToShop": "Retour à la boutique",
+    "inStock": "En stock",
+    "freeShippingOver": "Livraison offerte dès {amount}",
+    "returns": "30 jours pour changer d’avis",
+    "bestSeller": "Best-seller",
+    "parentsFavourite": "Favori des parents",
+    "notOnSaleYet": "Ce modèle n’est pas encore en vente.",
+    "deliveryEstimate": "Livraison estimée : 2 à 5 jours ouvrables",
+    "assurance": {
+      "materials": {
+        "title": "Matériaux naturels",
+        "description": "Bois certifié FSC®"
+      },
+      "shipping": {
+        "title": "Livraison rapide",
+        "description": "2 à 5 jours ouvrables"
+      },
+      "payment": {
+        "title": "Paiement sécurisé",
+        "description": "Visa, Mastercard, Amex"
+      }
+    }
+  },
+  "Reviews": {
+    "title": "Avis de nos petits explorateurs",
+    "outOf": "{count, plural, one {sur # avis} other {sur # avis}}",
+    "verifiedPurchase": "Achat vérifié",
+    "ratingLabel": "{value} sur 5",
+    "ratingLabelWithCount": "{value} sur 5, {count, plural, one {# avis} other {# avis}}"
+  },
+  "Cart": {
+    "metaTitle": "Votre panier",
+    "intro": "Des choix éclairés pour accompagner l’indépendance et l’épanouissement de votre enfant.",
+    "suggestionsTitle": "Vous pourriez aussi aimer",
+    "title": "Votre panier",
+    "triggerEmpty": "Panier, vide",
+    "triggerFilled": "{count, plural, one {Panier — # article} other {Panier — # articles}}",
+    "emptyTitle": "Votre panier est vide",
+    "emptyDescription": "Explorez nos matériaux pour accompagner votre enfant.",
+    "browseShop": "Découvrir la boutique",
+    "product": "Produit",
+    "unitPrice": "Prix unitaire",
+    "quantity": "Quantité",
+    "lineSubtotal": "Sous-total",
+    "inStock": "En stock",
+    "deliveryEstimate": "Livraison 2 à 5 jours ouvrables",
+    "orderSummary": "Récapitulatif de commande",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "calculatedNext": "Calculée à l’étape suivante",
+    "estimatedTaxes": "Taxes estimées",
+    "estimatedTotal": "Total estimé",
+    "total": "Total",
+    "checkout": "Passer à la caisse",
+    "viewFullCart": "Voir le panier détaillé",
+    "continueShopping": "Continuer vos achats",
+    "promoCode": "Code promo",
+    "apply": "Appliquer",
+    "remove": "Retirer {title} du panier",
+    "notFound": "Panier introuvable.",
+    "itemNotFound": "Article introuvable dans le panier.",
+    "cannotRemove": "Impossible de retirer cet article du panier.",
+    "cannotUpdate": "Impossible de modifier la quantité.",
+    "freeShippingUnlocked": "Votre livraison est offerte !",
+    "freeShippingRemaining": "Il vous manque <strong>{amount}</strong> pour obtenir la livraison gratuite",
+    "freeShippingProgress": "Progression vers la livraison gratuite, en {currency}",
+    "reassurance": {
+      "securePayment": {
+        "title": "Paiement sécurisé",
+        "description": "Transactions chiffrées de bout en bout"
+      },
+      "fastShipping": {
+        "title": "Livraison rapide",
+        "description": "2 à 5 jours ouvrables"
+      },
+      "easyReturns": {
+        "title": "Retours faciles",
+        "description": "30 jours pour changer d’avis"
+      }
+    }
+  }
+}

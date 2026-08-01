@@ -1,0 +1,117 @@
+Créer une photographie commerciale haut de gamme pour la boutique Montessori « Petit Éveil Montessori ».
+
+SUJET PRINCIPAL
+[Décrire précisément le produit, l’enfant, l’activité ou la scène à générer.]
+
+OBJECTIF DE L’IMAGE
+[Image produit / bannière de collection / image lifestyle / vignette de produit / section éditoriale / publicité.]
+
+IDENTITÉ VISUELLE À RESPECTER
+L’image doit appartenir au même univers visuel que le site Petit Éveil Montessori : chaleureux, naturel, calme, haut de gamme, minimaliste, éducatif et rassurant.
+
+Palette dominante :
+
+* crème chaud : #F7F4EE
+* vert olive foncé : #4E5A43
+* vert sauge : #8FA086
+* terracotta : #C86E4A
+* beige chaleureux : #EBDCC6
+* taupe doux : #D8D2C7
+* charbon doux : #2B2B2B
+
+Les couleurs vives doivent uniquement apparaître comme de petits accents doux : moutarde, bleu sauge, rose poudré, menthe pâle ou lavande grisée.
+
+DIRECTION ARTISTIQUE
+Esthétique Montessori scandinave haut de gamme. Utiliser principalement :
+
+* bois naturel clair, bouleau, hêtre ou contreplaqué premium
+* lin, coton, laine et textiles beige crème
+* paniers en fibres naturelles
+* mobilier en bois clair
+* plantes vertes discrètes
+* murs crème ou blanc cassé
+* objets simples, fonctionnels et soigneusement rangés
+* environnement familial lumineux et authentique
+
+Éviter tout décor chargé, plastique brillant, couleurs néon, jouets électroniques, environnement froid, mobilier industriel ou esthétique de garderie commerciale.
+
+LUMIÈRE
+Lumière naturelle douce provenant d’une grande fenêtre latérale. Ambiance lumineuse de matinée, légèrement chaude, avec des ombres très douces. Blancs crémeux, tons de peau naturels et bois chaleureux. Aucun contraste agressif, aucune lumière artificielle visible, aucun effet HDR excessif.
+
+STYLE PHOTOGRAPHIQUE
+Photographie éditoriale e-commerce premium, réaliste et naturelle. Qualité comparable à une campagne de marque scandinave pour enfants. Image propre, détaillée, élégante et crédible.
+
+Utiliser :
+
+* profondeur de champ légère
+* arrière-plan légèrement flou, mais encore compréhensible
+* textures naturelles visibles
+* composition équilibrée et respirante
+* cadrage intentionnel
+* rendu mat et doux
+* grain photographique presque imperceptible
+* netteté élevée sur le produit principal
+* couleurs cohérentes avec le reste du site
+
+ENFANTS
+Lorsqu’un enfant est présent, montrer un jeune enfant concentré, calme et autonome, interagissant naturellement avec le produit. L’enfant ne doit pas regarder directement la caméra. La scène doit sembler spontanée, sécuritaire et crédible.
+
+Vêtements :
+
+* crème
+* beige
+* blanc cassé
+* brun clair
+* vert sauge discret
+* salopette ou vêtements simples en matières naturelles
+* aucun logo visible
+* aucun motif criard
+
+Le produit doit rester clairement visible et compréhensible. Les mains et les interactions doivent être anatomiquement correctes.
+
+COMPOSITION SELON LE FORMAT
+Format demandé : [indiquer 1:1, 4:5, 3:2, 16:9 ou autre].
+
+Pour une bannière :
+Placer le sujet principal sur [la droite / la gauche] et conserver une grande zone calme et lumineuse de l’autre côté pour permettre l’ajout d’un titre et d’un bouton sur le site.
+
+Pour une image produit :
+Centrer le produit sur un fond crème chaud très propre. Utiliser une ombre naturelle et légère. Montrer clairement sa forme, ses matériaux, ses ouvertures, ses pièces et sa fonction. Aucun élément décoratif ne doit cacher le produit.
+
+Pour une image lifestyle :
+Montrer le produit utilisé dans un intérieur Montessori réaliste, avec une mise en scène simple et peu d’accessoires. Le produit doit rester le point focal.
+
+Pour une collection :
+Présenter plusieurs produits complémentaires dans une composition cohérente, aérée et organisée, sans donner l’impression d’un catalogue surchargé.
+
+PRODUIT
+Le produit doit être fabriqué en bois naturel clair, avec des arêtes sécuritaires, des coins légèrement arrondis, une construction solide et une finition premium non brillante. Respecter exactement la géométrie, les proportions, le nombre de pièces et les fonctionnalités décrites dans la référence produit.
+
+SCÈNE À GÉNÉRER
+[Insérer ici la description précise de la scène.]
+
+Exemple :
+Un enfant de deux ans utilise une tour d’apprentissage en bois naturel dans une cuisine lumineuse beige et crème. Il se tient de manière sécuritaire dans la tour et mélange doucement des ingrédients dans un petit bol posé sur le comptoir. La tour est entièrement visible, avec ses trois niveaux ajustables, ses garde-corps et sa structure en contreplaqué de bouleau. Une plante verte, une planche à découper en bois et quelques accessoires de cuisine minimalistes apparaissent discrètement en arrière-plan.
+
+CONTRAINTES
+
+* aucune inscription dans l’image
+* aucun logo
+* aucun filigrane
+* aucune interface de site web
+* aucun prix
+* aucune fausse typographie
+* aucun texte illisible
+* aucun plastique brillant
+* aucune couleur saturée
+* aucun décor surchargé
+* aucune déformation du produit
+* aucune pièce flottante
+* aucune main déformée
+* aucun doigt supplémentaire
+* aucune posture dangereuse
+* aucun produit coupé par le cadrage, sauf demande explicite
+* aucune apparence artificielle ou générique de banque d’images
+
+RÉSULTAT ATTENDU
+Une image cohérente avec une boutique Montessori premium : douce, naturelle, lumineuse, crédible, rassurante et immédiatement reconnaissable comme faisant partie de l’univers Petit Éveil Montessori.

@@ -1,0 +1,97 @@
+{
+  "Site": {
+    "name": "Petit Éveil Montessori",
+    "tagline": "Jouets et mobilier Montessori",
+    "description": "Des jouets et du mobilier Montessori en bois naturel, choisis pour accompagner le développement autonome de votre enfant, à son rythme.",
+    "ogSubtitle": "Jouets et mobilier Montessori en bois naturel"
+  },
+  "Announcement": {
+    "freeShipping": "Livraison gratuite dès {amount} {currency}"
+  },
+  "Nav": {
+    "mainNavigation": "Navigation principale",
+    "openMenu": "Ouvrir le menu",
+    "mainMenu": "Menu principal",
+    "backHome": "{siteName} — retour à l’accueil",
+    "myAccount": "Mon compte",
+    "home": "Accueil",
+    "shop": "Boutique",
+    "age0to1": "0-1 an",
+    "age1to3": "1-3 ans",
+    "age3to6": "3-6 ans",
+    "about": "À propos",
+    "blog": "Blogue"
+  },
+  "Search": {
+    "trigger": "Rechercher",
+    "dialogTitle": "Rechercher un produit",
+    "dialogDescription": "Par nom, par matière ou par tranche d’âge.",
+    "placeholder": "Rechercher un produit…",
+    "label": "Rechercher un produit",
+    "submit": "Lancer la recherche"
+  },
+  "Footer": {
+    "tagline": "Des produits Montessori durables et esthétiques pour accompagner vos enfants dans leur épanouissement.",
+    "newsletterTitle": "Bulletin",
+    "newsletterDescription": "Recevez nos nouveautés et conseils Montessori, une fois par mois.",
+    "rights": "© <year></year> {companyName}. Tous droits réservés.",
+    "weAccept": "Nous acceptons",
+    "shop": {
+      "title": "Boutique",
+      "all": "Tous les produits",
+      "new": "Nouveautés",
+      "bestSellers": "Meilleures ventes",
+      "gifts": "Idées cadeaux",
+      "sale": "Promotions"
+    },
+    "help": {
+      "title": "Aide",
+      "shipping": "Livraison & retours",
+      "faq": "FAQ",
+      "orderTracking": "Suivi de commande",
+      "securePayments": "Paiements sécurisés",
+      "contact": "Nous contacter"
+    },
+    "about": {
+      "title": "À propos",
+      "story": "Notre histoire",
+      "values": "Nos valeurs",
+      "criteria": "Comment nous choisissons",
+      "commitments": "Nos engagements",
+      "blog": "Blogue"
+    },
+    "legal": {
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions générales",
+      "accessibility": "Accessibilité"
+    }
+  },
+  "Newsletter": {
+    "label": "Votre adresse courriel",
+    "placeholder": "Votre adresse courriel",
+    "submit": "S’inscrire",
+    "disclaimer": "Pas de spam, désinscription en 1 clic.",
+    "successTitle": "Merci !",
+    "successDescription": "Votre inscription a bien été prise en compte. À très vite dans votre boîte courriel."
+  },
+  "LanguageSwitcher": {
+    "label": "Langue",
+    "chooseLanguage": "Choisir une langue",
+    "current": "Langue actuelle : {language}"
+  },
+  "Common": {
+    "viewAll": "Voir tout",
+    "loading": "Chargement…"
+  },
+  "NotFound": {
+    "title": "Page introuvable",
+    "description": "La page que vous cherchez a été déplacée ou n’a jamais existé. La boutique, elle, est toujours là.",
+    "backHome": "Retour à l’accueil",
+    "browseShop": "Découvrir la boutique"
+  },
+  "ErrorPage": {
+    "title": "Une erreur est survenue",
+    "description": "Une erreur inattendue a empêché le chargement de cette page. Réessayez — si cela persiste, écrivez-nous et nous regarderons.",
+    "retry": "Réessayer"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "Shipping": {
+    "metaTitle": "Livraison et retours",
+    "metaDescription": "Délais, frais et zones de livraison, et la marche à suivre pour retourner un article dans les 30 jours.",
+    "eyebrow": "Aide",
+    "title": "Livraison et retours",
+    "intro": "Ce que vous payez, quand vous recevez, et comment renvoyer un article si le matériel ne convient pas à votre enfant.",
+    "highlights": {
+      "freeShipping": {
+        "title": "Livraison offerte dès {amount}",
+        "detail": "Avant taxes, partout au Canada"
+      },
+      "preparation": {
+        "title": "Préparation en 24 à 48 h",
+        "detail": "Jours ouvrables, depuis Longueuil"
+      },
+      "returns": {
+        "title": "30 jours pour changer d’avis",
+        "detail": "Étiquette de retour fournie"
+      }
+    },
+    "delaysTitle": "Délais et frais par destination",
+    "delaysIntro": "Les délais courent à partir de l’expédition, pas de la commande. Ajoutez 24 à 48 heures ouvrables de préparation.",
+    "tableDestination": "Destination",
+    "tableDelay": "Délai après expédition",
+    "tableCost": "Frais",
+    "destinations": {
+      "montreal": { "zone": "Grand Montréal", "delay": "2 à 3 jours ouvrables" },
+      "quebec": { "zone": "Reste du Québec", "delay": "2 à 5 jours ouvrables" },
+      "ontarioMaritimes": { "zone": "Ontario et Maritimes", "delay": "3 à 6 jours ouvrables" },
+      "westTerritories": { "zone": "Ouest canadien et territoires", "delay": "5 à 8 jours ouvrables" }
+    },
+    "feesNote": "Les frais affichés sont ceux d’une commande sous {amount} avant taxes. Au-delà, la livraison standard est offerte, quelle que soit la destination. Le mobilier volumineux — tours d’apprentissage, étagères — peut faire l’objet d’un supplément indiqué avant le paiement.",
+    "returnsTitle": "Retourner un article",
+    "returnsIntro": "Vous avez 30 jours à compter de la réception. L’article doit être inutilisé et complet — un jouet essayé une fois par un enfant reste retournable, un jouet mordillé pendant deux semaines ne l’est plus.",
+    "steps": [
+      {
+        "title": "Écrivez-nous",
+        "description": "Envoyez un courriel à retours@petiteveilmontessori.ca avec votre numéro de commande et l’article concerné. Aucun formulaire à remplir."
+      },
+      {
+        "title": "Recevez votre étiquette",
+        "description": "Nous vous répondons sous un jour ouvrable avec une étiquette prépayée à imprimer, et l’adresse du point de dépôt le plus proche."
+      },
+      {
+        "title": "Remballez l’article",
+        "description": "Dans son emballage d’origine si possible. Le carton n’a pas besoin d’être intact : ce qui compte, c’est que l’article soit complet et inutilisé."
+      },
+      {
+        "title": "Vous êtes remboursé",
+        "description": "Sur votre moyen de paiement d’origine, dans les 10 jours suivant la réception du colis à l’atelier. Un courriel vous confirme le montant."
+      }
+    ],
+    "returnFeesTitle": "Frais de retour",
+    "returnFeesBody": "Le retour coûte {amount}, déduits du remboursement. C’est gratuit si l’article est défectueux, endommagé à l’arrivée, ou si nous nous sommes trompés d’article.",
+    "exchangesTitle": "Échanges",
+    "exchangesBody": "Nous ne faisons pas d’échange direct : le retour est remboursé et vous repassez commande. C’est plus rapide, et cela évite de bloquer un article en stock pendant le transport.",
+    "exclusions": "Ne peuvent pas être retournés : les cartes-cadeaux et les articles personnalisés. Cela ne touche pas vos garanties légales, décrites dans nos <link>conditions générales</link>.",
+    "faqTitle": "Questions fréquentes",
+    "faq": {
+      "whenShipped": {
+        "question": "Quand ma commande est-elle expédiée ?",
+        "answer": "Les commandes passées avant 13 h un jour ouvrable partent le lendemain. Celles du week-end partent le mardi. Vous recevez un numéro de suivi par courriel dès le départ du colis."
+      },
+      "pickupPoint": {
+        "question": "Puis-je faire livrer à un point de collecte ?",
+        "answer": "Oui. Choisissez l’option au moment du paiement : la liste des points relais proches de votre code postal s’affiche automatiquement."
+      },
+      "markedDelivered": {
+        "question": "Mon colis est marqué livré mais je ne l’ai pas reçu.",
+        "answer": "Vérifiez d’abord auprès de vos voisins et à l’arrière du logement, puis écrivez-nous dans les 7 jours. Nous ouvrons une enquête auprès du transporteur et vous réexpédions la commande si elle reste introuvable."
+      },
+      "refusedParcel": {
+        "question": "Que se passe-t-il si je refuse le colis ?",
+        "answer": "Il nous revient et vous êtes remboursé de la marchandise, mais les frais de retour du transporteur restent à votre charge. Il est presque toujours plus avantageux d’accepter le colis puis d’utiliser la procédure de retour."
+      },
+      "international": {
+        "question": "Livrez-vous à l’international ?",
+        "answer": "Pas encore. Nous livrons partout au Canada seulement. L’ouverture aux États-Unis est à l’étude, sans date pour l’instant."
+      },
+      "outOfStockItem": {
+        "question": "Un article de ma commande est en rupture. Que se passe-t-il ?",
+        "answer": "Nous expédions le reste de la commande sans frais supplémentaires et vous remboursons l’article manquant. Vous n’avez rien à faire."
+      }
+    },
+    "ctaTitle": "Un doute sur votre colis ?",
+    "ctaDescription": "Donnez-nous votre numéro de commande : nous voyons où en est l’expédition et nous vous répondons sous un jour ouvrable.",
+    "ctaTrack": "Suivre ma commande",
+    "ctaWrite": "Nous écrire"
+  },
+  "OrderTracking": {
+    "metaTitle": "Suivi de commande",
+    "metaDescription": "Où trouver votre lien de suivi, ce que signifie chaque statut et quoi faire si votre colis tarde.",
+    "eyebrow": "Aide",
+    "title": "Suivi de commande",
+    "intro": "Chaque commande a sa propre page de suivi, dont le lien vous est envoyé par courriel. Voici comment la retrouver, et ce que veut dire chaque statut.",
+    "findTitle": "Trouver votre suivi",
+    "findIntro": "Trois chemins mènent au même endroit. Le premier est le plus rapide si vous avez encore le courriel.",
+    "cards": {
+      "email": {
+        "title": "Le courriel d’expédition",
+        "body": "Cherchez « Votre commande est en route » dans votre boîte courriel, indésirables compris. Le bouton <strong>Suivre ma commande</strong> ouvre la page de suivi, sans avoir à se connecter."
+      },
+      "account": {
+        "title": "Votre compte",
+        "body": "Si vous aviez un compte au moment de la commande, toutes vos commandes y sont listées avec leur statut et leur lien de suivi."
+      },
+      "carrier": {
+        "title": "Le transporteur",
+        "body": "Le numéro de suivi fonctionne aussi directement sur le site du transporteur, avec un détail parfois plus fin des étapes de transit."
+      }
+    },
+    "accountCta": "Voir mes commandes",
+    "noAccountNote": "Vous avez commandé sans créer de compte et le courriel est introuvable ? Écrivez-nous avec le nom et l’adresse de livraison : nous retrouvons la commande et vous renvoyons le lien.",
+    "stagesTitle": "Ce que signifie chaque statut",
+    "stages": [
+      {
+        "status": "Commande reçue",
+        "timing": "Immédiat",
+        "description": "Le paiement est autorisé et la commande entre dans la file de préparation. Un accusé de réception vous est envoyé."
+      },
+      {
+        "status": "En préparation",
+        "timing": "24 à 48 h ouvrables",
+        "description": "Chaque article est vérifié à la main à l’atelier de Longueuil avant d’être emballé. Aucun suivi n’existe encore à ce stade."
+      },
+      {
+        "status": "Expédiée",
+        "timing": "2 à 8 jours ouvrables",
+        "description": "Le colis est remis au transporteur. C’est à ce moment que vous recevez le numéro de suivi par courriel."
+      },
+      {
+        "status": "Livrée",
+        "timing": "—",
+        "description": "Le transporteur confirme la remise. Le statut se met à jour dans votre compte dans l’heure qui suit."
+      }
+    ],
+    "lateTitle": "Votre colis tarde",
+    "lateItems": [
+      {
+        "lead": "Le suivi n’a pas bougé depuis 48 h.",
+        "body": "C’est fréquent entre deux centres de tri et cela se débloque seul la plupart du temps. Attendez un jour ouvrable de plus."
+      },
+      {
+        "lead": "Le délai annoncé est dépassé de 3 jours ouvrables.",
+        "body": "Écrivez-nous : nous ouvrons une enquête auprès du transporteur, qui prend en général 5 jours."
+      },
+      {
+        "lead": "Le colis est marqué livré mais reste introuvable.",
+        "body": "Vérifiez auprès de vos voisins et à l’arrière du logement, puis signalez-le-nous dans les 7 jours. Passé ce délai, le transporteur refuse la réclamation."
+      }
+    ],
+    "ctaReport": "Signaler un problème",
+    "ctaDelays": "Délais et frais"
+  },
+  "SecurePayments": {
+    "metaTitle": "Paiements sécurisés",
+    "metaDescription": "Moyens de paiement acceptés, chiffrement des transactions, taxes québécoises et ce que nous ne conservons jamais.",
+    "eyebrow": "Aide",
+    "title": "Paiements sécurisés",
+    "intro": "Comment votre paiement est protégé, ce que nous voyons de votre carte — presque rien — et comment se calcule le total.",
+    "methodsTitle": "Moyens de paiement acceptés",
+    "methodsIntro": "Toutes les transactions sont en dollars canadiens ({currency}). Le montant final s’affiche avant la validation, taxes et livraison comprises.",
+    "guaranteesTitle": "Ce qui protège votre paiement",
+    "guarantees": {
+      "encryption": {
+        "title": "Chiffrement de bout en bout",
+        "description": "Toutes les pages sont servies en HTTPS et les données de paiement transitent chiffrées jusqu’au processeur. Rien ne circule en clair."
+      },
+      "noCard": {
+        "title": "Nous ne voyons pas votre carte",
+        "description": "Le numéro complet ne passe jamais par nos serveurs. Nous recevons uniquement le résultat de la transaction et les quatre derniers chiffres."
+      },
+      "pci": {
+        "title": "Conformité PCI DSS",
+        "description": "Le paiement est traité par un prestataire certifié PCI DSS de niveau 1, le niveau le plus élevé de la norme du secteur des cartes."
+      },
+      "threeDs": {
+        "title": "Authentification 3-D Secure",
+        "description": "Votre banque peut demander une confirmation par application ou par code. Cette étape déplace la responsabilité en cas de fraude vers l’émetteur de la carte."
+      }
+    },
+    "taxesTitle": "Taxes et facturation",
+    "taxesBody1": "Les prix du catalogue sont affichés hors taxes. Au paiement, nous ajoutons la TPS de 5 % et la TVQ de 9,975 %, soit 14,975 % au total pour une livraison au Québec. Les autres provinces sont taxées selon leur propre régime.",
+    "taxesBody2": "La confirmation de commande détaille chaque taxe séparément et porte nos numéros d’inscription. Elle suffit pour une réclamation de dépenses ou une comptabilité de garderie.",
+    "giftCardsTitle": "Cartes-cadeaux",
+    "giftCardsBody1": "Nos cartes-cadeaux sont envoyées par courriel, valables deux ans et utilisables en plusieurs fois. Le solde restant est conservé sur la carte.",
+    "giftCardsBody2": "Elles ne peuvent être ni remboursées ni échangées contre de l’argent, conformément à la réglementation québécoise sur les cartes prépayées.",
+    "faqTitle": "Questions fréquentes",
+    "faq": {
+      "whenCharged": {
+        "question": "Quand suis-je débité ?",
+        "answer": "À la validation de la commande. Si un article s’avère indisponible ensuite, nous vous remboursons cet article sans que vous ayez à le demander."
+      },
+      "amountDiffers": {
+        "question": "Pourquoi le montant affiché diffère-t-il du total payé ?",
+        "answer": "Les prix du catalogue sont hors taxes. La TPS (5 %) et la TVQ (9,975 %) sont ajoutées au moment du paiement, selon votre adresse de livraison, avec les frais d’expédition le cas échéant."
+      },
+      "cardDeclined": {
+        "question": "Ma carte a été refusée, pourquoi ?",
+        "answer": "Nous n’en connaissons pas la raison : seule votre banque la connaît. Vérifiez le code postal de facturation, la date d’expiration et le plafond de la carte, puis contactez votre institution."
+      },
+      "instalments": {
+        "question": "Puis-je payer en plusieurs fois ?",
+        "answer": "Pas encore. Nous étudions l’ajout d’un service de paiement fractionné, sans engagement de date."
+      },
+      "invoice": {
+        "question": "Comment obtenir une facture ?",
+        "answer": "La confirmation de commande fait office de facture et indique les taxes détaillées avec nos numéros de TPS et de TVQ. Vous la retrouvez aussi dans votre compte, sous « Mes commandes »."
+      },
+      "doubleCharge": {
+        "question": "Je vois un débit en double sur mon relevé.",
+        "answer": "Il s’agit presque toujours d’une autorisation temporaire qui disparaît en 3 à 5 jours ouvrables. Si le second débit persiste au-delà, écrivez-nous avec la date et le montant : nous le retraçons."
+      }
+    },
+    "ctaTitle": "Un doute sur une transaction ?",
+    "ctaDescription": "Ne restez pas avec la question. Écrivez-nous avec la date et le montant : nous retraçons le paiement et vous répondons sous un jour ouvrable.",
+    "ctaWrite": "Nous écrire",
+    "ctaPrivacy": "Politique de confidentialité"
+  }
+}

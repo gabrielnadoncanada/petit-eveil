@@ -1,0 +1,221 @@
+{
+  "Shipping": {
+    "metaTitle": "Envíos y devoluciones",
+    "metaDescription": "Plazos, gastos y zonas de envío, y cómo devolver un artículo en un plazo de 30 días.",
+    "eyebrow": "Ayuda",
+    "title": "Envíos y devoluciones",
+    "intro": "Lo que paga, cuándo lo recibe y cómo devolver un artículo si el material no le conviene a su hijo.",
+    "highlights": {
+      "freeShipping": {
+        "title": "Envío gratuito a partir de {amount}",
+        "detail": "Antes de impuestos, a todo Canadá"
+      },
+      "preparation": {
+        "title": "Preparación en 24 a 48 h",
+        "detail": "Días hábiles, desde Longueuil"
+      },
+      "returns": {
+        "title": "30 días para cambiar de opinión",
+        "detail": "Etiqueta de devolución incluida"
+      }
+    },
+    "delaysTitle": "Plazos y gastos por destino",
+    "delaysIntro": "Los plazos cuentan desde el envío, no desde el pedido. Añada de 24 a 48 horas hábiles de preparación.",
+    "tableDestination": "Destino",
+    "tableDelay": "Plazo tras el envío",
+    "tableCost": "Gastos",
+    "destinations": {
+      "montreal": { "zone": "Gran Montreal", "delay": "De 2 a 3 días hábiles" },
+      "quebec": { "zone": "Resto de Quebec", "delay": "De 2 a 5 días hábiles" },
+      "ontarioMaritimes": { "zone": "Ontario y las Marítimas", "delay": "De 3 a 6 días hábiles" },
+      "westTerritories": { "zone": "Oeste canadiense y territorios", "delay": "De 5 a 8 días hábiles" }
+    },
+    "feesNote": "Los gastos indicados corresponden a un pedido inferior a {amount} antes de impuestos. Por encima, el envío estándar es gratuito, sea cual sea el destino. El mobiliario voluminoso — torres de aprendizaje, estanterías — puede llevar un suplemento indicado antes del pago.",
+    "returnsTitle": "Devolver un artículo",
+    "returnsIntro": "Dispone de 30 días desde la recepción. El artículo debe estar sin usar y completo: un juguete probado una vez por un niño sigue siendo devolvible, uno mordisqueado durante dos semanas ya no.",
+    "steps": [
+      {
+        "title": "Escríbanos",
+        "description": "Envíe un correo a retours@petiteveilmontessori.ca con su número de pedido y el artículo en cuestión. Ningún formulario que rellenar."
+      },
+      {
+        "title": "Reciba su etiqueta",
+        "description": "Le respondemos en un día hábil con una etiqueta prepagada para imprimir y la dirección del punto de entrega más cercano."
+      },
+      {
+        "title": "Vuelva a embalar el artículo",
+        "description": "En su embalaje original si es posible. La caja no tiene por qué estar intacta: lo que cuenta es que el artículo esté completo y sin usar."
+      },
+      {
+        "title": "Se le reembolsa",
+        "description": "En su medio de pago original, en los 10 días siguientes a la recepción del paquete en el taller. Un correo le confirma el importe."
+      }
+    ],
+    "returnFeesTitle": "Gastos de devolución",
+    "returnFeesBody": "La devolución cuesta {amount}, deducidos del reembolso. Es gratuita si el artículo está defectuoso, dañado a la llegada, o si nos equivocamos de artículo.",
+    "exchangesTitle": "Cambios",
+    "exchangesBody": "No hacemos cambios directos: la devolución se reembolsa y usted vuelve a pedir. Es más rápido y evita bloquear un artículo en stock durante el transporte.",
+    "exclusions": "No pueden devolverse: las tarjetas regalo y los artículos personalizados. Esto no afecta a sus garantías legales, descritas en nuestras <link>condiciones generales</link>.",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": {
+      "whenShipped": {
+        "question": "¿Cuándo se envía mi pedido?",
+        "answer": "Los pedidos realizados antes de las 13 h en un día hábil salen al día siguiente. Los del fin de semana salen el martes. Recibirá un número de seguimiento por correo en cuanto salga el paquete."
+      },
+      "pickupPoint": {
+        "question": "¿Puedo recibirlo en un punto de recogida?",
+        "answer": "Sí. Elija la opción en el momento del pago: la lista de puntos cercanos a su código postal se muestra automáticamente."
+      },
+      "markedDelivered": {
+        "question": "Mi paquete figura como entregado pero no lo he recibido.",
+        "answer": "Compruebe primero con sus vecinos y en la parte trasera del edificio, y luego escríbanos en un plazo de 7 días. Abrimos una investigación con el transportista y le reenviamos el pedido si sigue sin aparecer."
+      },
+      "refusedParcel": {
+        "question": "¿Qué pasa si rechazo el paquete?",
+        "answer": "Nos vuelve y se le reembolsa la mercancía, pero los gastos de devolución del transportista quedan a su cargo. Casi siempre es preferible aceptar el paquete y luego usar el procedimiento de devolución."
+      },
+      "international": {
+        "question": "¿Realizan envíos internacionales?",
+        "answer": "Todavía no. Solo enviamos a todo Canadá. La apertura a Estados Unidos está en estudio, sin fecha por ahora."
+      },
+      "outOfStockItem": {
+        "question": "Un artículo de mi pedido está agotado. ¿Qué ocurre?",
+        "answer": "Enviamos el resto del pedido sin coste adicional y le reembolsamos el artículo que falta. No tiene que hacer nada."
+      }
+    },
+    "ctaTitle": "¿Alguna duda sobre su paquete?",
+    "ctaDescription": "Facilítenos su número de pedido: vemos en qué punto está el envío y le respondemos en un día hábil.",
+    "ctaTrack": "Seguir mi pedido",
+    "ctaWrite": "Escríbanos"
+  },
+  "OrderTracking": {
+    "metaTitle": "Seguimiento de pedido",
+    "metaDescription": "Dónde encontrar su enlace de seguimiento, qué significa cada estado y qué hacer si su paquete se retrasa.",
+    "eyebrow": "Ayuda",
+    "title": "Seguimiento de pedido",
+    "intro": "Cada pedido tiene su propia página de seguimiento, cuyo enlace le enviamos por correo. Así puede encontrarla, y esto significa cada estado.",
+    "findTitle": "Encontrar su seguimiento",
+    "findIntro": "Tres caminos llevan al mismo sitio. El primero es el más rápido si todavía tiene el correo.",
+    "cards": {
+      "email": {
+        "title": "El correo de envío",
+        "body": "Busque «Su pedido está en camino» en su bandeja de entrada, incluido el correo no deseado. El botón <strong>Seguir mi pedido</strong> abre la página de seguimiento, sin necesidad de iniciar sesión."
+      },
+      "account": {
+        "title": "Su cuenta",
+        "body": "Si tenía una cuenta en el momento del pedido, todos sus pedidos figuran allí con su estado y su enlace de seguimiento."
+      },
+      "carrier": {
+        "title": "El transportista",
+        "body": "El número de seguimiento también funciona directamente en la web del transportista, a veces con un detalle más fino de las etapas de tránsito."
+      }
+    },
+    "accountCta": "Ver mis pedidos",
+    "noAccountNote": "¿Pidió sin crear una cuenta y no encuentra el correo? Escríbanos con el nombre y la dirección de entrega: localizamos el pedido y le reenviamos el enlace.",
+    "stagesTitle": "Qué significa cada estado",
+    "stages": [
+      {
+        "status": "Pedido recibido",
+        "timing": "Inmediato",
+        "description": "El pago está autorizado y el pedido entra en la cola de preparación. Le enviamos un acuse de recibo."
+      },
+      {
+        "status": "En preparación",
+        "timing": "De 24 a 48 h hábiles",
+        "description": "Cada artículo se revisa a mano en el taller de Longueuil antes de embalarse. Todavía no existe ningún seguimiento en esta fase."
+      },
+      {
+        "status": "Enviado",
+        "timing": "De 2 a 8 días hábiles",
+        "description": "El paquete se entrega al transportista. En ese momento recibe el número de seguimiento por correo."
+      },
+      {
+        "status": "Entregado",
+        "timing": "—",
+        "description": "El transportista confirma la entrega. El estado se actualiza en su cuenta en la hora siguiente."
+      }
+    ],
+    "lateTitle": "Su paquete se retrasa",
+    "lateItems": [
+      {
+        "lead": "El seguimiento no se ha movido en 48 h.",
+        "body": "Es habitual entre dos centros de clasificación y suele desbloquearse solo. Espere un día hábil más."
+      },
+      {
+        "lead": "El plazo anunciado se ha superado en 3 días hábiles.",
+        "body": "Escríbanos: abrimos una investigación con el transportista, que suele tardar 5 días."
+      },
+      {
+        "lead": "El paquete figura como entregado pero no aparece.",
+        "body": "Compruebe con sus vecinos y en la parte trasera del edificio, y luego avísenos en un plazo de 7 días. Pasado ese plazo, el transportista rechaza la reclamación."
+      }
+    ],
+    "ctaReport": "Informar de un problema",
+    "ctaDelays": "Plazos y gastos"
+  },
+  "SecurePayments": {
+    "metaTitle": "Pagos seguros",
+    "metaDescription": "Medios de pago aceptados, cifrado de las transacciones, impuestos quebequenses y lo que nunca conservamos.",
+    "eyebrow": "Ayuda",
+    "title": "Pagos seguros",
+    "intro": "Cómo se protege su pago, qué vemos de su tarjeta — casi nada — y cómo se calcula el total.",
+    "methodsTitle": "Medios de pago aceptados",
+    "methodsIntro": "Todas las transacciones son en dólares canadienses ({currency}). El importe final se muestra antes de la validación, impuestos y envío incluidos.",
+    "guaranteesTitle": "Lo que protege su pago",
+    "guarantees": {
+      "encryption": {
+        "title": "Cifrado de extremo a extremo",
+        "description": "Todas las páginas se sirven por HTTPS y los datos de pago viajan cifrados hasta el procesador. Nada circula en claro."
+      },
+      "noCard": {
+        "title": "No vemos su tarjeta",
+        "description": "El número completo nunca pasa por nuestros servidores. Solo recibimos el resultado de la transacción y los cuatro últimos dígitos."
+      },
+      "pci": {
+        "title": "Conformidad PCI DSS",
+        "description": "El pago lo procesa un proveedor certificado PCI DSS de nivel 1, el nivel más alto de la norma del sector de las tarjetas."
+      },
+      "threeDs": {
+        "title": "Autenticación 3-D Secure",
+        "description": "Su banco puede pedir una confirmación por aplicación o por código. Ese paso traslada la responsabilidad en caso de fraude al emisor de la tarjeta."
+      }
+    },
+    "taxesTitle": "Impuestos y facturación",
+    "taxesBody1": "Los precios del catálogo se muestran sin impuestos. En el pago añadimos el GST del 5 % y el QST del 9,975 %, es decir, un 14,975 % en total para una entrega en Quebec. Las demás provincias tributan según su propio régimen.",
+    "taxesBody2": "La confirmación del pedido detalla cada impuesto por separado y lleva nuestros números de registro. Es suficiente para una reclamación de gastos o la contabilidad de una guardería.",
+    "giftCardsTitle": "Tarjetas regalo",
+    "giftCardsBody1": "Nuestras tarjetas regalo se envían por correo, son válidas dos años y pueden usarse en varias veces. El saldo restante se conserva en la tarjeta.",
+    "giftCardsBody2": "No pueden reembolsarse ni canjearse por dinero, conforme a la normativa quebequense sobre tarjetas prepagadas.",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": {
+      "whenCharged": {
+        "question": "¿Cuándo se me cobra?",
+        "answer": "Al validar el pedido. Si después un artículo resulta no estar disponible, le reembolsamos ese artículo sin que tenga que pedirlo."
+      },
+      "amountDiffers": {
+        "question": "¿Por qué el importe mostrado difiere del total pagado?",
+        "answer": "Los precios del catálogo son sin impuestos. El GST (5 %) y el QST (9,975 %) se añaden en el momento del pago, según su dirección de entrega, junto con los gastos de envío si procede."
+      },
+      "cardDeclined": {
+        "question": "Mi tarjeta ha sido rechazada, ¿por qué?",
+        "answer": "No conocemos el motivo: solo su banco lo sabe. Compruebe el código postal de facturación, la fecha de caducidad y el límite de la tarjeta, y luego contacte con su entidad."
+      },
+      "instalments": {
+        "question": "¿Puedo pagar a plazos?",
+        "answer": "Todavía no. Estamos estudiando añadir un servicio de pago fraccionado, sin compromiso de fecha."
+      },
+      "invoice": {
+        "question": "¿Cómo consigo una factura?",
+        "answer": "La confirmación del pedido hace las veces de factura e indica los impuestos detallados con nuestros números de GST y QST. También la encontrará en su cuenta, en «Mis pedidos»."
+      },
+      "doubleCharge": {
+        "question": "Veo un cargo duplicado en mi extracto.",
+        "answer": "Casi siempre se trata de una autorización temporal que desaparece en 3 a 5 días hábiles. Si el segundo cargo persiste más allá, escríbanos con la fecha y el importe: lo rastreamos."
+      }
+    },
+    "ctaTitle": "¿Alguna duda sobre una transacción?",
+    "ctaDescription": "No se quede con la duda. Escríbanos con la fecha y el importe: rastreamos el pago y le respondemos en un día hábil.",
+    "ctaWrite": "Escríbanos",
+    "ctaPrivacy": "Política de privacidad"
+  }
+}
