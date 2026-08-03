@@ -366,14 +366,13 @@ async function demoCopy() {
  * Handles alone, with no copy — `generateStaticParams` runs at build time,
  * outside any request, so it cannot reach for the active locale.
  *
- * Coming-soon products are excluded: their page 404s, and prerendering a
- * notFound() renders the 404 boundary outside the locale scope, which reaches
- * for `headers()` and throws the route out of the static shell.
+ * Coming-soon handles stay in the list even though their page only redirects:
+ * this route cannot render on demand under `cacheComponents` — `params` is
+ * runtime data there — so a handle missing from here is served as a 500. The
+ * redirect is baked at build time instead.
  */
 export function demoProductHandles(): string[] {
-  return DEMO_INPUTS.filter((input) => !input.comingSoon).map(
-    (input) => input.handle
-  );
+  return DEMO_INPUTS.map((input) => input.handle);
 }
 
 export function demoCollectionHandles(): string[] {

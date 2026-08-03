@@ -30,7 +30,7 @@ import {
   BreadcrumbPage,
   BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb";
-import { Link } from "@/i18n/navigation";
+import { Link, redirect } from "@/i18n/navigation";
 import { routing, type Locale } from "@/i18n/routing";
 import { HIDDEN_PRODUCT_TAG } from "@/lib/constants";
 import { alternates } from "@/lib/metadata";
@@ -60,8 +60,11 @@ export async function generateMetadata(props: {
   const { locale, handle } = await props.params;
   const product = await getProduct(handle);
 
-  // A coming-soon product is announced on the grids but has no page yet.
-  if (!product || product.comingSoon) return notFound();
+  // A coming-soon product is announced on the grids but has no page yet; the
+  // page itself redirects, so metadata only has to stay out of the index.
+  if (!product || product.comingSoon) {
+    return { robots: { index: false, follow: false } };
+  }
 
   const { url, width, height, altText: alt } = product.featuredImage || {};
   const indexable = !product.tags.includes(HIDDEN_PRODUCT_TAG);
@@ -120,7 +123,14 @@ export default async function ProductPage(props: {
 
   const product = await getProduct(handle);
 
-  if (!product || product.comingSoon) return notFound();
+  if (!product) notFound();
+
+  // A coming-soon product is announced on the grids but has no page of its own.
+  // `redirect` short-circuits before anything renders, which `notFound` cannot
+  // do here: this route is not prerendered for those handles, so `params` is
+  // runtime data and rendering the 404 boundary would read it outside a
+  // `<Suspense>` — a 500 instead of a 404.
+  if (product.comingSoon) redirect({ href: "/shop", locale });
 
   const reviews = await getProductReviews(product.handle);
   const highlights = extractHighlights(product.descriptionHtml);
