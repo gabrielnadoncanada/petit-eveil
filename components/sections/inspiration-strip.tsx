@@ -6,13 +6,13 @@ import { cn } from "@/lib/utils";
 
 const TILES = [
   "/demo/tour-v3-1-master.webp",
-  "/demo/arc-en-ciel-1.svg",
-  "/demo/blocs-empilage-1.svg",
-  "/demo/cuisine-bois-1.svg",
-  "/demo/anneaux-empilables-1.svg",
-  "/demo/table-activites-1.svg",
-  "/demo/planche-equilibre-1.svg",
-  "/demo/bac-transfert-1.svg",
+  "/demo/arc-en-ciel-bois-1-master.webp",
+  "/demo/blocs-empilage-arc-en-ciel-1-master.webp",
+  "/demo/cuisine-bois-1-master.webp",
+  "/demo/anneaux-empilables-1-master.webp",
+  "/demo/table-activites-multi-jeux-1-master.webp",
+  "/demo/planche-equilibre-1-master.webp",
+  "/demo/bac-transfert-1-master.webp",
 ];
 
 export function InspirationStrip({ className }: { className?: string }) {

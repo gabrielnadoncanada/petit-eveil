@@ -103,7 +103,7 @@ export default async function AboutPage({
 
           <div className="relative aspect-4/3 overflow-hidden rounded-2xl bg-card">
             <Image
-              src="/demo/cuisine-bois-1.svg"
+              src="/demo/cuisine-bois-1-master.webp"
               alt={t("heroImageAlt")}
               fill
               priority

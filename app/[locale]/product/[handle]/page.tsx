@@ -60,7 +60,8 @@ export async function generateMetadata(props: {
   const { locale, handle } = await props.params;
   const product = await getProduct(handle);
 
-  if (!product) return notFound();
+  // A coming-soon product is announced on the grids but has no page yet.
+  if (!product || product.comingSoon) return notFound();
 
   const { url, width, height, altText: alt } = product.featuredImage || {};
   const indexable = !product.tags.includes(HIDDEN_PRODUCT_TAG);
@@ -119,7 +120,7 @@ export default async function ProductPage(props: {
 
   const product = await getProduct(handle);
 
-  if (!product) return notFound();
+  if (!product || product.comingSoon) return notFound();
 
   const reviews = await getProductReviews(product.handle);
   const highlights = extractHighlights(product.descriptionHtml);

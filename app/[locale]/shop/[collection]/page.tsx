@@ -111,7 +111,7 @@ export default async function CollectionPage(props: {
               src={
                 collection.image?.url ??
                 products[0]?.featuredImage.url ??
-                "/demo/arc-en-ciel-1.svg"
+                "/demo/arc-en-ciel-bois-1-master.webp"
               }
               alt=""
               fill

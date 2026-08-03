@@ -94,12 +94,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   );
 
   const productsPromise = getProducts({}).then((products) =>
-    products.flatMap((product) =>
-      localizedEntries(
-        { pathname: "/product/[handle]", params: { handle: product.handle } },
-        product.updatedAt
+    products
+      .filter((product) => !product.comingSoon)
+      .flatMap((product) =>
+        localizedEntries(
+          { pathname: "/product/[handle]", params: { handle: product.handle } },
+          product.updatedAt
+        )
       )
-    )
   );
 
   const pagesPromise = getPages().then((pages) =>

@@ -11,25 +11,25 @@ const CATEGORIES = [
     titleKey: "fineMotor.title",
     taglineKey: "fineMotor.tagline",
     collection: "motricite-fine",
-    image: "/demo/puzzle-animaux-1.svg",
+    image: "/demo/puzzle-bois-animaux-ferme-1-master.webp",
   },
   {
     titleKey: "practicalLife.title",
     taglineKey: "practicalLife.tagline",
     collection: "vie-pratique",
-    image: "/demo/bac-transfert-1.svg",
+    image: "/demo/bac-transfert-1-master.webp",
   },
   {
     titleKey: "sensory.title",
     taglineKey: "sensory.tagline",
     collection: "sensoriel",
-    image: "/demo/boite-permanence-1.svg",
+    image: "/demo/boite-permanence-avec-boule-1-master.webp",
   },
   {
     titleKey: "learning.title",
     taglineKey: "learning.tagline",
     collection: "apprentissage",
-    image: "/demo/tour-rose-1.svg",
+    image: "/demo/tour-rose-montessori-1-master.webp",
   },
 ] as const;
 

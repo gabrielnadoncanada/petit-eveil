@@ -17,7 +17,7 @@ export function NewsletterSection({ className }: { className?: string }) {
     >
       <div className="relative hidden aspect-3/2 overflow-hidden rounded-xl bg-card lg:block">
         <Image
-          src="/demo/arc-en-ciel-2.svg"
+          src="/demo/arc-en-ciel-bois-1-master.webp"
           alt=""
           fill
           sizes="14rem"

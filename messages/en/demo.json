@@ -2,20 +2,25 @@
   "Demo": {
     "products": {
       "lit-enfant-barreaux-evolutif": {
-        "title": "Convertible slatted cot",
-        "description": "Three mattress heights, then a big-kid bed. You lay the newborn down without wrecking your back, you drop the base when they pull to stand, and the day they want to climb out on their own, the side turns into a rail — with no part to store in the basement.",
+        "title": "4-in-1 convertible crib",
+        "description": "Crib, toddler bed, reading bench, then a big-kid bed: the same birch plywood follows your child from birth to their first grown-up nights. The base adjusts to three heights, and every configuration is built from the bed’s own parts — nothing to buy again along the way.",
         "highlights": [
-          "Three mattress heights — 55, 37.5 and 20 cm — so you never lean into the bottom of the cot",
-          "Converts to a toddler bed: the upper panel bolts back against the rail and never leaves the bed",
-          "Slats machined out of the solid panel, 54 mm apart — no added upright that could work loose",
-          "18 mm birch plywood throughout, exposed laminated edges, matte water-based finish",
-          "Assembles with a single hex key: 24 identical M6 bolts"
+          "Four configurations: crib (0–18 months), toddler bed (18 months–3 years), bench (3–5 years), then full bed (5 years and up)",
+          "Base adjustable to three heights — 62, 47 and 32 cm — so you never lean into the bottom of the crib",
+          "Flat slats with fully rounded ends, spaced to Canadian standards, rounded corners throughout",
+          "15 mm birch plywood, exposed laminated edges, designed and built in Québec",
+          "Water-based paint with no VOCs or toxins, four finishes to choose from"
         ],
-        "dimensionsHtml": "<p><strong>Overall</strong>: 138 cm long × 77 cm wide × 88 cm high. Sleeping surface of 132 × 71 cm, the standard North American mattress size.</p>\n<h3>The three mattress heights</h3>\n<table>\n  <thead><tr><th>Position</th><th>Base</th><th>Side height</th><th>When to use it</th></tr></thead>\n  <tbody>\n    <tr><td>High</td><td>55 cm</td><td>33 cm</td><td>newborn, before they sit up</td></tr>\n    <tr><td>Middle</td><td>37.5 cm</td><td>50.5 cm</td><td>as soon as they sit unaided</td></tr>\n    <tr><td>Low</td><td>20 cm</td><td>68 cm</td><td>as soon as they pull to stand</td></tr>\n  </tbody>\n</table>\n<p>Side height is measured from the mattress support, as the regulation requires. All three positions are pre-drilled: only the base frame moves, the panels are never machined at your home.</p>\n<h3>Converting to a toddler bed</h3>\n<p>Each long side is made of two stacked panels. The lower panel never comes off — it is the rail. The upper panel lifts out and <strong>bolts flat against the rail, on the outside</strong>, onto four inserts placed in advance. Nothing to store in a cupboard, nothing to buy again. The rail then stands 19 cm above the mattress.</p>\n<h3>Materials</h3>\n<ul>\n  <li>Panels, rails, slats and stretchers: 18 mm birch plywood, exposed edges</li>\n  <li>12-slat base carried by two on-edge stretchers</li>\n  <li>Finish: matte water-based varnish, 5 to 15 gloss units</li>\n</ul>\n<h3>Weight and assembly</h3>\n<p>42 kg assembled. Ships flat in 20 parts. 24 M6 bolts and their barrel nuts, a single hex key. The 16 unused holes close with the supplied hole caps.</p>\n<h3>Safety</h3>\n<p>Slat spacing of 54 mm, under the regulatory 60 mm, and evenly distributed — no wider gap at the end of a row. Mattress fitted to within 12.5 mm on every side.</p>\n<p><strong>Lower the base to its low position before removing the upper panel.</strong> The warning is engraved into the wood, next to the holes concerned.</p>\n<p>Mattress not included. Adult supervision remains necessary.</p>",
+        "dimensionsHtml": "<p><strong>Overall</strong>: 125 cm long × 68 cm wide × 92 cm high.</p>\n<h3>The adjustable base</h3>\n<table>\n  <thead><tr><th>Position</th><th>Height</th><th>When to use it</th></tr></thead>\n  <tbody>\n    <tr><td>High</td><td>62 cm</td><td>0 to 6 months, before they sit up</td></tr>\n    <tr><td>Middle</td><td>47 cm</td><td>6 to 18 months, as soon as they sit unaided</td></tr>\n    <tr><td>Low</td><td>32 cm</td><td>18 months and up, as soon as they pull to stand</td></tr>\n  </tbody>\n</table>\n<p>Heights are measured from the floor to the top of the mattress. All three positions are pre-drilled: only the base moves.</p>\n<h3>The four configurations</h3>\n<ul>\n  <li><strong>Crib</strong> (0–18 months): four full-height sides, slats spaced to the standard</li>\n  <li><strong>Toddler bed</strong> (18 months–3 years): one long side opens, leaving a half rail so they can climb out on their own</li>\n  <li><strong>Bench</strong> (3–5 years): the open side becomes a seat for reading</li>\n  <li><strong>Full bed</strong> (5 years and up): the two end panels carry the base as headboard and footboard</li>\n</ul>\n<h3>Materials</h3>\n<ul>\n  <li>15 mm birch plywood, solid, stable and local, exposed edges</li>\n  <li>Water-based paint with no VOCs or toxins; natural finish or matte white, sage or pale grey</li>\n</ul>\n<h3>Safety</h3>\n<p>Meets Canadian safety standards: rounded corners, slats spaced to the standard, sturdy assembly. Easy to assemble.</p>\n<p>Mattress not included. Adult supervision remains necessary.</p>",
         "options": {
           "Finition": {
             "name": "Finish",
-            "values": ["Natural birch"]
+            "values": [
+              "Natural birch",
+              "Matte white",
+              "Matte sage",
+              "Matte pale grey"
+            ]
           }
         }
       },
@@ -33,7 +38,10 @@
         "options": {
           "Finition": {
             "name": "Finish",
-            "values": ["Natural birch", "Chalk white"]
+            "values": [
+              "Natural birch",
+              "Chalk white"
+            ]
           }
         }
       },
@@ -51,7 +59,9 @@
         "options": {
           "Finition": {
             "name": "Finish",
-            "values": ["Natural birch"]
+            "values": [
+              "Natural birch"
+            ]
           }
         }
       },
@@ -69,7 +79,9 @@
         "options": {
           "Finition": {
             "name": "Finish",
-            "values": ["Natural birch"]
+            "values": [
+              "Natural birch"
+            ]
           }
         }
       },
@@ -87,7 +99,9 @@
         "options": {
           "Finition": {
             "name": "Finish",
-            "values": ["Natural birch"]
+            "values": [
+              "Natural birch"
+            ]
           }
         }
       },

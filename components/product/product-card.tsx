@@ -35,6 +35,23 @@ export function ProductCard({
     params: { handle: product.handle },
   } as const;
 
+  // A coming-soon product has no page — its route 404s — so the card must not
+  // link anywhere.
+  const hasPage = !product.comingSoon;
+
+  const image = (
+    <div className="relative aspect-square">
+      <Image
+        src={product.featuredImage.url}
+        alt=""
+        fill
+        sizes={sizes}
+        priority={priority}
+        className="object-cover transition-transform duration-500 group-hover/product:scale-[1.04]"
+      />
+    </div>
+  );
+
   return (
     <Card
       className={cn(
@@ -43,23 +60,20 @@ export function ProductCard({
       )}
     >
       <div className="relative">
-        <Link
-          href={href}
-          className="block overflow-hidden rounded-t-xl bg-secondary/30"
-          tabIndex={-1}
-          aria-hidden="true"
-        >
-          <div className="relative aspect-square">
-            <Image
-              src={product.featuredImage.url}
-              alt=""
-              fill
-              sizes={sizes}
-              priority={priority}
-              className="object-cover transition-transform duration-500 group-hover/product:scale-[1.04]"
-            />
+        {hasPage ? (
+          <Link
+            href={href}
+            className="block overflow-hidden rounded-t-xl bg-secondary/30"
+            tabIndex={-1}
+            aria-hidden="true"
+          >
+            {image}
+          </Link>
+        ) : (
+          <div className="overflow-hidden rounded-t-xl bg-secondary/30">
+            {image}
           </div>
-        </Link>
+        )}
 
         <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between gap-2 p-2.5">
           <div className="flex flex-col gap-1.5">
@@ -97,9 +111,13 @@ export function ProductCard({
         {/* Two fixed lines so ratings, prices and buttons line up across a row
             whatever the length of the title. */}
         <h3 className="line-clamp-2 min-h-10 font-sans text-sm leading-snug font-medium">
-          <Link href={href} className="transition-colors hover:text-primary">
-            {product.title}
-          </Link>
+          {hasPage ? (
+            <Link href={href} className="transition-colors hover:text-primary">
+              {product.title}
+            </Link>
+          ) : (
+            product.title
+          )}
         </h3>
 
         {product.rating ? (
