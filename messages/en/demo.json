@@ -221,6 +221,292 @@
           "Weighted base that does not tip",
           "Natural, muted tones"
         ]
+      },
+      "triangle-pikler-pliant": {
+        "title": "Folding Pikler triangle",
+        "description": "Climbing at their own height, from the moment they stand. The triangle folds flat in ten seconds and stores behind a door.",
+        "highlights": [
+          "Folds flat to 12 cm and stores behind a door",
+          "Round solid beech rungs, 28 mm — the diameter a toddler’s hand closes around",
+          "Three opening widths to follow the child’s confidence",
+          "Birch plywood, exposed laminated edges, matte water-based finish",
+          "Works with the reversible ramp, sold separately"
+        ]
+      },
+      "rampe-toboggan-reversible": {
+        "title": "Reversible ramp and slide",
+        "description": "A smooth face to slide, a rungged face to climb. Flip it depending on the mood of the day.",
+        "highlights": [
+          "Reversible: smooth slide face, beech-rung climbing face",
+          "Plywood hooks machined into the board — no hardware to work loose",
+          "Hooks onto the Pikler triangle or the climbing arch",
+          "1.20 m long, in bent birch plywood",
+          "Exposed laminated edges, matte water-based finish"
+        ]
+      },
+      "lit-au-sol-maison": {
+        "title": "House-frame floor bed",
+        "description": "The bed a child leaves and returns to on their own. The house outline marks their corner without ever closing it in.",
+        "highlights": [
+          "Sleeping surface centimetres off the floor: they get in and out without you",
+          "Open house frame — no wall, no roof, nothing closed in",
+          "Flat spaced slat base, standard single mattress size",
+          "Birch plywood, exposed laminated edges, bolted assembly",
+          "Assembles with a single hex key"
+        ]
+      },
+      "table-deux-chaises": {
+        "title": "Child table and two chairs",
+        "description": "A table at their size, where they eat, draw and work sitting upright with their feet flat on the floor.",
+        "highlights": [
+          "Seat height set so their feet reach the floor",
+          "Two low rounded-back chairs, light enough for them to move alone",
+          "90 × 60 cm top, rounded corners, no sharp edge anywhere",
+          "Birch plywood, exposed laminated edges, matte water-based finish",
+          "Ships flat, assembles with a hex key"
+        ]
+      },
+      "arche-motricite-pont": {
+        "title": "Climbing arch and rocker bridge",
+        "description": "Rocking cradle, tunnel, bridge or little mountain: one piece the child flips over and reinvents.",
+        "highlights": [
+          "Four uses depending on which face meets the floor: rocker, tunnel, bridge, climb",
+          "Round solid beech rungs, 28 mm, between two bent arcs",
+          "Bent birch plywood — the plies follow the curve and read along the edge",
+          "Slides under a bed or against a wall between games",
+          "Matte water-based finish, VOC-free"
+        ]
+      },
+      "portemanteau-mural-nuage": {
+        "title": "Cloud wall coat rack",
+        "description": "Three pegs at their height, so the coat ends up on the wall rather than on the floor.",
+        "highlights": [
+          "Mounted low, at their height: they hang and take their coat alone",
+          "Three turned solid beech pegs with slightly flared tips",
+          "Full rounded cloud outline with no sharp corner",
+          "Birch plywood, laminated edge visible all round",
+          "Concealed wall fixings, no visible screw head"
+        ]
+      },
+      "etagere-murale-livres": {
+        "title": "Wall book ledge",
+        "description": "Covers facing out: they choose their book by the picture, long before they can read a spine.",
+        "highlights": [
+          "Front-facing display: the child chooses by the cover, not the spine",
+          "Mounts low at child height, or higher for an older child’s room",
+          "70 cm wide, holds six to eight picture books",
+          "Birch plywood, exposed laminated edges, rounded ends",
+          "Concealed wall fixings, no visible screw head"
+        ]
+      },
+      "miroir-montessori-barre": {
+        "title": "Montessori mirror with bar",
+        "description": "On their tummy, they discover themselves. Standing, the bar carries their first pull-ups.",
+        "highlights": [
+          "Mirror mounted horizontally at floor level, in the infant’s line of sight",
+          "Solid beech pull-up bar, 28 mm, for the first attempts at standing",
+          "Safety mirror bonded full-frame — no shard possible",
+          "Birch plywood frame, rounded corners, exposed laminated edges",
+          "Through-wall fixings included"
+        ]
+      },
+      "chevalet-double-face": {
+        "title": "Double-sided easel",
+        "description": "Chalk on one side, paper on the other. Two children draw at once without fighting over the spot.",
+        "highlights": [
+          "Both faces usable at once: chalkboard and paper surface",
+          "Folds flat to store against a wall",
+          "Full-width tray for chalk and brushes",
+          "Birch plywood, exposed laminated edges, slightly splayed legs",
+          "Matte glare-free board, wipes clean with a damp sponge"
+        ]
+      },
+      "bureau-evolutif-enfant": {
+        "title": "Adjustable desk",
+        "description": "Three heights, pre-drilled: the kindergarten desk is still the primary-school one.",
+        "highlights": [
+          "Three top heights, pre-drilled, adjustable in five minutes",
+          "80 × 50 cm top, wide enough for an open notebook and a pencil box",
+          "Solid arched sides: nothing sticks out at floor level, no leg to knock",
+          "Birch plywood, exposed laminated edges, rounded corners",
+          "Assembles with a single hex key"
+        ]
+      },
+      "puzzle-etages-superposes": {
+        "title": "Layered stacking puzzle",
+        "description": "Four layers to stack in the right order. The mistake shows itself, with nobody having to point it out.",
+        "highlights": [
+          "Four graded layers: the child self-corrects, the piece will not sit otherwise",
+          "20 mm beech grasping knob on every layer",
+          "Translucent water-based washes — the grain stays visible under the colour",
+          "Birch plywood, exposed laminated edges",
+          "22 cm square base, stores flat on a shelf"
+        ]
+      },
+      "circuit-billes-modulaire": {
+        "title": "Modular marble run",
+        "description": "Four zigzag chutes, three beech marbles. The marble goes down, the child starts again, and again.",
+        "highlights": [
+          "Four zigzag chutes and a catch tray at the foot",
+          "Three large turned beech marbles, too wide for the mouth",
+          "Removable chutes: the child changes the slope and the path",
+          "Birch plywood, exposed laminated edges",
+          "62 cm tall, stands on a low table"
+        ]
+      },
+      "horloge-apprentissage": {
+        "title": "Learning clock",
+        "description": "Twelve notches, two hands, no numbers. The child reads the position before reading the number.",
+        "highlights": [
+          "Twelve engraved notches instead of numerals: you read position, not number",
+          "Two hands of frankly different lengths, in sage and terracotta washes",
+          "Free hands the child turns by hand — no mechanism",
+          "Birch plywood, laminated edge visible all round",
+          "Integrated base, stands on a table"
+        ]
+      },
+      "boulier-bois": {
+        "title": "Wooden abacus",
+        "description": "Fifty beads to slide. Number becomes something you move with a finger.",
+        "highlights": [
+          "Five rows of ten beads: the ten is seen before it is counted",
+          "Turned beech beads, five soft washes, one per row",
+          "Matte steel rods — beads glide but never run loose",
+          "Birch plywood sides, exposed laminated edges",
+          "Stands on its own on a table or on the floor"
+        ]
+      },
+      "etabli-enfant-outils": {
+        "title": "Child workbench with tools",
+        "description": "A real bench at their size, with wooden tools that hurt nobody but genuinely do something.",
+        "highlights": [
+          "Four beech pegs to drive in and pull out, endlessly",
+          "Three beech tools hanging on their pegs — each has its place",
+          "Low shelf for tidying, at a child’s hand height",
+          "Birch plywood, exposed laminated edges, splayed legs",
+          "No metal part, no sharp edge"
+        ]
+      },
+      "cadres-habillage-montessori": {
+        "title": "Montessori dressing frames",
+        "description": "Buttons, buckles and laces taken off the garment. The gesture is learned flat, before it is learned on yourself.",
+        "highlights": [
+          "Three frames: large buttons, strap buckles, crossed laces",
+          "The gesture is isolated from the garment — nothing pulls, nothing twists",
+          "Natural undyed linen, visible weave, no pattern and no print",
+          "Birch plywood frames, rounded corners",
+          "Store upright side by side on a shelf"
+        ]
+      },
+      "cartes-nomenclature-bois": {
+        "title": "Wooden nomenclature cards",
+        "description": "Cards that last a whole childhood. A line burned into wood does not rub off and does not tear.",
+        "highlights": [
+          "Line engraved into the wood — no print to rub off, no card to tear",
+          "Wordless motifs: the adult names, the child looks, in any language",
+          "Plywood holder box, cards upright and visible",
+          "Birch plywood, exposed laminated edges",
+          "Sized to be held two-handed by a two-year-old"
+        ]
+      },
+      "matelas-bassinette": {
+        "title": "Crib mattress",
+        "description": "The mattress fitted to the convertible crib, without the few centimetres of play that worry parents.",
+        "highlights": [
+          "Fitted to the convertible crib: under 12.5 mm of play on every side",
+          "Natural undyed cotton cover, visible weave, removable and washable",
+          "Firm and even, as infant sleep standards require",
+          "No chemical flame retardant, no VOCs",
+          "125 × 68 cm, 12 cm thick"
+        ]
+      },
+      "bacs-rangement-tissu": {
+        "title": "Fabric storage bins",
+        "description": "Three soft bins a child carries at arm’s length. Tidying becomes something they do, not something they are asked to do.",
+        "highlights": [
+          "Light enough for a two-year-old to carry them full",
+          "Side handle: they drag the bin along the floor instead of tipping it",
+          "Thick natural cotton canvas, visible weave, no pattern",
+          "Stand up empty, fold flat out of season",
+          "30 × 30 × 30 cm, modular under the shelf and the bench"
+        ]
+      },
+      "chien-a-tirer": {
+        "title": "Dog pull toy",
+        "description": "They walk, the dog follows. The ear tips with every turn of the wheel, and that is the whole reward.",
+        "highlights": [
+          "The ear pivots on its pin with every turn of the wheel",
+          "Turned beech wheels — never black rubber that marks the floor",
+          "Natural cotton cord, at a safe length for a toddler",
+          "Plain silhouette with no painted face: the child supplies that",
+          "Birch plywood, exposed laminated edges"
+        ]
+      },
+      "girafe-a-tirer": {
+        "title": "Giraffe pull toy",
+        "description": "The long neck makes it a toy you pull, but also a giraffe you stand up and make talk.",
+        "highlights": [
+          "Long neck: pulled along the floor, stood upright, told stories with",
+          "Coat suggested by broad wash patches — the grain stays readable",
+          "Turned beech wheels, soft mustard wash",
+          "Natural cotton cord, at a safe length",
+          "Birch plywood, exposed laminated edges"
+        ]
+      },
+      "ours-xylophone-roulettes": {
+        "title": "Rolling bear xylophone",
+        "description": "The bear strikes the bars in time with the wheels. The sound comes from movement, not from a battery.",
+        "highlights": [
+          "Jointed arms strike the bars as the toy rolls: the sound is born of the step",
+          "Four tuned metal bars in matte muted tones, never shrill",
+          "No battery, no speaker, no button",
+          "Natural cotton cord, turned beech wheels",
+          "Birch plywood, exposed laminated edges"
+        ]
+      },
+      "chariot-rouleau-pousser": {
+        "title": "Rolling drum push toy",
+        "description": "The drum turns and the colour appears. The child pushes, and understands that their gesture makes something happen.",
+        "highlights": [
+          "The drum turns as they walk: colour appears and disappears",
+          "Solid beech handle, 28 mm, at the right height for first steps",
+          "Washed slats — the grain stays visible under every colour",
+          "Turned beech wheels, silent on a wooden floor",
+          "Birch plywood, exposed laminated edges"
+        ]
+      },
+      "avion-bois": {
+        "title": "Wooden aeroplane",
+        "description": "Two wells hollowed into the fuselage, wide enough for two small figures or two fingers.",
+        "highlights": [
+          "Two hollowed cockpits: two figures, or two fingers, take their place",
+          "Solid and stocky, built to be thrown, dropped and caught",
+          "Turned beech wheels with a clean roll on a wooden floor",
+          "Dusty-blue wash on the fins, grain visible underneath",
+          "Birch plywood, exposed laminated edges"
+        ]
+      },
+      "camion-echelle": {
+        "title": "Ladder truck",
+        "description": "The ladder swivels on its turntable and lifts. One moving part, just one, and the game lasts months.",
+        "highlights": [
+          "The ladder swivels on its turntable and lifts by hand",
+          "One single moving part: nothing to break, nothing to lose",
+          "Hollowed seat for the driver, sized for a wooden figure",
+          "Soft terracotta wash — never the bright red of plastic trucks",
+          "Birch plywood, turned beech wheels"
+        ]
+      },
+      "plaque-naissance-gravee": {
+        "title": "Birth announcement plaque",
+        "description": "The lines are engraved, and empty. You write the name, the time and the weight, and the plaque stays on the shelf long after.",
+        "highlights": [
+          "Empty engraved lines: name, date, time, weight, length — in your own hand",
+          "Two beech pegs to hold the scan or the first photograph",
+          "Integrated easel: stands on a dresser or a shelf",
+          "Line engraved into the wood, never a print stuck on top",
+          "Birch plywood, laminated edge visible all round"
+        ]
       }
     },
     "collections": {

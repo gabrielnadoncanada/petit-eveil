@@ -221,6 +221,292 @@
           "Base lastrada que no vuelca",
           "Tonos naturales y apagados"
         ]
+      },
+      "triangle-pikler-pliant": {
+        "title": "Triángulo de Pikler plegable",
+        "description": "Trepar a su altura, desde que se pone de pie. El triángulo se pliega en diez segundos y se guarda detrás de una puerta.",
+        "highlights": [
+          "Se pliega plano a 12 cm y se guarda detrás de una puerta",
+          "Barrotes redondos de haya maciza de 28 mm, el diámetro que abarca la mano de un niño pequeño",
+          "Tres aperturas para acompañar la confianza del niño",
+          "Contrachapado de abedul, cantos laminados a la vista, acabado mate al agua",
+          "Compatible con la rampa reversible, que se vende por separado"
+        ]
+      },
+      "rampe-toboggan-reversible": {
+        "title": "Rampa y tobogán reversible",
+        "description": "Una cara lisa para deslizarse, una cara con barrotes para trepar. Se le da la vuelta según el ánimo del día.",
+        "highlights": [
+          "Reversible: cara lisa para deslizarse, cara de escalada con barrotes de haya",
+          "Ganchos de contrachapado mecanizados en la propia tabla, sin herrajes que se aflojen",
+          "Se engancha al triángulo de Pikler o al arco de motricidad",
+          "1,20 m de largo, en contrachapado de abedul curvado",
+          "Cantos laminados a la vista, acabado mate al agua"
+        ]
+      },
+      "lit-au-sol-maison": {
+        "title": "Cama en el suelo tipo casita",
+        "description": "La cama que el niño deja y vuelve a encontrar solo. La silueta de casita delimita su rincón sin encerrarlo nunca.",
+        "highlights": [
+          "Superficie de descanso a pocos centímetros del suelo: se acuesta y se levanta sin usted",
+          "Estructura de casita abierta, sin paredes ni techo, no encierra nada",
+          "Somier de lamas planas separadas, colchón individual de medida estándar",
+          "Contrachapado de abedul, cantos laminados a la vista, montaje atornillado",
+          "Se monta con una sola llave hexagonal"
+        ]
+      },
+      "table-deux-chaises": {
+        "title": "Mesa y dos sillas",
+        "description": "Una mesa a su medida donde come, dibuja y trabaja sentado recto, con los pies bien apoyados.",
+        "highlights": [
+          "Altura del asiento calculada para que los pies lleguen al suelo",
+          "Dos sillas de respaldo bajo redondeado, ligeras para que las mueva solo",
+          "Tablero de 90 × 60 cm, esquinas redondeadas, sin ninguna arista viva",
+          "Contrachapado de abedul, cantos laminados a la vista, acabado mate al agua",
+          "Se entrega plana, montaje con llave hexagonal"
+        ]
+      },
+      "arche-motricite-pont": {
+        "title": "Arco de motricidad y puente balancín",
+        "description": "Cuna balancín, túnel, puente o pequeña montaña: una sola pieza que el niño da la vuelta y reinventa.",
+        "highlights": [
+          "Cuatro usos según la cara apoyada en el suelo: balancín, túnel, puente, escalada",
+          "Barrotes redondos de haya maciza de 28 mm entre dos arcos curvados",
+          "Contrachapado de abedul curvado: las capas siguen la curva y se leen en el canto",
+          "Se desliza bajo una cama o contra una pared entre juego y juego",
+          "Acabado mate al agua, sin COV"
+        ]
+      },
+      "portemanteau-mural-nuage": {
+        "title": "Perchero de pared nube",
+        "description": "Tres colgadores a su altura, para que el abrigo acabe en la pared y no en el suelo.",
+        "highlights": [
+          "Colocado bajo, a su altura: cuelga y descuelga su abrigo solo",
+          "Tres colgadores de haya maciza torneada, con la punta ligeramente acampanada",
+          "Silueta de nube de curvas plenas, sin ningún ángulo vivo",
+          "Contrachapado de abedul, canto laminado visible en todo el contorno",
+          "Fijaciones de pared ocultas, sin tornillos a la vista"
+        ]
+      },
+      "etagere-murale-livres": {
+        "title": "Estante de pared para libros",
+        "description": "Las portadas de frente: elige su libro por la imagen, mucho antes de saber leer el lomo.",
+        "highlights": [
+          "Presentación frontal: el niño elige por la portada, no por el lomo",
+          "Se fija bajo, a su altura, o más alto para la habitación del mayor",
+          "70 cm de ancho, admite de seis a ocho álbumes",
+          "Contrachapado de abedul, cantos laminados a la vista, extremos redondeados",
+          "Fijaciones de pared ocultas, sin tornillos a la vista"
+        ]
+      },
+      "miroir-montessori-barre": {
+        "title": "Espejo Montessori con barra",
+        "description": "Tumbado boca abajo, se descubre. De pie, la barra acompaña sus primeros apoyos.",
+        "highlights": [
+          "Espejo colocado en horizontal, a ras del suelo, a la altura de la mirada del bebé",
+          "Barra de braquiación de haya maciza de 28 mm para los primeros apoyos de pie",
+          "Espejo de seguridad pegado a todo el marco, sin posibilidad de astillas",
+          "Marco de contrachapado de abedul, esquinas redondeadas, cantos laminados a la vista",
+          "Fijaciones de pared pasantes incluidas"
+        ]
+      },
+      "chevalet-double-face": {
+        "title": "Caballete de doble cara",
+        "description": "Tiza de un lado, papel del otro. Dos niños dibujan a la vez sin disputarse el sitio.",
+        "highlights": [
+          "Las dos caras se usan a la vez: pizarra de tiza y superficie para papel",
+          "Se pliega plano para guardarlo contra una pared",
+          "Bandeja de ancho completo para tizas y pinceles",
+          "Contrachapado de abedul, cantos laminados a la vista, patas ligeramente abiertas",
+          "Pizarra mate sin reflejos, se limpia con una esponja húmeda"
+        ]
+      },
+      "bureau-evolutif-enfant": {
+        "title": "Escritorio evolutivo",
+        "description": "Tres alturas pretaladradas: el escritorio de infantil sigue siendo el de primaria.",
+        "highlights": [
+          "Tres alturas de tablero, pretaladradas, ajustables en cinco minutos",
+          "Tablero de 80 × 50 cm, lo bastante amplio para un cuaderno abierto y una caja de lápices",
+          "Laterales macizos con arco: nada sobresale en el suelo, ninguna pata con la que tropezar",
+          "Contrachapado de abedul, cantos laminados a la vista, esquinas redondeadas",
+          "Se monta con una sola llave hexagonal"
+        ]
+      },
+      "puzzle-etages-superposes": {
+        "title": "Puzle de capas superpuestas",
+        "description": "Cuatro capas que apilar en el orden correcto. El error se ve al instante, sin que nadie tenga que señalarlo.",
+        "highlights": [
+          "Cuatro capas graduadas: el niño se corrige solo, la pieza no encaja de otro modo",
+          "Pomo de agarre de haya de 20 mm en cada capa",
+          "Veladuras al agua translúcidas: la veta sigue visible bajo el color",
+          "Contrachapado de abedul, cantos laminados a la vista",
+          "Base cuadrada de 22 cm, se guarda plano en una estantería"
+        ]
+      },
+      "circuit-billes-modulaire": {
+        "title": "Circuito de canicas modular",
+        "description": "Cuatro rampas en zigzag, tres canicas de haya. La canica baja, el niño vuelve a empezar, y otra vez.",
+        "highlights": [
+          "Cuatro rampas en zigzag y una bandeja de recogida al pie",
+          "Tres canicas grandes de haya torneada, demasiado anchas para la boca",
+          "Rampas desmontables: el niño cambia la pendiente y el recorrido",
+          "Contrachapado de abedul, cantos laminados a la vista",
+          "62 cm de alto, cabe en una mesa baja"
+        ]
+      },
+      "horloge-apprentissage": {
+        "title": "Reloj de aprendizaje",
+        "description": "Doce muescas, dos agujas, ningún número. El niño lee la posición antes que la cifra.",
+        "highlights": [
+          "Doce muescas grabadas en lugar de cifras: se lee la posición, no el número",
+          "Dos agujas de longitudes claramente distintas, en veladuras salvia y terracota",
+          "Agujas libres que el niño gira con la mano, sin mecanismo",
+          "Contrachapado de abedul, canto laminado visible en todo el contorno",
+          "Base integrada, se sostiene en una mesa"
+        ]
+      },
+      "boulier-bois": {
+        "title": "Ábaco de madera",
+        "description": "Cincuenta cuentas que deslizar. El número se convierte en algo que se mueve con el dedo.",
+        "highlights": [
+          "Cinco filas de diez cuentas: la decena se ve antes de contarse",
+          "Cuentas de haya torneada, cinco veladuras suaves, una por fila",
+          "Varillas de acero mate: las cuentas se deslizan sin desbocarse",
+          "Laterales de contrachapado de abedul, cantos laminados a la vista",
+          "Se sostiene solo sobre una mesa o en el suelo"
+        ]
+      },
+      "etabli-enfant-outils": {
+        "title": "Banco de trabajo infantil con herramientas",
+        "description": "Un banco de verdad a su medida, con herramientas de madera que no hieren a nadie pero que sirven realmente.",
+        "highlights": [
+          "Cuatro clavijas de haya que hundir y volver a sacar, indefinidamente",
+          "Tres herramientas de haya colgadas de su colgador: cada una tiene su sitio",
+          "Estante bajo para ordenar, a la altura de la mano del niño",
+          "Contrachapado de abedul, cantos laminados a la vista, patas abiertas",
+          "Ninguna pieza metálica, ninguna arista viva"
+        ]
+      },
+      "cadres-habillage-montessori": {
+        "title": "Bastidores de vestir Montessori",
+        "description": "Botones, hebillas y cordones separados de la ropa. El gesto se aprende en plano, antes de aprenderse sobre uno mismo.",
+        "highlights": [
+          "Tres bastidores: botones grandes, hebillas de correa, cordones cruzados",
+          "El gesto se aísla de la prenda: nada tira, nada se retuerce",
+          "Lino natural crudo, tejido a la vista, sin motivo ni estampado",
+          "Bastidores de contrachapado de abedul, esquinas redondeadas",
+          "Se guardan de pie uno junto a otro en una estantería"
+        ]
+      },
+      "cartes-nomenclature-bois": {
+        "title": "Tarjetas de nomenclatura de madera",
+        "description": "Tarjetas que duran toda la infancia. El trazo grabado en la madera no se borra ni se rompe.",
+        "highlights": [
+          "Grabado a trazo en la madera: ni impresión que se borre ni cartón que se rasgue",
+          "Motivos sin texto: el adulto nombra, el niño mira, en cualquier idioma",
+          "Caja de contrachapado, tarjetas de pie y a la vista",
+          "Contrachapado de abedul, cantos laminados a la vista",
+          "Formato que un niño de dos años sostiene con las dos manos"
+        ]
+      },
+      "matelas-bassinette": {
+        "title": "Colchón de cuna",
+        "description": "El colchón ajustado a la cuna evolutiva, sin esos pocos centímetros de holgura que inquietan a los padres.",
+        "highlights": [
+          "Ajustado a la cuna evolutiva: menos de 12,5 mm de holgura por cada lado",
+          "Funda de algodón natural crudo, tejido a la vista, desenfundable y lavable",
+          "Firme y regular, como exigen las normas de sueño infantil",
+          "Sin tratamiento ignífugo químico, sin COV",
+          "125 × 68 cm, 12 cm de grosor"
+        ]
+      },
+      "bacs-rangement-tissu": {
+        "title": "Cestas de almacenaje de tela",
+        "description": "Tres cestas blandas que se llevan con los brazos. Ordenar se convierte en algo que hace, no que se le pide.",
+        "highlights": [
+          "Lo bastante ligeras para que un niño de dos años las lleve llenas",
+          "Asa lateral: arrastra la cesta por el suelo en lugar de volcarla",
+          "Lona de algodón natural gruesa, tejido a la vista, sin motivo",
+          "Se sostienen de pie vacías y se pliegan planas fuera de temporada",
+          "30 × 30 × 30 cm, modulares bajo el estante y el banco"
+        ]
+      },
+      "chien-a-tirer": {
+        "title": "Perro de arrastre",
+        "description": "Él camina, el perro sigue. La oreja bascula a cada vuelta de rueda, y esa es toda la recompensa.",
+        "highlights": [
+          "La oreja pivota sobre su eje a cada vuelta de rueda",
+          "Ruedas de haya torneada, nunca caucho negro que marque el suelo",
+          "Cordón de algodón natural, de longitud segura para el niño pequeño",
+          "Silueta plena sin cara pintada: el niño pone la suya",
+          "Contrachapado de abedul, cantos laminados a la vista"
+        ]
+      },
+      "girafe-a-tirer": {
+        "title": "Jirafa de arrastre",
+        "description": "El cuello largo la convierte en un juguete que se arrastra, pero también en una jirafa que se pone de pie y se hace hablar.",
+        "highlights": [
+          "Cuello largo: se arrastra por el suelo, se pone de pie, se le cuentan historias",
+          "Pelaje sugerido con amplias manchas de veladura: la veta sigue legible",
+          "Ruedas de haya torneada, veladura mostaza suave",
+          "Cordón de algodón natural, de longitud segura",
+          "Contrachapado de abedul, cantos laminados a la vista"
+        ]
+      },
+      "ours-xylophone-roulettes": {
+        "title": "Oso xilófono con ruedas",
+        "description": "El oso golpea las láminas al ritmo de las ruedas. El sonido nace del movimiento, no de una pila.",
+        "highlights": [
+          "Los brazos articulados golpean las láminas al rodar: el sonido nace del paso",
+          "Cuatro láminas metálicas afinadas, en tonos mates y apagados, nunca chillones",
+          "Sin pilas, sin altavoz, sin botones",
+          "Cordón de algodón natural, ruedas de haya torneada",
+          "Contrachapado de abedul, cantos laminados a la vista"
+        ]
+      },
+      "chariot-rouleau-pousser": {
+        "title": "Carrito de rodillo para empujar",
+        "description": "El rodillo gira y hace aparecer el color. El niño empuja y comprende que su gesto produce algo.",
+        "highlights": [
+          "El rodillo gira al caminar: el color aparece y desaparece",
+          "Mango de haya maciza de 28 mm, a la altura justa para los primeros pasos",
+          "Lamas veladas: la veta sigue visible bajo cada color",
+          "Ruedas de haya torneada, silenciosas sobre el suelo de madera",
+          "Contrachapado de abedul, cantos laminados a la vista"
+        ]
+      },
+      "avion-bois": {
+        "title": "Avión de madera",
+        "description": "Dos plazas ahuecadas en el fuselaje, lo bastante anchas para dos figuritas o dos dedos.",
+        "highlights": [
+          "Dos cabinas ahuecadas: dos figuritas, o dos dedos, ocupan su lugar",
+          "Macizo y rechoncho, hecho para ser lanzado, caído y recogido",
+          "Ruedas de haya torneada, con rodadura franca sobre el suelo",
+          "Veladura azul polvo en los alerones, con la veta visible debajo",
+          "Contrachapado de abedul, cantos laminados a la vista"
+        ]
+      },
+      "camion-echelle": {
+        "title": "Camión de escalera",
+        "description": "La escalera gira sobre su torreta y se eleva. Una pieza móvil, una sola, y el juego dura meses.",
+        "highlights": [
+          "La escalera gira sobre su torreta y se eleva a mano",
+          "Una sola pieza móvil: nada que romper, nada que perder",
+          "Hueco para el conductor, a la medida de una figurita de madera",
+          "Veladura terracota suave, nunca el rojo vivo de los camiones de plástico",
+          "Contrachapado de abedul, ruedas de haya torneada"
+        ]
+      },
+      "plaque-naissance-gravee": {
+        "title": "Placa de nacimiento personalizable",
+        "description": "Las líneas están grabadas y vacías. Usted escribe el nombre, la hora y el peso, y la placa se queda en la estantería mucho después.",
+        "highlights": [
+          "Líneas grabadas vacías: nombre, fecha, hora, peso, talla, de su puño y letra",
+          "Dos pinzas de haya para sujetar la ecografía o la primera foto",
+          "Caballete integrado: se sostiene en una cómoda o una estantería",
+          "Grabado a trazo en la madera, nunca una impresión pegada",
+          "Contrachapado de abedul, canto laminado visible en todo el contorno"
+        ]
       }
     },
     "collections": {

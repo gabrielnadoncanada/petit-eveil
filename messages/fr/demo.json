@@ -221,6 +221,292 @@
           "Base lestée qui ne bascule pas",
           "Teintes naturelles et sourdes"
         ]
+      },
+      "triangle-pikler-pliant": {
+        "title": "Triangle de Pikler pliant",
+        "description": "L’escalade à sa hauteur, dès qu’il tient debout. Le triangle se replie à plat en dix secondes et se range derrière une porte.",
+        "highlights": [
+          "Se replie à plat, 12 cm d’épaisseur, se range derrière une porte",
+          "Barreaux ronds en hêtre massif Ø28 mm, le diamètre que la main d’un tout-petit referme",
+          "Trois largeurs d’écartement pour suivre l’assurance de l’enfant",
+          "Contreplaqué de bouleau, chants lamellés apparents, finition mate à l’eau",
+          "Compatible avec la rampe réversible, vendue séparément"
+        ]
+      },
+      "rampe-toboggan-reversible": {
+        "title": "Rampe et toboggan réversible",
+        "description": "Une face lisse pour glisser, une face à barreaux pour grimper. On la retourne selon l’humeur du jour.",
+        "highlights": [
+          "Réversible : face glissade lisse, face escalade à barreaux de hêtre",
+          "Crochets en contreplaqué usinés dans la planche, aucune ferrure à desserrer",
+          "S’accroche au triangle de Pikler ou à l’arche de motricité",
+          "1,20 m de long, contreplaqué de bouleau cintré",
+          "Chants lamellés apparents, finition mate à l’eau"
+        ]
+      },
+      "lit-au-sol-maison": {
+        "title": "Lit au sol maison",
+        "description": "Le lit que l’enfant quitte et retrouve seul. La silhouette de maison délimite son coin sans jamais l’enfermer.",
+        "highlights": [
+          "Couchage à quelques centimètres du sol : il se couche et se lève sans vous",
+          "Ossature maison ouverte, sans paroi ni toit, pour ne rien enfermer",
+          "Sommier à lattes plates espacées, matelas simple format standard",
+          "Contreplaqué de bouleau, chants lamellés apparents, assemblage boulonné",
+          "Se monte avec une seule clé hexagonale"
+        ]
+      },
+      "table-deux-chaises": {
+        "title": "Table et deux chaises",
+        "description": "Une table à sa taille où il mange, dessine et travaille assis droit, les pieds bien à plat.",
+        "highlights": [
+          "Hauteur d’assise calculée pour que les pieds touchent le sol",
+          "Deux chaises à dossier bas arrondi, assez légères pour qu’il les déplace seul",
+          "Plateau 90 × 60 cm, coins arrondis, aucune arête vive",
+          "Contreplaqué de bouleau, chants lamellés apparents, finition mate à l’eau",
+          "Livrée à plat, montage à la clé hexagonale"
+        ]
+      },
+      "arche-motricite-pont": {
+        "title": "Arche de motricité et pont bascule",
+        "description": "Berceau à bascule, tunnel, pont ou petite montagne : une seule pièce que l’enfant retourne et réinvente.",
+        "highlights": [
+          "Quatre usages selon la face posée au sol : bascule, tunnel, pont, escalade",
+          "Barreaux ronds en hêtre massif Ø28 mm entre deux arcs cintrés",
+          "Contreplaqué de bouleau cintré, les plis suivent la courbe et se lisent sur le chant",
+          "Se glisse sous un lit ou contre un mur entre deux jeux",
+          "Finition mate à l’eau, sans COV"
+        ]
+      },
+      "portemanteau-mural-nuage": {
+        "title": "Portemanteau mural nuage",
+        "description": "Trois patères à sa hauteur, pour que le manteau finisse au mur plutôt que par terre.",
+        "highlights": [
+          "Posé bas, à sa hauteur : il accroche et décroche son manteau seul",
+          "Trois patères en hêtre massif tourné, tête légèrement évasée",
+          "Silhouette de nuage aux courbes pleines, sans angle vif",
+          "Contreplaqué de bouleau, chant lamellé visible sur tout le pourtour",
+          "Fixations murales dissimulées, aucune vis apparente"
+        ]
+      },
+      "etagere-murale-livres": {
+        "title": "Étagère murale à livres",
+        "description": "Les couvertures face à lui : il choisit son livre par l’image, bien avant de savoir lire le dos.",
+        "highlights": [
+          "Présentation de face : l’enfant choisit par la couverture, pas par la tranche",
+          "Se fixe bas, à hauteur d’enfant, ou plus haut pour la chambre du grand",
+          "70 cm de large, accueille six à huit albums",
+          "Contreplaqué de bouleau, chants lamellés apparents, extrémités arrondies",
+          "Fixations murales dissimulées, aucune vis apparente"
+        ]
+      },
+      "miroir-montessori-barre": {
+        "title": "Miroir Montessori avec barre",
+        "description": "Couché sur le ventre, il se découvre. Debout, la barre l’accompagne dans ses premiers appuis.",
+        "highlights": [
+          "Miroir posé à l’horizontale, au ras du sol, dans l’axe du regard du nourrisson",
+          "Barre de brachiation en hêtre massif Ø28 mm pour les premiers appuis debout",
+          "Miroir de sécurité collé plein cadre, aucun éclat possible",
+          "Cadre en contreplaqué de bouleau, coins arrondis, chants lamellés apparents",
+          "Fixations murales traversantes fournies"
+        ]
+      },
+      "chevalet-double-face": {
+        "title": "Chevalet double face",
+        "description": "Craie d’un côté, papier de l’autre. Deux enfants dessinent en même temps sans se disputer la place.",
+        "highlights": [
+          "Deux faces utilisables en même temps : tableau à craie et surface à papier",
+          "Se replie à plat pour se ranger contre un mur",
+          "Tablette pleine largeur pour les craies et les pinceaux",
+          "Contreplaqué de bouleau, chants lamellés apparents, pieds légèrement évasés",
+          "Ardoise mate sans reflet, lavable à l’éponge humide"
+        ]
+      },
+      "bureau-evolutif-enfant": {
+        "title": "Bureau évolutif",
+        "description": "Trois hauteurs percées d’avance : le bureau de la maternelle est encore celui du primaire.",
+        "highlights": [
+          "Trois hauteurs de plateau, percées d’avance, réglables en cinq minutes",
+          "Plateau 80 × 50 cm, assez large pour un cahier ouvert et une boîte de crayons",
+          "Flancs pleins à arche : rien qui dépasse au sol, aucun pied à heurter",
+          "Contreplaqué de bouleau, chants lamellés apparents, coins arrondis",
+          "Se monte avec une seule clé hexagonale"
+        ]
+      },
+      "puzzle-etages-superposes": {
+        "title": "Puzzle à étages superposés",
+        "description": "Quatre couches à empiler dans le bon ordre. L’erreur se voit tout de suite, sans qu’on ait à la dire.",
+        "highlights": [
+          "Quatre étages gradués : l’enfant corrige seul, la pièce ne rentre pas autrement",
+          "Bouton de préhension en hêtre Ø20 mm sur chaque couche",
+          "Lasures à l’eau translucides : le veinage reste visible sous la couleur",
+          "Contreplaqué de bouleau, chants lamellés apparents",
+          "Base carrée 22 cm, se range à plat sur une étagère"
+        ]
+      },
+      "circuit-billes-modulaire": {
+        "title": "Circuit à billes modulaire",
+        "description": "Quatre rampes en zigzag, trois billes de hêtre. La bille descend, l’enfant recommence, et recommence encore.",
+        "highlights": [
+          "Quatre rampes en zigzag et un bac de réception au pied",
+          "Trois grosses billes en hêtre tourné, trop larges pour la bouche",
+          "Rampes démontables : l’enfant modifie la pente et le parcours",
+          "Contreplaqué de bouleau, chants lamellés apparents",
+          "62 cm de haut, tient sur une table basse"
+        ]
+      },
+      "horloge-apprentissage": {
+        "title": "Horloge d’apprentissage",
+        "description": "Douze encoches, deux aiguilles, aucun chiffre. L’enfant lit la position avant de lire le nombre.",
+        "highlights": [
+          "Douze encoches gravées à la place des chiffres : on lit la position, pas le nombre",
+          "Deux aiguilles de longueurs franchement différentes, lasures sauge et terracotta",
+          "Aiguilles libres, l’enfant les tourne à la main sans mécanisme",
+          "Contreplaqué de bouleau, chant lamellé visible sur tout le pourtour",
+          "Socle intégré, tient debout sur une table"
+        ]
+      },
+      "boulier-bois": {
+        "title": "Boulier en bois",
+        "description": "Cinquante perles à faire glisser. Le nombre devient une chose qu’on déplace avec le doigt.",
+        "highlights": [
+          "Cinq rangées de dix perles : la dizaine se voit avant de se compter",
+          "Perles en hêtre tourné, cinq lasures douces, une par rangée",
+          "Tiges en acier mat, perles fluides mais jamais folles",
+          "Flancs en contreplaqué de bouleau, chants lamellés apparents",
+          "Tient debout seul sur une table ou au sol"
+        ]
+      },
+      "etabli-enfant-outils": {
+        "title": "Établi d’enfant avec outils",
+        "description": "Un vrai établi à sa taille, avec des outils en bois qui ne blessent personne mais qui font vraiment quelque chose.",
+        "highlights": [
+          "Quatre chevilles de hêtre à enfoncer et à ressortir, indéfiniment",
+          "Trois outils en hêtre suspendus à leur patère : chacun a sa place",
+          "Tablette basse pour ranger, à hauteur de main d’enfant",
+          "Contreplaqué de bouleau, chants lamellés apparents, pieds évasés",
+          "Aucune pièce métallique, aucune arête vive"
+        ]
+      },
+      "cadres-habillage-montessori": {
+        "title": "Cadres d’habillage Montessori",
+        "description": "Boutons, boucles et lacets isolés du vêtement. Le geste s’apprend à plat, avant de s’apprendre sur soi.",
+        "highlights": [
+          "Trois cadres : gros boutons, boucles à sangle, lacets croisés",
+          "Le geste est isolé du vêtement : rien ne tire, rien ne se tord",
+          "Lin naturel écru, tissage apparent, sans motif ni impression",
+          "Cadres en contreplaqué de bouleau, coins arrondis",
+          "Se rangent debout côte à côte sur une étagère"
+        ]
+      },
+      "cartes-nomenclature-bois": {
+        "title": "Cartes de nomenclature en bois",
+        "description": "Des cartes qui durent toute l’enfance. Le trait gravé au bois ne s’efface pas et ne se déchire pas.",
+        "highlights": [
+          "Gravure au trait dans le bois : ni impression à s’effacer, ni carton à déchirer",
+          "Motifs sans texte : l’adulte nomme, l’enfant regarde, dans n’importe quelle langue",
+          "Boîtier de rangement en contreplaqué, cartes debout et visibles",
+          "Contreplaqué de bouleau, chants lamellés apparents",
+          "Format tenu à deux mains par un enfant de deux ans"
+        ]
+      },
+      "matelas-bassinette": {
+        "title": "Matelas de bassinette",
+        "description": "Le matelas ajusté à la bassinette évolutive, sans le jeu de quelques centimètres qui inquiète les parents.",
+        "highlights": [
+          "Ajusté à la bassinette évolutive : moins de 12,5 mm de jeu de chaque côté",
+          "Housse en coton naturel écru, tissage apparent, déhoussable et lavable",
+          "Ferme et régulier, comme l’exigent les normes de sommeil du nourrisson",
+          "Sans traitement ignifuge chimique, sans COV",
+          "125 × 68 cm, 12 cm d’épaisseur"
+        ]
+      },
+      "bacs-rangement-tissu": {
+        "title": "Bacs de rangement en tissu",
+        "description": "Trois bacs souples qui se portent à bout de bras. Ranger devient une chose qu’il fait, pas qu’on lui demande.",
+        "highlights": [
+          "Assez légers pour qu’un enfant de deux ans les porte pleins",
+          "Poignée latérale : il tire le bac au sol, il ne le renverse pas",
+          "Toile de coton naturel épaisse, tissage apparent, sans motif",
+          "Se tiennent debout vides, se plient à plat hors saison",
+          "30 × 30 × 30 cm, module sous l’étagère et le banc"
+        ]
+      },
+      "chien-a-tirer": {
+        "title": "Chien à tirer",
+        "description": "Il marche, le chien suit. L’oreille bascule à chaque tour de roue, et c’est toute la récompense.",
+        "highlights": [
+          "L’oreille pivote sur son axe à chaque tour de roue",
+          "Roues en hêtre tourné, jamais de caoutchouc noir qui marque le plancher",
+          "Cordon en coton naturel, longueur sécuritaire pour le tout-petit",
+          "Silhouette pleine sans visage peint : l’enfant y met le sien",
+          "Contreplaqué de bouleau, chants lamellés apparents"
+        ]
+      },
+      "girafe-a-tirer": {
+        "title": "Girafe à tirer",
+        "description": "Le long cou en fait un jouet qu’on tire, mais aussi une girafe qu’on tient debout et qu’on fait parler.",
+        "highlights": [
+          "Long cou : se tire au sol, se tient debout, se raconte",
+          "Robe suggérée par de larges taches de lasure, le veinage reste lisible",
+          "Roues en hêtre tourné, lasure moutarde douce",
+          "Cordon en coton naturel, longueur sécuritaire",
+          "Contreplaqué de bouleau, chants lamellés apparents"
+        ]
+      },
+      "ours-xylophone-roulettes": {
+        "title": "Ours xylophone à roulettes",
+        "description": "L’ours frappe les lames au rythme des roues. Le son vient du mouvement, pas d’une pile.",
+        "highlights": [
+          "Les bras articulés frappent les lames quand le jouet roule : le son naît du pas",
+          "Quatre lames métalliques accordées, tons mats et sourds, jamais criards",
+          "Aucune pile, aucun haut-parleur, aucun bouton",
+          "Cordon en coton naturel, roues en hêtre tourné",
+          "Contreplaqué de bouleau, chants lamellés apparents"
+        ]
+      },
+      "chariot-rouleau-pousser": {
+        "title": "Chariot à rouleau à pousser",
+        "description": "Le rouleau tourne et fait apparaître la couleur. L’enfant pousse, et comprend que son geste produit quelque chose.",
+        "highlights": [
+          "Le rouleau tourne en marchant : la couleur apparaît et disparaît",
+          "Manche en hêtre massif Ø28 mm, à la bonne hauteur pour les premiers pas",
+          "Lattes lasurées : le veinage reste visible sous chaque couleur",
+          "Roues en hêtre tourné, silencieuses sur le plancher",
+          "Contreplaqué de bouleau, chants lamellés apparents"
+        ]
+      },
+      "avion-bois": {
+        "title": "Avion en bois",
+        "description": "Deux places creusées dans le fuselage, assez larges pour deux petites figurines ou deux doigts.",
+        "highlights": [
+          "Deux cockpits creusés : deux figurines, ou deux doigts, y prennent place",
+          "Massif et trapu, conçu pour être lancé, échappé et rattrapé",
+          "Roues en hêtre tourné, roulement franc sur le plancher",
+          "Lasure bleu poussière sur les ailerons, veinage visible dessous",
+          "Contreplaqué de bouleau, chants lamellés apparents"
+        ]
+      },
+      "camion-echelle": {
+        "title": "Camion à échelle",
+        "description": "L’échelle pivote sur sa tourelle et se relève. Une pièce mobile, une seule, et le jeu tient des mois.",
+        "highlights": [
+          "L’échelle pivote sur sa tourelle et se relève à la main",
+          "Une seule pièce mobile : rien à casser, rien à perdre",
+          "Place creusée pour le conducteur, à la taille d’une figurine de bois",
+          "Lasure terracotta douce, jamais le rouge vif des camions de plastique",
+          "Contreplaqué de bouleau, roues en hêtre tourné"
+        ]
+      },
+      "plaque-naissance-gravee": {
+        "title": "Plaque de naissance à personnaliser",
+        "description": "Les lignes sont gravées, vides. Vous écrivez le nom, l’heure et le poids, et la plaque reste sur l’étagère bien après.",
+        "highlights": [
+          "Lignes gravées vides : nom, date, heure, poids, taille — écrites de votre main",
+          "Deux pinces en hêtre pour tenir l’échographie ou la première photo",
+          "Chevalet intégré : tient debout sur une commode ou une étagère",
+          "Gravure au trait dans le bois, jamais une impression collée",
+          "Contreplaqué de bouleau, chant lamellé visible sur tout le pourtour"
+        ]
       }
     },
     "collections": {
