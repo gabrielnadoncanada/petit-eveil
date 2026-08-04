@@ -328,22 +328,6 @@ const DEMO_INPUTS: DemoInput[] = [
     tags: ["categorie:livres-cartes","age:24-36-mois","age:3-6-ans","matiere:bois","dev:langage","dev:concentration","nouveaute"],
   },
   {
-    handle: "matelas-bassinette",
-    price: 149,
-    availableForSale: false,
-    comingSoon: true,
-    images: ["matelas-bassinette-1-master.webp"],
-    tags: ["categorie:vie-pratique","age:0-12-mois","age:12-18-mois","age:18-24-mois","matiere:tissu","dev:autonomie","nouveaute"],
-  },
-  {
-    handle: "bacs-rangement-tissu",
-    price: 39.9,
-    availableForSale: false,
-    comingSoon: true,
-    images: ["bacs-rangement-tissu-1-master.webp"],
-    tags: ["categorie:vie-pratique","age:12-18-mois","age:18-24-mois","age:24-36-mois","age:3-6-ans","matiere:tissu","dev:autonomie","nouveaute"],
-  },
-  {
     handle: "chien-a-tirer",
     price: 34.9,
     availableForSale: false,
@@ -394,11 +378,11 @@ const DEMO_INPUTS: DemoInput[] = [
 ];
 
 const DEMO_COLLECTION_INPUTS: DemoCollection[] = [
-  { handle: "0-1-an", products: ["anneaux-empilables","boite-permanence-avec-boule","xylophone-bois","table-activites-multi-jeux","miroir-montessori-barre","matelas-bassinette","plaque-naissance-gravee"] },
-  { handle: "1-3-ans", products: ["tour-apprentissage-evolutive","boite-permanence-avec-boule","blocs-empilage-arc-en-ciel","puzzle-bois-animaux-ferme","busy-board-maison-activites","arc-en-ciel-bois","table-activites-multi-jeux","cylindres-encastrer-montessori","bac-transfert","xylophone-bois","triangle-pikler-pliant","arche-motricite-pont","chien-a-tirer","girafe-a-tirer","ours-xylophone-roulettes","chariot-rouleau-pousser","avion-bois","camion-echelle","bacs-rangement-tissu","puzzle-etages-superposes"] },
+  { handle: "0-1-an", products: ["anneaux-empilables","boite-permanence-avec-boule","xylophone-bois","table-activites-multi-jeux","miroir-montessori-barre","plaque-naissance-gravee"] },
+  { handle: "1-3-ans", products: ["tour-apprentissage-evolutive","boite-permanence-avec-boule","blocs-empilage-arc-en-ciel","puzzle-bois-animaux-ferme","busy-board-maison-activites","arc-en-ciel-bois","table-activites-multi-jeux","cylindres-encastrer-montessori","bac-transfert","xylophone-bois","triangle-pikler-pliant","arche-motricite-pont","chien-a-tirer","girafe-a-tirer","ours-xylophone-roulettes","chariot-rouleau-pousser","avion-bois","camion-echelle","puzzle-etages-superposes"] },
   { handle: "3-6-ans", products: ["cuisine-bois","tour-rose-montessori","planche-equilibre","cylindres-encastrer-montessori","busy-board-maison-activites","arc-en-ciel-bois","lit-au-sol-maison","table-deux-chaises","bureau-evolutif-enfant","chevalet-double-face","circuit-billes-modulaire","horloge-apprentissage","boulier-bois","etabli-enfant-outils","cadres-habillage-montessori","cartes-nomenclature-bois"] },
   { handle: "motricite-fine", products: ["bac-transfert","cylindres-encastrer-montessori","puzzle-bois-animaux-ferme","blocs-empilage-arc-en-ciel","anneaux-empilables","puzzle-etages-superposes","circuit-billes-modulaire","etabli-enfant-outils","cadres-habillage-montessori"] },
-  { handle: "vie-pratique", products: ["tour-apprentissage-evolutive","cuisine-bois","busy-board-maison-activites","bac-transfert","portemanteau-mural-nuage","bureau-evolutif-enfant","etabli-enfant-outils","cadres-habillage-montessori","bacs-rangement-tissu","table-deux-chaises"] },
+  { handle: "vie-pratique", products: ["tour-apprentissage-evolutive","cuisine-bois","busy-board-maison-activites","bac-transfert","portemanteau-mural-nuage","bureau-evolutif-enfant","etabli-enfant-outils","cadres-habillage-montessori","table-deux-chaises"] },
   { handle: "sensoriel", products: ["tour-rose-montessori","cylindres-encastrer-montessori","boite-permanence-avec-boule","xylophone-bois","arc-en-ciel-bois","miroir-montessori-barre","horloge-apprentissage","boulier-bois","ours-xylophone-roulettes"] },
   { handle: "apprentissage", products: ["puzzle-bois-animaux-ferme","cylindres-encastrer-montessori","tour-rose-montessori","blocs-empilage-arc-en-ciel","horloge-apprentissage","boulier-bois","cartes-nomenclature-bois","puzzle-etages-superposes"] },
   { handle: "mobilier-montessori", products: ["tour-apprentissage-evolutive","cuisine-bois","lit-au-sol-maison","table-deux-chaises","bureau-evolutif-enfant","etagere-murale-livres","miroir-montessori-barre","chevalet-double-face","triangle-pikler-pliant"] },
